@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "name": "Meltemi",
+  "duration": 12,
+  "fps": 30,
+  "tracks": [
+    {
+      "property": "rotation",
+      "axis": "z",
+      "mode": "relative",
+      "keys": [
+        {
+          "time": 0,
+          "value": 0,
+          "interpolation": "auto"
+        },
+        {
+          "time": 0.63,
+          "value": -0.42,
+          "interpolation": "auto"
+        },
+        {
+          "time": 1.2,
+          "value": 0.88,
+          "interpolation": "auto"
+        },
+        {
+          "time": 1.66,
+          "value": 0.38,
+          "interpolation": "auto"
+        },
+        {
+          "time": 2.1,
+          "value": 1.2,
+          "interpolation": "auto"
+        },
+        {
+          "time": 2.42,
+          "value": 1.4,
+          "interpolation": "auto"
+        },
+        {
+          "time": 2.85,
+          "value": 1.14,
+          "interpolation": "auto"
+        },
+        {
+          "time": 3.5,
+          "value": 3.3,
+          "interpolation": "auto"
+        },
+        {
+          "time": 3.95,
+          "value": 2.72,
+          "interpolation": "auto"
+        },
+        {
+          "time": 4.3,
+          "value": 2.86,
+          "interpolation": "auto"
+        },
+        {
+          "time": 4.99,
+          "value": 0.53,
+          "interpolation": "auto"
+        },
+        {
+          "time": 5.28,
+          "value": 0.24,
+          "interpolation": "auto"
+        },
+        {
+          "time": 5.84,
+          "value": 0.71,
+          "interpolation": "auto"
+        },
+        {
+          "time": 6.37,
+          "value": -0.04,
+          "interpolation": "auto"
+        },
+        {
+          "time": 6.98,
+          "value": -0.63,
+          "interpolation": "auto"
+        },
+        {
+          "time": 7.95,
+          "value": 0.31,
+          "interpolation": "auto"
+        },
+        {
+          "time": 8.6,
+          "value": 1.27,
+          "interpolation": "auto"
+        },
+        {
+          "time": 9.1,
+          "value": 0.24,
+          "interpolation": "auto"
+        },
+        {
+          "time": 9.57,
+          "value": 0.71,
+          "interpolation": "auto"
+        },
+        {
+          "time": 10.28,
+          "value": -1.05,
+          "interpolation": "auto"
+        },
+        {
+          "time": 10.97,
+          "value": -0.94,
+          "interpolation": "auto"
+        },
+        {
+          "time": 11.58,
+          "value": 0.42,
+          "interpolation": "auto"
+        },
+        {
+          "time": 12,
+          "value": 0,
+          "interpolation": "auto"
+        }
+      ]
+    },
+    {
+      "property": "rotation",
+      "axis": "x",
+      "mode": "relative",
+      "keys": [
+        {
+          "time": 0,
+          "value": 0,
+          "interpolation": "auto"
+        },
+        {
+          "time": 1.4,
+          "value": 0.57,
+          "interpolation": "auto"
+        },
+        {
+          "time": 2.29,
+          "value": -0.48,
+          "interpolation": "auto"
+        },
+        {
+          "time": 2.94,
+          "value": -0.12,
+          "interpolation": "auto"
+        },
+        {
+          "time": 3.56,
+          "value": -1.17,
+          "interpolation": "auto"
+        },
+        {
+          "time": 3.95,
+          "value": -0.39,
+          "interpolation": "auto"
+        },
+        {
+          "time": 5.65,
+          "value": 0.61,
+          "interpolation": "auto"
+        },
+        {
+          "time": 6.35,
+          "value": 0.32,
+          "interpolation": "auto"
+        },
+        {
+          "time": 7.8,
+          "value": -0.59,
+          "interpolation": "auto"
+        },
+        {
+          "time": 8.49,
+          "value": 0.45,
+          "interpolation": "auto"
+        },
+        {
+          "time": 9.28,
+          "value": -0.77,
+          "interpolation": "auto"
+        },
+        {
+          "time": 9.71,
+          "value": -0.36,
+          "interpolation": "auto"
+        },
+        {
+          "time": 10.06,
+          "value": 0.1,
+          "interpolation": "auto"
+        },
+        {
+          "time": 10.41,
+          "value": 0.58,
+          "interpolation": "auto"
+        },
+        {
+          "time": 11.8,
+          "value": 0.09,
+          "interpolation": "auto"
+        },
+        {
+          "time": 12,
+          "value": 0,
+          "interpolation": "auto"
+        }
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "name": "Sea breeze",
+      "time": 3.5
+    },
+    {
+      "name": "Lee of the column",
+      "time": 9.1
+    }
+  ]
+}

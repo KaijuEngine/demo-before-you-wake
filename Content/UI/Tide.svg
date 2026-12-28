@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="56" viewBox="0 0 400 28">
+<defs></defs>
+<path d="M8 12H138 M262 12H392M54 16H138M262 16H346" fill-rule="evenodd" fill="none" stroke="#d19c59" stroke-width="1.6" opacity="1"/>
+<path d="M135 14L146 9L153 14L146 19ZM265 14L254 9L247 14L254 19Z M161 14L179 9L190 14L179 19Z M239 14L221 9L210 14L221 19Z" fill-rule="evenodd" fill="#eda95b" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M200 0L211 14L200 28L189 14Z" fill-rule="evenodd" fill="#e44a25" stroke="#fff4cd" stroke-width="1.5" opacity="1"/>
+<circle cx="200" cy="14" r="2.4" fill="#fff4cd" opacity="1"/>
+
+</svg>

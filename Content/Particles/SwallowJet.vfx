@@ -1,0 +1,351 @@
+{
+  "layers": [
+    {
+      "acceleration": [
+        0,
+        -9.81,
+        0
+      ],
+      "appearance": {
+        "aspect": 4.41,
+        "color": [
+          "#C7F4F4",
+          "#E9FFFF",
+          "#92D7E5"
+        ],
+        "emission": 1.75,
+        "opacity": [
+          0,
+          0.98,
+          0.81,
+          0.63,
+          0
+        ],
+        "opacityRange": [
+          0.73,
+          1
+        ],
+        "shape": "spark",
+        "size": [
+          0.018,
+          0.046,
+          0.021
+        ],
+        "sizeRange": [
+          0.61,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 66,
+      "emission": {
+        "path": [
+          [
+            -0.37,
+            0.01,
+            0
+          ],
+          [
+            -0.28,
+            0.21,
+            0
+          ],
+          [
+            -0.03,
+            0.27,
+            0
+          ],
+          [
+            0.17,
+            0.24,
+            0
+          ],
+          [
+            0.34,
+            0.02,
+            0
+          ],
+          [
+            0.17,
+            -0.24,
+            0
+          ],
+          [
+            0,
+            -0.29,
+            0
+          ],
+          [
+            -0.34,
+            -0.14,
+            0
+          ],
+          [
+            -0.37,
+            0.01,
+            0
+          ]
+        ],
+        "shape": "path"
+      },
+      "lifetime": [
+        0.46,
+        0.67
+      ],
+      "name": "Re-entry",
+      "rate": 93,
+      "space": "local",
+      "spread": [
+        0.48,
+        0.57,
+        0.73
+      ],
+      "velocity": [
+        0,
+        0.07,
+        5.24
+      ]
+    },
+    {
+      "acceleration": [
+        0,
+        -9.81,
+        0
+      ],
+      "appearance": {
+        "aspect": 1.66,
+        "color": [
+          "#FFE1A9",
+          "#FFFFEA",
+          "#BAE8F0"
+        ],
+        "emission": 2.24,
+        "opacity": [
+          0,
+          0.93,
+          0.88,
+          0.78,
+          0
+        ],
+        "opacityRange": [
+          0.73,
+          1
+        ],
+        "shape": "spark",
+        "size": [
+          0.017,
+          0.034,
+          0.021
+        ],
+        "sizeRange": [
+          0.61,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 53,
+      "emission": {
+        "path": [
+          [
+            -0.37,
+            0.01,
+            0
+          ],
+          [
+            -0.28,
+            0.21,
+            0
+          ],
+          [
+            -0.03,
+            0.27,
+            0
+          ],
+          [
+            0.17,
+            0.24,
+            0
+          ],
+          [
+            0.34,
+            0.02,
+            0
+          ],
+          [
+            0.17,
+            -0.24,
+            0
+          ],
+          [
+            0,
+            -0.29,
+            0
+          ],
+          [
+            -0.34,
+            -0.14,
+            0
+          ],
+          [
+            -0.37,
+            0.01,
+            0
+          ]
+        ],
+        "shape": "path"
+      },
+      "lifetime": [
+        0.46,
+        0.63
+      ],
+      "name": "Heavy beads",
+      "rate": 78,
+      "space": "local",
+      "spread": [
+        1.12,
+        0.87,
+        0.87
+      ],
+      "velocity": [
+        0,
+        -0.16,
+        5.09
+      ]
+    },
+    {
+      "acceleration": [
+        0,
+        -9.81,
+        0
+      ],
+      "appearance": {
+        "aspect": 1.52,
+        "color": [
+          "#A2D9E5",
+          "#CCF2EE",
+          "#FFEACA"
+        ],
+        "emission": 1.02,
+        "opacity": [
+          0,
+          0.21,
+          0.17,
+          0
+        ],
+        "opacityRange": [
+          0.73,
+          1
+        ],
+        "shape": "smoke",
+        "size": [
+          0.16,
+          0.32,
+          0.51
+        ],
+        "sizeRange": [
+          0.61,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 15,
+      "emission": {
+        "path": [
+          [
+            -0.37,
+            0.01,
+            0
+          ],
+          [
+            -0.28,
+            0.21,
+            0
+          ],
+          [
+            -0.03,
+            0.27,
+            0
+          ],
+          [
+            0.17,
+            0.24,
+            0
+          ],
+          [
+            0.34,
+            0.02,
+            0
+          ],
+          [
+            0.17,
+            -0.24,
+            0
+          ],
+          [
+            0,
+            -0.29,
+            0
+          ],
+          [
+            -0.34,
+            -0.14,
+            0
+          ],
+          [
+            -0.37,
+            0.01,
+            0
+          ]
+        ],
+        "shape": "path"
+      },
+      "lifetime": [
+        0.28,
+        0.48
+      ],
+      "name": "Entrained air",
+      "rate": 23,
+      "space": "local",
+      "spread": [
+        0.56,
+        0.69,
+        0.51
+      ],
+      "velocity": [
+        0,
+        0.1,
+        4.56
+      ]
+    }
+  ],
+  "name": "SwallowJet",
+  "parameters": [
+    {
+      "default": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Density",
+      "type": "float"
+    }
+  ],
+  "seed": 4832,
+  "version": 1
+}

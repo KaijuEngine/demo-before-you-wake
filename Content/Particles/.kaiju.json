@@ -1,0 +1,29 @@
+{
+  "id": "01a2b67b-37d4-70e5-865c-f0e6a8a366ad",
+  "files": {
+    "CisternSpray.vfx": {
+      "id": "01a2b67b-38a6-7644-ae04-09d56304c957"
+    },
+    "Keystone.vfx": {
+      "id": "01a2b67b-3936-78ff-b1c1-9d5142641ee7"
+    },
+    "Meltemi.kanim": {
+      "id": "01a2b6d0-cd0e-7fdb-92a2-0ffd3eed087b"
+    },
+    "MorningDown.vfx": {
+      "id": "01a2b67b-396f-7865-b4d3-ddcabc3d4f49"
+    },
+    "PineLight.vfx": {
+      "id": "01a2b67b-37d3-7002-b48d-3f7cdef6551c"
+    },
+    "SeaBreeze.kanim": {
+      "id": "01a2b68a-23d9-7e8b-ae7b-d6419370d428"
+    },
+    "SilverFall.vfx": {
+      "id": "01a2b67b-3812-7dbd-9cb6-a5026eb64059"
+    },
+    "SwallowJet.vfx": {
+      "id": "01a2b67b-3852-7927-9059-2c125eb5ff6f"
+    }
+  }
+}

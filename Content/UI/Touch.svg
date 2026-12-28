@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64" viewBox="0 0 800 64">
+<defs><linearGradient id="ink" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#061b21" stop-opacity="0"/><stop offset="8%" stop-color="#061b21" stop-opacity="0.8"/><stop offset="17%" stop-color="#061b21" stop-opacity="0.92"/><stop offset="50%" stop-color="#061b21" stop-opacity="0.94"/><stop offset="83%" stop-color="#061b21" stop-opacity="0.92"/><stop offset="92%" stop-color="#061b21" stop-opacity="0.8"/><stop offset="100%" stop-color="#061b21" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="800" height="64" fill="url(#ink)"/><path d="M51 2H157L103 3Z M51 62H157L103 61Z M749 2H643L698 3Z M749 62H643L698 61Z" fill-rule="evenodd" fill="#eda95b" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M62 10L71 32L62 54L53 32Z M738 10L747 32L738 54L729 32Z" fill-rule="evenodd" fill="none" stroke="#eda95b" stroke-width="1.7" opacity="1"/>
+<path d="M62 23L66 32L62 41L58 32Z M738 23L742 32L738 41L734 32Z" fill-rule="evenodd" fill="#fff4cd" stroke="none" stroke-width="1" opacity="1"/>
+
+</svg>

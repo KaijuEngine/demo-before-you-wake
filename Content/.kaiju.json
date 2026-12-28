@@ -1,0 +1,6145 @@
+{
+  "id": "01a2b669-7d0e-7f3b-a953-a0663eb81329",
+  "files": {
+    "Aegean.material": {
+      "id": "01a2b67b-6657-7e52-bbc0-ccf8d75c581f"
+    },
+    "Aether.material": {
+      "id": "01a2b6b9-3449-746f-b3ad-de6216da9eb0"
+    },
+    "Beyond.material": {
+      "id": "01a2b67b-63e0-7855-9e3f-f587a1b31345"
+    },
+    "Botany.glb": {
+      "id": "01a2b67c-3230-7dc7-bdea-4fbc51cd88a2",
+      "group": "01a2b67c-3230-7dc7-bdea-4fbc51cd88a2",
+      "mesh": {
+        "ReimportSource": "Imports/Botany.glb",
+        "Submeshes": [
+          {
+            "Key": "pine",
+            "Name": "pine",
+            "Material": "01a2b67c-323e-7460-a6a8-8c52a91e0b8e",
+            "NodeName": "pine",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "poppy",
+            "Name": "poppy",
+            "Material": "01a2b67c-323e-7460-a6a8-8c52a91e0b8e",
+            "NodeName": "poppy",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "cliff",
+            "Name": "cliff",
+            "Material": "01a2b67c-323e-7460-a6a8-8c52a91e0b8e",
+            "NodeName": "cliff",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Botany_pine_mat.material": {
+      "id": "01a2b67c-323e-7460-a6a8-8c52a91e0b8e",
+      "group": "01a2b67c-3230-7dc7-bdea-4fbc51cd88a2"
+    },
+    "Brine.png": {
+      "id": "01a2b6bc-a2e1-797c-98e2-bb47051358a4"
+    },
+    "Bronze.material": {
+      "id": "01a2b67b-5646-76f1-ab87-d7492413e666"
+    },
+    "Calcite.png": {
+      "id": "01a2b685-5f80-77f9-9dfb-a155bab7f64b"
+    },
+    "CalcitePores.png": {
+      "id": "01a2b6b9-19e6-760b-b68b-6134842e98bd"
+    },
+    "CalciteRelief.png": {
+      "id": "01a2b685-6064-758e-930b-68dbce28698c"
+    },
+    "Capparis.glb": {
+      "id": "01a2b6eb-c82d-7260-8f49-b083a14807e5",
+      "group": "01a2b6eb-c82d-7260-8f49-b083a14807e5",
+      "mesh": {
+        "ReimportSource": "Imports/Capparis.glb",
+        "Submeshes": [
+          {
+            "Key": "seasalt",
+            "Name": "seasalt",
+            "Material": "01a2b6eb-c831-7ced-8369-4a624253b4cf",
+            "NodeName": "seasalt",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "wildrose",
+            "Name": "wildrose",
+            "Material": "01a2b6eb-c831-7ced-8369-4a624253b4cf",
+            "NodeName": "wildrose",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Capparis_seasalt_mat.material": {
+      "id": "01a2b6eb-c831-7ced-8369-4a624253b4cf",
+      "group": "01a2b6eb-c82d-7260-8f49-b083a14807e5"
+    },
+    "Capstan.glb": {
+      "id": "01a2b6e5-29a1-7630-9c75-95492e43f55a",
+      "group": "01a2b6e5-29a1-7630-9c75-95492e43f55a",
+      "mesh": {
+        "ReimportSource": "Imports/Capstan.glb",
+        "Submeshes": [
+          {
+            "Key": "carillon",
+            "Name": "carillon",
+            "Material": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+            "NodeName": "carillon",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "riser",
+            "Name": "riser",
+            "Material": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+            "NodeName": "riser",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "rackslide",
+            "Name": "rackslide",
+            "Material": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+            "NodeName": "rackslide",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "rackport",
+            "Name": "rackport",
+            "Material": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+            "NodeName": "rackport",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "windlass",
+            "Name": "windlass",
+            "Material": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+            "NodeName": "windlass",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "coupling",
+            "Name": "coupling",
+            "Material": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+            "NodeName": "coupling",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "flutedshade",
+            "Name": "flutedshade",
+            "Material": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+            "NodeName": "flutedshade",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "pearl",
+            "Name": "pearl",
+            "Material": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+            "NodeName": "pearl",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Capstan_rackslide_mat.material": {
+      "id": "01a2b6e5-29a9-7277-9c90-83b82f5271af",
+      "group": "01a2b6e5-29a1-7630-9c75-95492e43f55a"
+    },
+    "Circuit.glb": {
+      "id": "01a2b684-4420-720d-9da0-001ceeff86ef",
+      "group": "01a2b684-4420-720d-9da0-001ceeff86ef",
+      "mesh": {
+        "ReimportSource": "Imports/Circuit.glb",
+        "Submeshes": [
+          {
+            "Key": "window",
+            "Name": "window",
+            "Material": "01a2b684-4424-7f7f-b8b0-eaac9ff89332",
+            "NodeName": "window",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "crest",
+            "Name": "crest",
+            "Material": "01a2b684-4424-7f7f-b8b0-eaac9ff89332",
+            "NodeName": "crest",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "shaft",
+            "Name": "shaft",
+            "Material": "01a2b684-4424-7f7f-b8b0-eaac9ff89332",
+            "NodeName": "shaft",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "bridge",
+            "Name": "bridge",
+            "Material": "01a2b684-4424-7f7f-b8b0-eaac9ff89332",
+            "NodeName": "bridge",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "beam",
+            "Name": "beam",
+            "Material": "01a2b684-4424-7f7f-b8b0-eaac9ff89332",
+            "NodeName": "beam",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "ceramic",
+            "Name": "ceramic",
+            "Material": "01a2b684-4424-7f7f-b8b0-eaac9ff89332",
+            "NodeName": "ceramic",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Circuit_window_mat.material": {
+      "id": "01a2b684-4424-7f7f-b8b0-eaac9ff89332",
+      "group": "01a2b684-4420-720d-9da0-001ceeff86ef"
+    },
+    "Cirrus.png": {
+      "id": "01a2b6b9-2425-7006-bfe1-9fe6808b24f4"
+    },
+    "ColdSlip.png": {
+      "id": "01a2b685-71e3-7ef5-bcd0-0493639f0eb8"
+    },
+    "Devices.glb": {
+      "id": "01a2b67c-340e-772b-b0ad-9d0e788620a4",
+      "group": "01a2b67c-340e-772b-b0ad-9d0e788620a4",
+      "mesh": {
+        "ReimportSource": "Imports/Devices.glb",
+        "Submeshes": [
+          {
+            "Key": "dial",
+            "Name": "dial",
+            "Material": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+            "NodeName": "dial",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "collar",
+            "Name": "collar",
+            "Material": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+            "NodeName": "collar",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "joint",
+            "Name": "joint",
+            "Material": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+            "NodeName": "joint",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "spout",
+            "Name": "spout",
+            "Material": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+            "NodeName": "spout",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "wheel",
+            "Name": "wheel",
+            "Material": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+            "NodeName": "wheel",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "gate",
+            "Name": "gate",
+            "Material": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+            "NodeName": "gate",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "stamp",
+            "Name": "stamp",
+            "Material": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+            "NodeName": "stamp",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "swallow",
+            "Name": "swallow",
+            "Material": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+            "NodeName": "swallow",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Devices_dial_mat.material": {
+      "id": "01a2b67c-3419-7a79-a003-f6ef5d80a009",
+      "group": "01a2b67c-340e-772b-b0ad-9d0e788620a4"
+    },
+    "Figarium.glb": {
+      "id": "01a2b6d3-c847-73fc-a86e-df67c2ba806f",
+      "group": "01a2b6d3-c847-73fc-a86e-df67c2ba806f",
+      "mesh": {
+        "ReimportSource": "Imports/Figarium.glb",
+        "Submeshes": [
+          {
+            "Key": "figbrace",
+            "Name": "figbrace",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figbrace",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figanklet",
+            "Name": "figanklet",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figanklet",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figarch",
+            "Name": "figarch",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figarch",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figbeam",
+            "Name": "figbeam",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figbeam",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figfissure",
+            "Name": "figfissure",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figfissure",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figshoot",
+            "Name": "figshoot",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figshoot",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figtip",
+            "Name": "figtip",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figtip",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figveil",
+            "Name": "figveil",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figveil",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figlace",
+            "Name": "figlace",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figlace",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figfern",
+            "Name": "figfern",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figfern",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figmoss",
+            "Name": "figmoss",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figmoss",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "figmantle",
+            "Name": "figmantle",
+            "Material": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+            "NodeName": "figmantle",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Figarium_figbrace_mat.material": {
+      "id": "01a2b6d3-c850-7cba-a0e1-80b7610476bf",
+      "group": "01a2b6d3-c847-73fc-a86e-df67c2ba806f"
+    },
+    "Fixtures.glb": {
+      "id": "01a2b684-42fd-7036-abad-3c69212ff856",
+      "group": "01a2b684-42fd-7036-abad-3c69212ff856",
+      "mesh": {
+        "ReimportSource": "Imports/Fixtures.glb",
+        "Submeshes": [
+          {
+            "Key": "pedestal",
+            "Name": "pedestal",
+            "Material": "01a2b684-4305-798c-865f-0234244a21d0",
+            "NodeName": "pedestal",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "shelter",
+            "Name": "shelter",
+            "Material": "01a2b684-4305-798c-865f-0234244a21d0",
+            "NodeName": "shelter",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "threshold",
+            "Name": "threshold",
+            "Material": "01a2b684-4305-798c-865f-0234244a21d0",
+            "NodeName": "threshold",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "trough",
+            "Name": "trough",
+            "Material": "01a2b684-4305-798c-865f-0234244a21d0",
+            "NodeName": "trough",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "bellbath",
+            "Name": "bellbath",
+            "Material": "01a2b684-4305-798c-865f-0234244a21d0",
+            "NodeName": "bellbath",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Fixtures_pedestal_mat.material": {
+      "id": "01a2b684-4305-798c-865f-0234244a21d0",
+      "group": "01a2b684-42fd-7036-abad-3c69212ff856"
+    },
+    "Flecks.material": {
+      "id": "01a2b6bc-c0c6-71a9-b94b-487562ad54e9"
+    },
+    "Fresco.glb": {
+      "id": "01a2b6cd-561a-7bed-b3d4-332222cac67f",
+      "group": "01a2b6cd-561a-7bed-b3d4-332222cac67f",
+      "mesh": {
+        "Submeshes": [
+          {
+            "Key": "diptych",
+            "Name": "diptych",
+            "Material": "01a2b6cd-5621-7205-8789-2062ce15c747",
+            "NodeName": "diptych",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Fresco_mat.material": {
+      "id": "01a2b6cd-5621-7205-8789-2062ce15c747",
+      "group": "01a2b6cd-561a-7bed-b3d4-332222cac67f"
+    },
+    "Glaze.glb": {
+      "id": "01a2b680-e21c-72ae-ac1a-4827b0303cf9",
+      "group": "01a2b680-e21c-72ae-ac1a-4827b0303cf9",
+      "mesh": {
+        "ReimportSource": "Imports/Glaze.glb",
+        "Submeshes": [
+          {
+            "Key": "tileface",
+            "Name": "tileface",
+            "Material": "01a2b680-e224-70b4-a96a-d79ad6ad9b5e",
+            "NodeName": "tileface",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "tilebed",
+            "Name": "tilebed",
+            "Material": "01a2b680-e224-70b4-a96a-d79ad6ad9b5e",
+            "NodeName": "tilebed",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "tumbler",
+            "Name": "tumbler",
+            "Material": "01a2b680-e224-70b4-a96a-d79ad6ad9b5e",
+            "NodeName": "tumbler",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "ripples",
+            "Name": "ripples",
+            "Material": "01a2b680-e224-70b4-a96a-d79ad6ad9b5e",
+            "NodeName": "ripples",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "request",
+            "Name": "request",
+            "Material": "01a2b680-e224-70b4-a96a-d79ad6ad9b5e",
+            "NodeName": "request",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Glaze.material": {
+      "id": "01a2b67b-5f98-72cb-b812-f8c56f77307c"
+    },
+    "Glaze_tileface_mat.material": {
+      "id": "01a2b680-e224-70b4-a96a-d79ad6ad9b5e",
+      "group": "01a2b680-e21c-72ae-ac1a-4827b0303cf9"
+    },
+    "Grove.glb": {
+      "id": "01a2b682-60d7-7452-80c6-cbb84bbda516",
+      "group": "01a2b682-60d7-7452-80c6-cbb84bbda516",
+      "mesh": {
+        "ReimportSource": "Imports/Grove.glb",
+        "Submeshes": [
+          {
+            "Key": "olive",
+            "Name": "olive",
+            "Material": "01a2b682-60df-7356-8353-915c935c0fd5",
+            "NodeName": "olive",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "cypress",
+            "Name": "cypress",
+            "Material": "01a2b682-60df-7356-8353-915c935c0fd5",
+            "NodeName": "cypress",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "fig",
+            "Name": "fig",
+            "Material": "01a2b682-60df-7356-8353-915c935c0fd5",
+            "NodeName": "fig",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "grass",
+            "Name": "grass",
+            "Material": "01a2b682-60df-7356-8353-915c935c0fd5",
+            "NodeName": "grass",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "caper",
+            "Name": "caper",
+            "Material": "01a2b682-60df-7356-8353-915c935c0fd5",
+            "NodeName": "caper",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Grove_olive_mat.material": {
+      "id": "01a2b682-60df-7356-8353-915c935c0fd5",
+      "group": "01a2b682-60d7-7452-80c6-cbb84bbda516"
+    },
+    "Headlands.glb": {
+      "id": "01a2b6bb-ecc1-7fe6-b967-9b6b2dfcf6b7",
+      "group": "01a2b6bb-ecc1-7fe6-b967-9b6b2dfcf6b7",
+      "mesh": {
+        "ReimportSource": "Imports/Headlands.glb",
+        "Submeshes": [
+          {
+            "Key": "thymehill",
+            "Name": "thymeHill",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "thymeHill",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lanternhill",
+            "Name": "lanternHill",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "lanternHill",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "quarryhill",
+            "Name": "quarryHill",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "quarryHill",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "juniper",
+            "Name": "juniper",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "juniper",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "brow",
+            "Name": "brow",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "brow",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "scarp",
+            "Name": "scarp",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "scarp",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "needle",
+            "Name": "needle",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "needle",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "fang",
+            "Name": "fang",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "fang",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "breach",
+            "Name": "breach",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "breach",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "hollow",
+            "Name": "hollow",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "hollow",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "oysterbank",
+            "Name": "oysterBank",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "oysterBank",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "wardshield",
+            "Name": "wardShield",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "wardShield",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "wardshelter",
+            "Name": "wardShelter",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "wardShelter",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "washrock",
+            "Name": "washrock",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "washrock",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "reef",
+            "Name": "reef",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "reef",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "wrack",
+            "Name": "wrack",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "wrack",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "surge",
+            "Name": "surge",
+            "Material": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+            "NodeName": "surge",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Headlands_thymeHill_mat.material": {
+      "id": "01a2b6bb-ecd0-7a3a-8c78-e3104310ef22",
+      "group": "01a2b6bb-ecc1-7fe6-b967-9b6b2dfcf6b7"
+    },
+    "Hyalos.material": {
+      "id": "01a2b6b7-30e8-7cc6-983f-d96646a7a015"
+    },
+    "HyalosCut.png": {
+      "id": "01a2b6b7-3058-7d21-bf42-6588f5b5661d"
+    },
+    "HyalosInlay.png": {
+      "id": "01a2b6b7-2f91-79ac-9707-c40d182ffc3f"
+    },
+    "Inlay.glb": {
+      "id": "01a2b693-734b-74ba-9fa1-9977c441522d",
+      "group": "01a2b693-734b-74ba-9fa1-9977c441522d",
+      "mesh": {
+        "ReimportSource": "Imports/Inlay.glb",
+        "Submeshes": [
+          {
+            "Key": "bore",
+            "Name": "bore",
+            "Material": "01a2b693-734f-7956-99a6-0d1c5aac40da",
+            "NodeName": "bore",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "well",
+            "Name": "well",
+            "Material": "01a2b693-734f-7956-99a6-0d1c5aac40da",
+            "NodeName": "well",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "fret",
+            "Name": "fret",
+            "Material": "01a2b693-734f-7956-99a6-0d1c5aac40da",
+            "NodeName": "fret",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "rest",
+            "Name": "rest",
+            "Material": "01a2b693-734f-7956-99a6-0d1c5aac40da",
+            "NodeName": "rest",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "bracket",
+            "Name": "bracket",
+            "Material": "01a2b693-734f-7956-99a6-0d1c5aac40da",
+            "NodeName": "bracket",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "sill",
+            "Name": "sill",
+            "Material": "01a2b693-734f-7956-99a6-0d1c5aac40da",
+            "NodeName": "sill",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Inlay_bore_mat.material": {
+      "id": "01a2b693-734f-7956-99a6-0d1c5aac40da",
+      "group": "01a2b693-734b-74ba-9fa1-9977c441522d"
+    },
+    "Inspection.material": {
+      "id": "01a2b67b-73aa-73f6-9aa5-46cf089e679c"
+    },
+    "Intaglio.png": {
+      "id": "01a2b6cb-d4b9-7dd4-8adf-a839f8282516"
+    },
+    "Intonaco.material": {
+      "id": "01a2b6cb-d611-7a24-b608-7a46f4afe11d"
+    },
+    "Lacuna.glb": {
+      "id": "01a2b6b9-3e9d-7a0d-8307-be0940db8c11",
+      "group": "01a2b6b9-3e9d-7a0d-8307-be0940db8c11",
+      "mesh": {
+        "ReimportSource": "Imports/Lacuna.glb",
+        "Submeshes": [
+          {
+            "Key": "sidelight",
+            "Name": "sidelight",
+            "Material": "01a2b6b9-3ea4-700c-b9f6-152d5e439f54",
+            "NodeName": "sidelight",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "atriumdisk",
+            "Name": "atriumdisk",
+            "Material": "01a2b6b9-3ea4-700c-b9f6-152d5e439f54",
+            "NodeName": "atriumdisk",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "atriumborder",
+            "Name": "atriumborder",
+            "Material": "01a2b6b9-3ea4-700c-b9f6-152d5e439f54",
+            "NodeName": "atriumborder",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "milkglass",
+            "Name": "milkglass",
+            "Material": "01a2b6b9-3ea4-700c-b9f6-152d5e439f54",
+            "NodeName": "milkglass",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "transom",
+            "Name": "transom",
+            "Material": "01a2b6b9-3ea4-700c-b9f6-152d5e439f54",
+            "NodeName": "transom",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "cartouche",
+            "Name": "cartouche",
+            "Material": "01a2b6b9-3ea4-700c-b9f6-152d5e439f54",
+            "NodeName": "cartouche",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "serpentine",
+            "Name": "serpentine",
+            "Material": "01a2b6b9-3ea4-700c-b9f6-152d5e439f54",
+            "NodeName": "serpentine",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Lacuna_atriumdisk_mat.material": {
+      "id": "01a2b6b9-3ea4-700c-b9f6-152d5e439f54",
+      "group": "01a2b6b9-3e9d-7a0d-8307-be0940db8c11"
+    },
+    "Lumen.glb": {
+      "id": "01a2b6b3-f9a9-7214-ae7b-c600435686f0",
+      "group": "01a2b6b3-f9a9-7214-ae7b-c600435686f0",
+      "mesh": {
+        "ReimportSource": "Imports/Lumen.glb",
+        "Submeshes": [
+          {
+            "Key": "lithos000",
+            "Name": "lithos000",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos000",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos001",
+            "Name": "lithos001",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos001",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos002",
+            "Name": "lithos002",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos002",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos003",
+            "Name": "lithos003",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos003",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos004",
+            "Name": "lithos004",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos004",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos005",
+            "Name": "lithos005",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos005",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos006",
+            "Name": "lithos006",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos006",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos007",
+            "Name": "lithos007",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos007",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos008",
+            "Name": "lithos008",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos008",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos009",
+            "Name": "lithos009",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos009",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos010",
+            "Name": "lithos010",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos010",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos011",
+            "Name": "lithos011",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos011",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos012",
+            "Name": "lithos012",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos012",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos013",
+            "Name": "lithos013",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos013",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos014",
+            "Name": "lithos014",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos014",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos015",
+            "Name": "lithos015",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos015",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos016",
+            "Name": "lithos016",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos016",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos017",
+            "Name": "lithos017",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos017",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos018",
+            "Name": "lithos018",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos018",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos019",
+            "Name": "lithos019",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos019",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos020",
+            "Name": "lithos020",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos020",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos021",
+            "Name": "lithos021",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos021",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos022",
+            "Name": "lithos022",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos022",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos023",
+            "Name": "lithos023",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos023",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos024",
+            "Name": "lithos024",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos024",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos025",
+            "Name": "lithos025",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos025",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos026",
+            "Name": "lithos026",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos026",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos027",
+            "Name": "lithos027",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos027",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos028",
+            "Name": "lithos028",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos028",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos029",
+            "Name": "lithos029",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos029",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos030",
+            "Name": "lithos030",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos030",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos031",
+            "Name": "lithos031",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos031",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos032",
+            "Name": "lithos032",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos032",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos033",
+            "Name": "lithos033",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos033",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos034",
+            "Name": "lithos034",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos034",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos035",
+            "Name": "lithos035",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos035",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos036",
+            "Name": "lithos036",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos036",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos037",
+            "Name": "lithos037",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos037",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos038",
+            "Name": "lithos038",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos038",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos039",
+            "Name": "lithos039",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos039",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos040",
+            "Name": "lithos040",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos040",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos041",
+            "Name": "lithos041",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos041",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos042",
+            "Name": "lithos042",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos042",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos043",
+            "Name": "lithos043",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos043",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos044",
+            "Name": "lithos044",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos044",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos045",
+            "Name": "lithos045",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos045",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos046",
+            "Name": "lithos046",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos046",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos047",
+            "Name": "lithos047",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos047",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos048",
+            "Name": "lithos048",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos048",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lithos049",
+            "Name": "lithos049",
+            "Material": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+            "NodeName": "lithos049",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Lumen_lithos000_mat.material": {
+      "id": "01a2b6b3-f9bc-7a9b-a755-032467de3ee8",
+      "group": "01a2b6b3-f9a9-7214-ae7b-c600435686f0"
+    },
+    "Machines.glb": {
+      "id": "01a2b683-7412-7ee4-83b7-815746a7ed39",
+      "group": "01a2b683-7412-7ee4-83b7-815746a7ed39",
+      "mesh": {
+        "ReimportSource": "Imports/Machines.glb",
+        "Submeshes": [
+          {
+            "Key": "bell",
+            "Name": "bell",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "bell",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "weight",
+            "Name": "weight",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "weight",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "cradle",
+            "Name": "cradle",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "cradle",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "handle",
+            "Name": "handle",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "handle",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "catch",
+            "Name": "catch",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "catch",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "pipe",
+            "Name": "pipe",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "pipe",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "manifold",
+            "Name": "manifold",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "manifold",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "glass",
+            "Name": "glass",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "glass",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "ripple",
+            "Name": "ripple",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "ripple",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "cup",
+            "Name": "cup",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "cup",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "yeast",
+            "Name": "yeast",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "yeast",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "shutterl",
+            "Name": "shutterL",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "shutterL",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "shutterr",
+            "Name": "shutterR",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "shutterR",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "domino",
+            "Name": "domino",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "domino",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "domino25",
+            "Name": "domino25",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "domino25",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "domino55",
+            "Name": "domino55",
+            "Material": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+            "NodeName": "domino55",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Machines_bell_mat.material": {
+      "id": "01a2b683-741a-7c2d-a304-44c0d9b7d335",
+      "group": "01a2b683-7412-7ee4-83b7-815746a7ed39"
+    },
+    "Main.stage": {
+      "id": "257db5f1-f3b8-4799-856c-84c7c85f7d5e"
+    },
+    "Maps.glb": {
+      "id": "01a2b6ce-9baf-72cc-adea-b3b13d0f80bd",
+      "group": "01a2b6ce-9baf-72cc-adea-b3b13d0f80bd",
+      "mesh": {
+        "Submeshes": [
+          {
+            "Key": "tileface0",
+            "Name": "tileface0",
+            "Material": "01a2b6ce-9bb4-7e36-a37b-bac9ab4fe520",
+            "NodeName": "tileface0",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "tileface1",
+            "Name": "tileface1",
+            "Material": "01a2b6ce-9bb4-7e36-a37b-bac9ab4fe520",
+            "NodeName": "tileface1",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "tileface2",
+            "Name": "tileface2",
+            "Material": "01a2b6ce-9bb4-7e36-a37b-bac9ab4fe520",
+            "NodeName": "tileface2",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Maps_tileface0_mat.material": {
+      "id": "01a2b6ce-9bb4-7e36-a37b-bac9ab4fe520",
+      "group": "01a2b6ce-9baf-72cc-adea-b3b13d0f80bd"
+    },
+    "Marble.glb": {
+      "id": "01a2b67a-500b-7adb-92a4-39c5b8a0f579",
+      "group": "01a2b67a-500b-7adb-92a4-39c5b8a0f579",
+      "mesh": {
+        "Submeshes": [
+          {
+            "Key": "block",
+            "Name": "block",
+            "Material": "01a2b67a-500f-77d8-8fa9-861e5c98970a",
+            "NodeName": "block",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "slab",
+            "Name": "slab",
+            "Material": "01a2b67a-500f-77d8-8fa9-861e5c98970a",
+            "NodeName": "slab",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Marble_block_mat.material": {
+      "id": "01a2b67a-500f-77d8-8fa9-861e5c98970a",
+      "group": "01a2b67a-500b-7adb-92a4-39c5b8a0f579"
+    },
+    "Masonry.glb": {
+      "id": "01a2b682-5ece-7e85-9aa3-97e0643105da",
+      "group": "01a2b682-5ece-7e85-9aa3-97e0643105da",
+      "mesh": {
+        "ReimportSource": "Imports/Masonry.glb",
+        "Submeshes": [
+          {
+            "Key": "tread",
+            "Name": "tread",
+            "Material": "01a2b682-5ed6-7610-bf05-ec8203da6a4e",
+            "NodeName": "tread",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "rill",
+            "Name": "rill",
+            "Material": "01a2b682-5ed6-7610-bf05-ec8203da6a4e",
+            "NodeName": "rill",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "parapet",
+            "Name": "parapet",
+            "Material": "01a2b682-5ed6-7610-bf05-ec8203da6a4e",
+            "NodeName": "parapet",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "seat",
+            "Name": "seat",
+            "Material": "01a2b682-5ed6-7610-bf05-ec8203da6a4e",
+            "NodeName": "seat",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "pier",
+            "Name": "pier",
+            "Material": "01a2b682-5ed6-7610-bf05-ec8203da6a4e",
+            "NodeName": "pier",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "outcrop",
+            "Name": "outcrop",
+            "Material": "01a2b682-5ed6-7610-bf05-ec8203da6a4e",
+            "NodeName": "outcrop",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "rupture",
+            "Name": "rupture",
+            "Material": "01a2b682-5ed6-7610-bf05-ec8203da6a4e",
+            "NodeName": "rupture",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Masonry_tread_mat.material": {
+      "id": "01a2b682-5ed6-7610-bf05-ec8203da6a4e",
+      "group": "01a2b682-5ece-7e85-9aa3-97e0643105da"
+    },
+    "Meridian.glb": {
+      "id": "01a2b6da-8b45-74ba-9ada-e00b9655d524",
+      "group": "01a2b6da-8b45-74ba-9ada-e00b9655d524",
+      "mesh": {
+        "ReimportSource": "Imports/Meridian.glb",
+        "Submeshes": [
+          {
+            "Key": "eyelid",
+            "Name": "eyelid",
+            "Material": "01a2b6da-8b4c-710f-b6c3-5faecf0e521b",
+            "NodeName": "eyelid",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "hangerbeam",
+            "Name": "hangerbeam",
+            "Material": "01a2b6da-8b4c-710f-b6c3-5faecf0e521b",
+            "NodeName": "hangerbeam",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "heliostat",
+            "Name": "heliostat",
+            "Material": "01a2b6da-8b4c-710f-b6c3-5faecf0e521b",
+            "NodeName": "heliostat",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "sunmirror",
+            "Name": "sunmirror",
+            "Material": "01a2b6da-8b4c-710f-b6c3-5faecf0e521b",
+            "NodeName": "sunmirror",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "gnomon",
+            "Name": "gnomon",
+            "Material": "01a2b6da-8b4c-710f-b6c3-5faecf0e521b",
+            "NodeName": "gnomon",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Meridian_eyelid_mat.material": {
+      "id": "01a2b6da-8b4c-710f-b6c3-5faecf0e521b",
+      "group": "01a2b6da-8b45-74ba-9ada-e00b9655d524"
+    },
+    "Myrtle.material": {
+      "id": "01a2b67b-5b23-7e06-919c-d8546cdf5bd7"
+    },
+    "MyrtleGrain.png": {
+      "id": "01a2b6b9-1e1a-7939-847f-195e40b3d5f0"
+    },
+    "Opus.material": {
+      "id": "01a2b6b7-2b10-7f09-8904-c57107b6d860"
+    },
+    "OpusCut.png": {
+      "id": "01a2b6b7-2a6e-7da2-9888-762c65dd5753"
+    },
+    "OpusInlay.png": {
+      "id": "01a2b6b7-29ae-795d-abb2-68a882e32ec8"
+    },
+    "Ostraca.glb": {
+      "id": "01a2b6cd-69c0-73ae-a450-54e4701bad9b",
+      "group": "01a2b6cd-69c0-73ae-a450-54e4701bad9b",
+      "mesh": {
+        "Submeshes": [
+          {
+            "Key": "slipnikos",
+            "Name": "slipNikos",
+            "Material": "01a2b6cd-69c5-7fc7-b1ef-98a99d11866f",
+            "NodeName": "slipNikos",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "slipione",
+            "Name": "slipIone",
+            "Material": "01a2b6cd-69c5-7fc7-b1ef-98a99d11866f",
+            "NodeName": "slipIone",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "slipeleni",
+            "Name": "slipEleni",
+            "Material": "01a2b6cd-69c5-7fc7-b1ef-98a99d11866f",
+            "NodeName": "slipEleni",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "slipmanos",
+            "Name": "slipManos",
+            "Material": "01a2b6cd-69c5-7fc7-b1ef-98a99d11866f",
+            "NodeName": "slipManos",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "slipnight",
+            "Name": "slipNight",
+            "Material": "01a2b6cd-69c5-7fc7-b1ef-98a99d11866f",
+            "NodeName": "slipNight",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "slipspring",
+            "Name": "slipSpring",
+            "Material": "01a2b6cd-69c5-7fc7-b1ef-98a99d11866f",
+            "NodeName": "slipSpring",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "slipeast",
+            "Name": "slipEast",
+            "Material": "01a2b6cd-69c5-7fc7-b1ef-98a99d11866f",
+            "NodeName": "slipEast",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Ostraca.material": {
+      "id": "01a2b6cd-0b6f-7422-a927-f7a8c550ea37"
+    },
+    "OstracaCut.png": {
+      "id": "01a2b6cd-0aa3-7161-a6a7-b3245ee3ddcc"
+    },
+    "OstracaInlay.png": {
+      "id": "01a2b6cd-098c-76c8-b440-813359ec2722"
+    },
+    "Ostraca_slipNikos_mat.material": {
+      "id": "01a2b6cd-69c5-7fc7-b1ef-98a99d11866f",
+      "group": "01a2b6cd-69c0-73ae-a450-54e4701bad9b"
+    },
+    "Parietal.png": {
+      "id": "01a2b6cb-d284-7ac2-b237-bd11d4eaadef"
+    },
+    "Patina.png": {
+      "id": "01a2b685-6186-7be0-b7a8-84ee481e0b13"
+    },
+    "PatinaPores.png": {
+      "id": "01a2b6b9-1d3c-7def-a1e1-7294964fae0b"
+    },
+    "PatinaRelief.png": {
+      "id": "01a2b685-6279-7e90-8a5a-259a37ef2569"
+    },
+    "Relics.glb": {
+      "id": "01a2b6c2-6daf-792a-bd58-7c30100c72be",
+      "group": "01a2b6c2-6daf-792a-bd58-7c30100c72be",
+      "mesh": {
+        "ReimportSource": "Imports/Relics.glb",
+        "Submeshes": [
+          {
+            "Key": "hanger",
+            "Name": "hanger",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "hanger",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "plinth",
+            "Name": "plinth",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "plinth",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "fulcrum",
+            "Name": "fulcrum",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "fulcrum",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "racebed",
+            "Name": "racebed",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "racebed",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "pitcher",
+            "Name": "pitcher",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "pitcher",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "teaclay",
+            "Name": "teaclay",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "teaclay",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "sliptest",
+            "Name": "sliptest",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "sliptest",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "press",
+            "Name": "press",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "press",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "looptool",
+            "Name": "looptool",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "looptool",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "dish",
+            "Name": "dish",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "dish",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "spoon",
+            "Name": "spoon",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "spoon",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "countboard",
+            "Name": "countboard",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "countboard",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "chalk",
+            "Name": "chalk",
+            "Material": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+            "NodeName": "chalk",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Relics_hanger_mat.material": {
+      "id": "01a2b6c2-6db4-7e4d-ae8c-d6fc3e0e9b9d",
+      "group": "01a2b6c2-6daf-792a-bd58-7c30100c72be"
+    },
+    "Return.png": {
+      "id": "01a2b685-5e24-71fb-be6f-61ee47031764"
+    },
+    "Ruins.glb": {
+      "id": "01a2b6bb-fac3-7b67-9a47-00328bfa53aa",
+      "group": "01a2b6bb-fac3-7b67-9a47-00328bfa53aa",
+      "mesh": {
+        "ReimportSource": "Imports/Ruins.glb",
+        "Submeshes": [
+          {
+            "Key": "remnant",
+            "Name": "remnant",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "remnant",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "roof",
+            "Name": "roof",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "roof",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "marineband",
+            "Name": "marineband",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "marineband",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "stucco",
+            "Name": "stucco",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "stucco",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "vertebra",
+            "Name": "vertebra",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "vertebra",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "fallen",
+            "Name": "fallen",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "fallen",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "debris",
+            "Name": "debris",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "debris",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "sprung",
+            "Name": "sprung",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "sprung",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "acroterion",
+            "Name": "acroterion",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "acroterion",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "capping",
+            "Name": "capping",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "capping",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "corniche",
+            "Name": "corniche",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "corniche",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "mensa",
+            "Name": "mensa",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "mensa",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "springedge",
+            "Name": "springedge",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "springedge",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "colonnette",
+            "Name": "colonnette",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "colonnette",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lunette",
+            "Name": "lunette",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "lunette",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "verge",
+            "Name": "verge",
+            "Material": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+            "NodeName": "verge",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Ruins_remnant_mat.material": {
+      "id": "01a2b6bb-faca-7860-8f78-d43c5e7a164b",
+      "group": "01a2b6bb-fac3-7b67-9a47-00328bfa53aa"
+    },
+    "Runlets.png": {
+      "id": "01a2b6bc-a5c1-7969-95d9-8355ef9a8322"
+    },
+    "Salt.material": {
+      "id": "01a2b6c1-63fb-756b-87b6-62dd083c0286"
+    },
+    "Seals.glb": {
+      "id": "01a2b68e-b36f-7e12-8012-25ce754fe47f",
+      "group": "01a2b68e-b36f-7e12-8012-25ce754fe47f",
+      "mesh": {
+        "ReimportSource": "Imports/Seals.glb",
+        "Submeshes": [
+          {
+            "Key": "swift",
+            "Name": "swift",
+            "Material": "01a2b68e-b377-7027-b436-a5a225a345a3",
+            "NodeName": "swift",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "aries",
+            "Name": "aries",
+            "Material": "01a2b68e-b377-7027-b436-a5a225a345a3",
+            "NodeName": "aries",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "bee",
+            "Name": "bee",
+            "Material": "01a2b68e-b377-7027-b436-a5a225a345a3",
+            "NodeName": "bee",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "seal",
+            "Name": "seal",
+            "Material": "01a2b68e-b377-7027-b436-a5a225a345a3",
+            "NodeName": "seal",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "doorleaf",
+            "Name": "doorleaf",
+            "Material": "01a2b68e-b377-7027-b436-a5a225a345a3",
+            "NodeName": "doorleaf",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "froth",
+            "Name": "froth",
+            "Material": "01a2b68e-b377-7027-b436-a5a225a345a3",
+            "NodeName": "froth",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "drop",
+            "Name": "drop",
+            "Material": "01a2b68e-b377-7027-b436-a5a225a345a3",
+            "NodeName": "drop",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Seals_swift_mat.material": {
+      "id": "01a2b68e-b377-7027-b436-a5a225a345a3",
+      "group": "01a2b68e-b36f-7e12-8012-25ce754fe47f"
+    },
+    "Shore.glb": {
+      "id": "01a2b67c-3627-7a6b-bac0-01304e3187b6",
+      "group": "01a2b67c-3627-7a6b-bac0-01304e3187b6",
+      "mesh": {
+        "ReimportSource": "Imports/Shore.glb",
+        "Submeshes": [
+          {
+            "Key": "face",
+            "Name": "face",
+            "Material": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+            "NodeName": "face",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "iris",
+            "Name": "iris",
+            "Material": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+            "NodeName": "iris",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "sky",
+            "Name": "sky",
+            "Material": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+            "NodeName": "sky",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "aegean",
+            "Name": "aegean",
+            "Material": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+            "NodeName": "aegean",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "bath",
+            "Name": "bath",
+            "Material": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+            "NodeName": "bath",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "cascade",
+            "Name": "cascade",
+            "Material": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+            "NodeName": "cascade",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "jet",
+            "Name": "jet",
+            "Material": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+            "NodeName": "jet",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "basin",
+            "Name": "basin",
+            "Material": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+            "NodeName": "basin",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Shore_face_mat.material": {
+      "id": "01a2b67c-3636-7897-b6fd-42fc360e85cc",
+      "group": "01a2b67c-3627-7a6b-bac0-01304e3187b6"
+    },
+    "SlipCommonMain_790b2b89.png": {
+      "id": "01a2b6ce-0f84-7ad1-8a29-3e101e694d1b"
+    },
+    "SlipDownstroke_e1253d60.png": {
+      "id": "01a2b6ce-0a4c-7665-b306-abb8e975a673"
+    },
+    "SlipFirstSpring_79243ed5.png": {
+      "id": "01a2b6ce-07c4-7ba7-b974-27490de801fc"
+    },
+    "SlipPenumbra_9418363f.png": {
+      "id": "01a2b6ce-0d1a-7cfc-af9a-ef301ffb9e98"
+    },
+    "Spring.material": {
+      "id": "01a2b67b-6d43-71b9-8fb3-bcf6ce2a4dae"
+    },
+    "Stone.glb": {
+      "id": "01a2b67c-2ddf-7fd4-93dd-678b62fbb22a",
+      "group": "01a2b67c-2ddf-7fd4-93dd-678b62fbb22a",
+      "mesh": {
+        "ReimportSource": "Imports/Stone.glb",
+        "Submeshes": [
+          {
+            "Key": "column",
+            "Name": "column",
+            "Material": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+            "NodeName": "column",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "arch",
+            "Name": "arch",
+            "Material": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+            "NodeName": "arch",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "beamstone",
+            "Name": "beamstone",
+            "Material": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+            "NodeName": "beamstone",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "paving",
+            "Name": "paving",
+            "Material": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+            "NodeName": "paving",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "mosaic",
+            "Name": "mosaic",
+            "Material": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+            "NodeName": "mosaic",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "coffer",
+            "Name": "coffer",
+            "Material": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+            "NodeName": "coffer",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "wall",
+            "Name": "wall",
+            "Material": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+            "NodeName": "wall",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "repair",
+            "Name": "repair",
+            "Material": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+            "NodeName": "repair",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Stone_column_mat.material": {
+      "id": "01a2b67c-2dea-7ef8-8dec-da9e94c6c1fd",
+      "group": "01a2b67c-2ddf-7fd4-93dd-678b62fbb22a"
+    },
+    "Terraces.glb": {
+      "id": "01a2b6c5-e59c-7106-8b51-f13d6c8a2b1f",
+      "group": "01a2b6c5-e59c-7106-8b51-f13d6c8a2b1f",
+      "mesh": {
+        "ReimportSource": "Imports/Terraces.glb",
+        "Submeshes": [
+          {
+            "Key": "petalring",
+            "Name": "petalring",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "petalring",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "olivewind",
+            "Name": "olivewind",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "olivewind",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "windfall",
+            "Name": "windfall",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "windfall",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "scree",
+            "Name": "scree",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "scree",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "limemoss",
+            "Name": "limemoss",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "limemoss",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "pennywort",
+            "Name": "pennywort",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "pennywort",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "ostrakon0",
+            "Name": "ostrakon0",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "ostrakon0",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "ostrakon1",
+            "Name": "ostrakon1",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "ostrakon1",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "ostrakon2",
+            "Name": "ostrakon2",
+            "Material": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+            "NodeName": "ostrakon2",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Terraces_olivewind_mat.material": {
+      "id": "01a2b6c5-e5a3-79df-8b00-ca76d58fc2b8",
+      "group": "01a2b6c5-e59c-7106-8b51-f13d6c8a2b1f"
+    },
+    "Tides.glb": {
+      "id": "01a2b6bc-ce3e-72db-95c5-94592dea864f",
+      "group": "01a2b6bc-ce3e-72db-95c5-94592dea864f",
+      "mesh": {
+        "ReimportSource": "Imports/Tides.glb",
+        "Submeshes": [
+          {
+            "Key": "springpool",
+            "Name": "springpool",
+            "Material": "01a2b6bc-ce48-7c8e-93e3-12e1ccaf42dd",
+            "NodeName": "springpool",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "pelagos",
+            "Name": "pelagos",
+            "Material": "01a2b6bc-ce48-7c8e-93e3-12e1ccaf42dd",
+            "NodeName": "pelagos",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "weir",
+            "Name": "weir",
+            "Material": "01a2b6bc-ce48-7c8e-93e3-12e1ccaf42dd",
+            "NodeName": "weir",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "plume",
+            "Name": "plume",
+            "Material": "01a2b6bc-ce48-7c8e-93e3-12e1ccaf42dd",
+            "NodeName": "plume",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "fontwater",
+            "Name": "fontwater",
+            "Material": "01a2b6bc-ce48-7c8e-93e3-12e1ccaf42dd",
+            "NodeName": "fontwater",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "spindrift",
+            "Name": "spindrift",
+            "Material": "01a2b6bc-ce48-7c8e-93e3-12e1ccaf42dd",
+            "NodeName": "spindrift",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "sunlace",
+            "Name": "sunlace",
+            "Material": "01a2b6bc-ce48-7c8e-93e3-12e1ccaf42dd",
+            "NodeName": "sunlace",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Tides_springpool_mat.material": {
+      "id": "01a2b6bc-ce48-7c8e-93e3-12e1ccaf42dd",
+      "group": "01a2b6bc-ce3e-72db-95c5-94592dea864f"
+    },
+    "Travertine.material": {
+      "id": "01a2b67b-524a-72b2-9200-31e0371b477b"
+    },
+    "Vista.glb": {
+      "id": "01a2b686-940b-7049-81ce-ac779b8aed76",
+      "group": "01a2b686-940b-7049-81ce-ac779b8aed76",
+      "mesh": {
+        "ReimportSource": "Imports/Vista.glb",
+        "Submeshes": [
+          {
+            "Key": "islet",
+            "Name": "islet",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "islet",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "cape",
+            "Name": "cape",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "cape",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "portico",
+            "Name": "portico",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "portico",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "breakwater",
+            "Name": "breakwater",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "breakwater",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "myrtle",
+            "Name": "myrtle",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "myrtle",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "pinet",
+            "Name": "pinet",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "pinet",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "house",
+            "Name": "house",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "house",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "tholos",
+            "Name": "tholos",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "tholos",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "foam",
+            "Name": "foam",
+            "Material": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+            "NodeName": "foam",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Vista_islet_mat.material": {
+      "id": "01a2b686-9412-78b8-a5ff-da54c216fe5e",
+      "group": "01a2b686-940b-7049-81ce-ac779b8aed76"
+    },
+    "Ward.glb": {
+      "id": "01a2b6d7-5589-7131-92a2-2b0e124259d7",
+      "group": "01a2b6d7-5589-7131-92a2-2b0e124259d7",
+      "mesh": {
+        "ReimportSource": "Imports/Ward.glb",
+        "Submeshes": [
+          {
+            "Key": "rainpier",
+            "Name": "rainpier",
+            "Material": "01a2b6d7-558d-7c55-9f83-c5038ca6f162",
+            "NodeName": "rainpier",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "rainarch",
+            "Name": "rainarch",
+            "Material": "01a2b6d7-558d-7c55-9f83-c5038ca6f162",
+            "NodeName": "rainarch",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "saltweed",
+            "Name": "saltweed",
+            "Material": "01a2b6d7-558d-7c55-9f83-c5038ca6f162",
+            "NodeName": "saltweed",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Ward_rainpier_mat.material": {
+      "id": "01a2b6d7-558d-7c55-9f83-c5038ca6f162",
+      "group": "01a2b6d7-5589-7131-92a2-2b0e124259d7"
+    },
+    "Wilding.glb": {
+      "id": "01a2b6bc-0610-71f7-bde9-d06222f1ee2d",
+      "group": "01a2b6bc-0610-71f7-bde9-d06222f1ee2d",
+      "mesh": {
+        "ReimportSource": "Imports/Wilding.glb",
+        "Submeshes": [
+          {
+            "Key": "sedge",
+            "Name": "sedge",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "sedge",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "barley",
+            "Name": "barley",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "barley",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "oat",
+            "Name": "oat",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "oat",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "lavender",
+            "Name": "lavender",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "lavender",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "fern",
+            "Name": "fern",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "fern",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "flaglily",
+            "Name": "flaglily",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "flaglily",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "anemone",
+            "Name": "anemone",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "anemone",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "thyme",
+            "Name": "thyme",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "thyme",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "drape",
+            "Name": "drape",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "drape",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "braid",
+            "Name": "braid",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "braid",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "ivy",
+            "Name": "ivy",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "ivy",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "spiral",
+            "Name": "spiral",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "spiral",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "Key": "chamomile",
+            "Name": "chamomile",
+            "Material": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+            "NodeName": "chamomile",
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    "Wilding_sedge_mat.material": {
+      "id": "01a2b6bc-061a-735c-95ae-1457ae69b8e2",
+      "group": "01a2b6bc-0610-71f7-bde9-d06222f1ee2d"
+    },
+    "Windows.material": {
+      "id": "01a2b67b-70bc-7e0c-ad42-65b07212abcb"
+    },
+    "Windward.material": {
+      "id": "01a2b67b-689e-7296-a31d-f5b70c58ee3d"
+    }
+  }
+}

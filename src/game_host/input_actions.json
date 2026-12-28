@@ -1,0 +1,234 @@
+[
+  {
+    "name": "forward",
+    "bindings": [
+      {
+        "key": "W"
+      }
+    ]
+  },
+  {
+    "name": "back",
+    "bindings": [
+      {
+        "key": "S"
+      }
+    ]
+  },
+  {
+    "name": "left",
+    "bindings": [
+      {
+        "key": "A"
+      }
+    ]
+  },
+  {
+    "name": "right",
+    "bindings": [
+      {
+        "key": "D"
+      }
+    ]
+  },
+  {
+    "name": "interact",
+    "bindings": [
+      {
+        "key": "E"
+      }
+    ]
+  },
+  {
+    "name": "carry",
+    "bindings": [
+      {
+        "key": "F"
+      }
+    ]
+  },
+  {
+    "name": "rotate",
+    "bindings": [
+      {
+        "key": "Q"
+      }
+    ]
+  },
+  {
+    "name": "hint",
+    "bindings": [
+      {
+        "key": "H"
+      }
+    ]
+  },
+  {
+    "name": "reset",
+    "bindings": [
+      {
+        "key": "R"
+      }
+    ]
+  },
+  {
+    "name": "pause",
+    "bindings": [
+      {
+        "key": "Escape"
+      }
+    ]
+  },
+  {
+    "name": "begin",
+    "bindings": [
+      {
+        "key": "Enter"
+      }
+    ]
+  },
+  {
+    "name": "hud",
+    "bindings": [
+      {
+        "key": "Tab"
+      }
+    ]
+  },
+  {
+    "name": "lookLeft",
+    "bindings": [
+      {
+        "key": "Left"
+      }
+    ]
+  },
+  {
+    "name": "lookRight",
+    "bindings": [
+      {
+        "key": "Right"
+      }
+    ]
+  },
+  {
+    "name": "lookUp",
+    "bindings": [
+      {
+        "key": "Up"
+      }
+    ]
+  },
+  {
+    "name": "lookDown",
+    "bindings": [
+      {
+        "key": "Down"
+      }
+    ]
+  },
+  {
+    "name": "quieter",
+    "bindings": [
+      {
+        "key": "Minus"
+      }
+    ]
+  },
+  {
+    "name": "louder",
+    "bindings": [
+      {
+        "key": "Equal"
+      }
+    ]
+  },
+  {
+    "name": "sensitivityDown",
+    "bindings": [
+      {
+        "key": "1"
+      }
+    ]
+  },
+  {
+    "name": "sensitivityUp",
+    "bindings": [
+      {
+        "key": "2"
+      }
+    ]
+  },
+  {
+    "name": "narrow",
+    "bindings": [
+      {
+        "key": "3"
+      }
+    ]
+  },
+  {
+    "name": "wide",
+    "bindings": [
+      {
+        "key": "4"
+      }
+    ]
+  },
+  {
+    "name": "quality",
+    "bindings": [
+      {
+        "key": "5"
+      }
+    ]
+  },
+  {
+    "name": "motion",
+    "bindings": [
+      {
+        "key": "6"
+      }
+    ]
+  },
+  {
+    "name": "captions",
+    "bindings": [
+      {
+        "key": "7"
+      }
+    ]
+  },
+  {
+    "name": "restart",
+    "bindings": [
+      {
+        "key": "8"
+      }
+    ]
+  },
+  {
+    "name": "cancel",
+    "bindings": [
+      {
+        "key": "Backspace"
+      }
+    ]
+  },
+  {
+    "name": "lookX",
+    "bindings": [
+      {
+        "gesture": "pan_x"
+      }
+    ]
+  },
+  {
+    "name": "lookY",
+    "bindings": [
+      {
+        "gesture": "pan_y"
+      }
+    ]
+  }
+]

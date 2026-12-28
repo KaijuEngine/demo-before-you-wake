@@ -1,0 +1,19 @@
+{
+  "stone": "01a2b67b-524a-72b2-9200-31e0371b477b",
+  "metal": "01a2b67b-5646-76f1-ab87-d7492413e666",
+  "foliage": "01a2b67b-5b23-7e06-919c-d8546cdf5bd7",
+  "tile": "01a2b67b-5f98-72cb-b812-f8c56f77307c",
+  "portal": "01a2b67b-63e0-7855-9e3f-f587a1b31345",
+  "sky": "01a2b67b-6657-7e52-bbc0-ccf8d75c581f",
+  "water": "01a2b67b-689e-7296-a31d-f5b70c58ee3d",
+  "stream": "01a2b67b-6d43-71b9-8fb3-bcf6ce2a4dae",
+  "glow": "01a2b67b-70bc-7e0c-ad42-65b07212abcb",
+  "beam": "01a2b67b-73aa-73f6-9aa5-46cf089e679c",
+  "opus": "01a2b6b7-2b10-7f09-8904-c57107b6d860",
+  "hyalos": "01a2b6b7-30e8-7cc6-983f-d96646a7a015",
+  "dome": "01a2b6b9-3449-746f-b3ad-de6216da9eb0",
+  "caustic": "01a2b6bc-c0c6-71a9-b94b-487562ad54e9",
+  "pelagic": "01a2b6c1-63fb-756b-87b6-62dd083c0286",
+  "intonaco": "01a2b6cb-d611-7a24-b608-7a46f4afe11d",
+  "ostraca": "01a2b6cd-0b6f-7422-a927-f7a8c550ea37"
+}

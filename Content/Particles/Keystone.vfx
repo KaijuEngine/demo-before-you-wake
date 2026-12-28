@@ -1,0 +1,162 @@
+{
+  "layers": [
+    {
+      "acceleration": [
+        0,
+        -2.37,
+        0
+      ],
+      "appearance": {
+        "aspect": 1,
+        "color": [
+          "#D5B38A",
+          "#FCE7C1",
+          "#E7D4AA"
+        ],
+        "emission": 1,
+        "opacity": [
+          0,
+          0.39,
+          0.19,
+          0
+        ],
+        "shape": "smoke",
+        "size": [
+          0.073,
+          0.41,
+          0.63
+        ],
+        "sizeRange": [
+          0.66,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 52,
+      "emission": {
+        "duration": 0.52,
+        "path": [
+          [
+            -1.93,
+            0,
+            0
+          ],
+          [
+            1.93,
+            0,
+            0
+          ]
+        ],
+        "shape": "path"
+      },
+      "lifetime": [
+        0.56,
+        1.03
+      ],
+      "name": "Quarry meal",
+      "rate": 46,
+      "space": "local",
+      "spread": [
+        0.21,
+        0.25,
+        0.16
+      ],
+      "velocity": [
+        0,
+        -0.46,
+        0.1
+      ]
+    },
+    {
+      "acceleration": [
+        0,
+        -9.81,
+        0
+      ],
+      "appearance": {
+        "aspect": 1.2,
+        "color": [
+          "#FFEEC9",
+          "#FFFEE2",
+          "#C5D8DE"
+        ],
+        "emission": 1,
+        "opacity": [
+          0.24,
+          0.82,
+          0.67,
+          0
+        ],
+        "shape": "shard",
+        "size": [
+          0.021,
+          0.048,
+          0.025
+        ],
+        "sizeRange": [
+          0.66,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 62,
+      "emission": {
+        "duration": 0.37,
+        "path": [
+          [
+            -1.88,
+            0,
+            0
+          ],
+          [
+            1.88,
+            0,
+            0
+          ]
+        ],
+        "shape": "path"
+      },
+      "lifetime": [
+        0.39,
+        0.79
+      ],
+      "name": "Grit",
+      "rate": 73,
+      "space": "local",
+      "spread": [
+        0.39,
+        0.19,
+        0.39
+      ],
+      "velocity": [
+        0,
+        -0.8,
+        0.02
+      ]
+    }
+  ],
+  "name": "Keystone",
+  "parameters": [
+    {
+      "default": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Density",
+      "type": "float"
+    }
+  ],
+  "seed": 4832,
+  "version": 1
+}

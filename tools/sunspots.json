@@ -1,0 +1,10442 @@
+{
+ "Ashlar": {
+  "part": "lithos000",
+  "source": "mosaic"
+ },
+ "Vaulted soffit": {
+  "shader": {
+   "bounce": 0.1832,
+   "tint": [
+    0.8856,
+    0.9089,
+    0.937
+   ]
+  }
+ },
+ "Ashlar 02": {
+  "part": "lithos001",
+  "source": "mosaic"
+ },
+ "Vaulted soffit 02": {
+  "shader": {
+   "bounce": 0.1818,
+   "tint": [
+    0.8851,
+    0.9085,
+    0.9367
+   ]
+  }
+ },
+ "Ashlar 03": {
+  "part": "lithos002",
+  "source": "mosaic"
+ },
+ "Vaulted soffit 03": {
+  "shader": {
+   "bounce": 0.1711,
+   "tint": [
+    0.8863,
+    0.9095,
+    0.9374
+   ]
+  }
+ },
+ "Bath lining": {
+  "shader": {
+   "bounce": 0.1934,
+   "tint": [
+    0.7939,
+    0.8306,
+    0.8817
+   ]
+  }
+ },
+ "Bath lining 02": {
+  "shader": {
+   "bounce": 0.2194,
+   "tint": [
+    0.7981,
+    0.8342,
+    0.8842
+   ]
+  }
+ },
+ "Ashlar 04": {
+  "part": "lithos003",
+  "source": "mosaic"
+ },
+ "Vaulted soffit 04": {
+  "shader": {
+   "bounce": 0.1835,
+   "tint": [
+    0.9167,
+    0.9354,
+    0.9558
+   ]
+  }
+ },
+ "Rear coursing": {
+  "shader": {
+   "bounce": 0.2222,
+   "tint": [
+    0.8008,
+    0.8365,
+    0.8858
+   ]
+  }
+ },
+ "Ashlar 05": {
+  "part": "lithos004",
+  "source": "mosaic"
+ },
+ "Vaulted soffit 05": {
+  "shader": {
+   "bounce": 0.1789,
+   "tint": [
+    0.9153,
+    0.9343,
+    0.9549
+   ]
+  }
+ },
+ "Rear coursing 02": {
+  "shader": {
+   "bounce": 0.2177,
+   "tint": [
+    0.8002,
+    0.836,
+    0.8855
+   ]
+  }
+ },
+ "Ashlar 06": {
+  "part": "lithos005",
+  "source": "mosaic"
+ },
+ "Vaulted soffit 06": {
+  "shader": {
+   "bounce": 0.1705,
+   "tint": [
+    0.9163,
+    0.9352,
+    0.9556
+   ]
+  }
+ },
+ "Rear coursing 03": {
+  "shader": {
+   "bounce": 0.2005,
+   "tint": [
+    0.7996,
+    0.8355,
+    0.8851
+   ]
+  }
+ },
+ "Bath lining 03": {
+  "shader": {
+   "bounce": 0.1912,
+   "tint": [
+    0.7971,
+    0.8334,
+    0.8836
+   ]
+  }
+ },
+ "Bath lining 04": {
+  "shader": {
+   "bounce": 0.1726,
+   "tint": [
+    0.7952,
+    0.8318,
+    0.8825
+   ]
+  }
+ },
+ "Fluted capital": {
+  "shader": {
+   "bounce": 0.2013,
+   "tint": [
+    0.7928,
+    0.8297,
+    0.881
+   ]
+  }
+ },
+ "Fluted capital 02": {
+  "shader": {
+   "bounce": 0.2498,
+   "tint": [
+    0.7937,
+    0.8305,
+    0.8816
+   ]
+  }
+ },
+ "Fluted capital 03": {
+  "shader": {
+   "bounce": 0.2953,
+   "tint": [
+    0.8055,
+    0.8405,
+    0.8887
+   ]
+  }
+ },
+ "Fluted capital 04": {
+  "shader": {
+   "bounce": 0.294,
+   "tint": [
+    0.8111,
+    0.8453,
+    0.892
+   ]
+  }
+ },
+ "Reused arcade": {
+  "shader": {
+   "bounce": 0.1817,
+   "tint": [
+    0.7881,
+    0.8257,
+    0.8782
+   ]
+  }
+ },
+ "Reused arcade 02": {
+  "shader": {
+   "bounce": 0.1918,
+   "tint": [
+    0.7899,
+    0.8272,
+    0.8793
+   ]
+  }
+ },
+ "Reused arcade 03": {
+  "shader": {
+   "bounce": 0.1837,
+   "tint": [
+    0.7884,
+    0.8259,
+    0.8784
+   ]
+  }
+ },
+ "Ashlar 07": {
+  "part": "lithos006",
+  "source": "paving"
+ },
+ "Ashlar 08": {
+  "part": "lithos007",
+  "source": "mosaic"
+ },
+ "Ashlar 09": {
+  "part": "lithos008",
+  "source": "paving"
+ },
+ "Ashlar 10": {
+  "part": "lithos009",
+  "source": "paving"
+ },
+ "Ashlar 11": {
+  "part": "lithos010",
+  "source": "mosaic"
+ },
+ "Ashlar 12": {
+  "part": "lithos011",
+  "source": "paving"
+ },
+ "Ashlar 13": {
+  "part": "lithos012",
+  "source": "paving"
+ },
+ "Ashlar 14": {
+  "part": "lithos013",
+  "source": "mosaic"
+ },
+ "Ashlar 15": {
+  "part": "lithos014",
+  "source": "paving"
+ },
+ "Seaward footing": {
+  "shader": {
+   "bounce": 0.1544,
+   "tint": [
+    0.7858,
+    0.8238,
+    0.8768
+   ]
+  }
+ },
+ "Entasis": {
+  "shader": {
+   "bounce": 0.247,
+   "tint": [
+    0.8072,
+    0.842,
+    0.8897
+   ]
+  }
+ },
+ "Seaward footing 02": {
+  "shader": {
+   "bounce": 0.1492,
+   "tint": [
+    0.7813,
+    0.8199,
+    0.8741
+   ]
+  }
+ },
+ "Entasis 02": {
+  "shader": {
+   "bounce": 0.1991,
+   "tint": [
+    0.7907,
+    0.828,
+    0.8798
+   ]
+  }
+ },
+ "Seaward footing 03": {
+  "shader": {
+   "bounce": 0.1491,
+   "tint": [
+    0.7807,
+    0.8194,
+    0.8737
+   ]
+  }
+ },
+ "Entasis 03": {
+  "shader": {
+   "bounce": 0.2651,
+   "tint": [
+    0.7935,
+    0.8303,
+    0.8814
+   ]
+  }
+ },
+ "Seaward footing 04": {
+  "shader": {
+   "bounce": 0.1536,
+   "tint": [
+    0.7997,
+    0.8356,
+    0.8852
+   ]
+  }
+ },
+ "Entasis 04": {
+  "shader": {
+   "bounce": 0.2987,
+   "tint": [
+    0.8119,
+    0.846,
+    0.8925
+   ]
+  }
+ },
+ "Seaward footing 05": {
+  "shader": {
+   "bounce": 0.1445,
+   "tint": [
+    0.7973,
+    0.8336,
+    0.8838
+   ]
+  }
+ },
+ "Entasis 05": {
+  "shader": {
+   "bounce": 0.3248,
+   "tint": [
+    0.8311,
+    0.8624,
+    0.9041
+   ]
+  }
+ },
+ "Seaward footing 06": {
+  "shader": {
+   "bounce": 0.1404,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Entasis 06": {
+  "shader": {
+   "bounce": 0.2865,
+   "tint": [
+    0.8032,
+    0.8386,
+    0.8873
+   ]
+  }
+ },
+ "Decorative pool": {
+  "shader": {
+   "bounce": 0.1978,
+   "tint": [
+    0.8366,
+    0.8671,
+    0.9074
+   ]
+  }
+ },
+ "Entablature": {
+  "shader": {
+   "bounce": 0.2423,
+   "tint": [
+    0.843,
+    0.8725,
+    0.9113
+   ]
+  }
+ },
+ "Entablature 02": {
+  "shader": {
+   "bounce": 0.2141,
+   "tint": [
+    0.8557,
+    0.8834,
+    0.919
+   ]
+  }
+ },
+ "Entablature 03": {
+  "shader": {
+   "bounce": 0.2242,
+   "tint": [
+    0.8533,
+    0.8813,
+    0.9175
+   ]
+  }
+ },
+ "Entablature 04": {
+  "shader": {
+   "bounce": 0.2049,
+   "tint": [
+    0.8021,
+    0.8376,
+    0.8866
+   ]
+  }
+ },
+ "Entablature 05": {
+  "shader": {
+   "bounce": 0.2126,
+   "tint": [
+    0.8001,
+    0.8359,
+    0.8854
+   ]
+  }
+ },
+ "Entablature 06": {
+  "shader": {
+   "bounce": 0.2262,
+   "tint": [
+    0.8022,
+    0.8377,
+    0.8867
+   ]
+  }
+ },
+ "Swallow roost": {
+  "shader": {
+   "bounce": 0.2002,
+   "tint": [
+    0.7952,
+    0.8318,
+    0.8825
+   ]
+  }
+ },
+ "Wheel hub": {
+  "shader": {
+   "bounce": 0.1649,
+   "tint": [
+    0.7878,
+    0.8255,
+    0.878
+   ]
+  }
+ },
+ "First step": {
+  "shader": {
+   "bounce": 0.2139,
+   "tint": [
+    0.828,
+    0.8598,
+    0.9023
+   ]
+  }
+ },
+ "Ione / stonemason": {
+  "shader": {
+   "bounce": 0.1731,
+   "tint": [
+    0.7953,
+    0.8318,
+    0.8825
+   ]
+  }
+ },
+ "Mouth - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9175,
+    0.9321,
+    0.9525
+   ]
+  }
+ },
+ "Rain - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9386,
+    0.9501,
+    0.9652
+   ]
+  }
+ },
+ "Mill - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9254,
+    0.9388,
+    0.9572
+   ]
+  }
+ },
+ "Pump house": {
+  "shader": {
+   "bounce": 0.1938,
+   "tint": [
+    0.7981,
+    0.8342,
+    0.8842
+   ]
+  }
+ },
+ "Enamel workbench": {
+  "shader": {
+   "bounce": 0.1647,
+   "tint": [
+    0.794,
+    0.8307,
+    0.8817
+   ]
+  }
+ },
+ "Spring collar - escutcheon": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9188,
+    0.9332,
+    0.9533
+   ]
+  }
+ },
+ "Spring collar": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9214,
+    0.9354,
+    0.9549
+   ]
+  }
+ },
+ "Wheel collar - escutcheon": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9188,
+    0.9332,
+    0.9533
+   ]
+  }
+ },
+ "Wheel collar": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9217,
+    0.9357,
+    0.955
+   ]
+  }
+ },
+ "Pipe rubbing clay": {
+  "shader": {
+   "bounce": 0.1999,
+   "tint": [
+    0.8313,
+    0.8625,
+    0.9042
+   ]
+  }
+ },
+ "Morning order": {
+  "shader": {
+   "bounce": 0.1795,
+   "tint": [
+    0.79,
+    0.8274,
+    0.8794
+   ]
+  }
+ },
+ "Arcade - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9228,
+    0.9366,
+    0.9557
+   ]
+  }
+ },
+ "Balcony - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9224,
+    0.9362,
+    0.9555
+   ]
+  }
+ },
+ "Ashlar 16": {
+  "part": "lithos015",
+  "source": "mosaic"
+ },
+ "Ashlar 17": {
+  "part": "lithos016",
+  "source": "paving"
+ },
+ "Grafted scion": {
+  "shader": {
+   "bounce": 0.1986,
+   "tint": [
+    0.8117,
+    0.8458,
+    0.8924
+   ]
+  }
+ },
+ "Saltward cypress": {
+  "shader": {
+   "bounce": 0.1953,
+   "tint": [
+    0.7982,
+    0.8343,
+    0.8843
+   ]
+  }
+ },
+ "Its younger twin": {
+  "shader": {
+   "bounce": 0.1908,
+   "tint": [
+    0.7969,
+    0.8332,
+    0.8835
+   ]
+  }
+ },
+ "Sentry by the catchment": {
+  "shader": {
+   "bounce": 0.2229,
+   "tint": [
+    0.8056,
+    0.8406,
+    0.8887
+   ]
+  }
+ },
+ "Salt caper": {
+  "shader": {
+   "bounce": 0.1735,
+   "tint": [
+    0.7783,
+    0.8174,
+    0.8723
+   ]
+  }
+ },
+ "Salt caper 02": {
+  "shader": {
+   "bounce": 0.1519,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8717
+   ]
+  }
+ },
+ "Salt caper 03": {
+  "shader": {
+   "bounce": 0.1624,
+   "tint": [
+    0.7779,
+    0.817,
+    0.872
+   ]
+  }
+ },
+ "Salt caper 04": {
+  "shader": {
+   "bounce": 0.1621,
+   "tint": [
+    0.778,
+    0.8171,
+    0.8721
+   ]
+  }
+ },
+ "Salt caper 05": {
+  "shader": {
+   "bounce": 0.2914,
+   "tint": [
+    0.7937,
+    0.8305,
+    0.8815
+   ]
+  }
+ },
+ "Salt caper 06": {
+  "shader": {
+   "bounce": 0.4341,
+   "tint": [
+    0.8008,
+    0.8365,
+    0.8858
+   ]
+  }
+ },
+ "Salt caper 07": {
+  "shader": {
+   "bounce": 0.1741,
+   "tint": [
+    0.7967,
+    0.8331,
+    0.8834
+   ]
+  }
+ },
+ "Salt caper 08": {
+  "shader": {
+   "bounce": 0.1514,
+   "tint": [
+    0.785,
+    0.8231,
+    0.8763
+   ]
+  }
+ },
+ "Salt caper 09": {
+  "shader": {
+   "bounce": 0.2124,
+   "tint": [
+    0.7945,
+    0.8312,
+    0.8821
+   ]
+  }
+ },
+ "Gilded awns": {
+  "shader": {
+   "bounce": 0.144,
+   "tint": [
+    0.778,
+    0.8171,
+    0.8721
+   ]
+  }
+ },
+ "Gilded awns 02": {
+  "shader": {
+   "bounce": 0.1448,
+   "tint": [
+    0.7786,
+    0.8176,
+    0.8725
+   ]
+  }
+ },
+ "Gilded awns 03": {
+  "shader": {
+   "bounce": 0.1454,
+   "tint": [
+    0.7788,
+    0.8177,
+    0.8725
+   ]
+  }
+ },
+ "Gilded awns 04": {
+  "shader": {
+   "bounce": 0.1558,
+   "tint": [
+    0.7814,
+    0.82,
+    0.8742
+   ]
+  }
+ },
+ "Gilded awns 05": {
+  "shader": {
+   "bounce": 0.1559,
+   "tint": [
+    0.7791,
+    0.818,
+    0.8727
+   ]
+  }
+ },
+ "Gilded awns 06": {
+  "shader": {
+   "bounce": 0.187,
+   "tint": [
+    0.7798,
+    0.8187,
+    0.8732
+   ]
+  }
+ },
+ "Gilded awns 07": {
+  "shader": {
+   "bounce": 0.2206,
+   "tint": [
+    0.7815,
+    0.82,
+    0.8742
+   ]
+  }
+ },
+ "Gilded awns 08": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Gilded awns 09": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Gilded awns 10": {
+  "shader": {
+   "bounce": 0.1498,
+   "tint": [
+    0.7813,
+    0.8199,
+    0.8741
+   ]
+  }
+ },
+ "Gilded awns 11": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.7783,
+    0.8173,
+    0.8723
+   ]
+  }
+ },
+ "Gilded awns 12": {
+  "shader": {
+   "bounce": 0.1425,
+   "tint": [
+    0.7819,
+    0.8204,
+    0.8744
+   ]
+  }
+ },
+ "Gilded awns 13": {
+  "shader": {
+   "bounce": 0.1448,
+   "tint": [
+    0.7797,
+    0.8185,
+    0.8731
+   ]
+  }
+ },
+ "Gilded awns 14": {
+  "shader": {
+   "bounce": 0.1434,
+   "tint": [
+    0.7792,
+    0.8182,
+    0.8728
+   ]
+  }
+ },
+ "Gilded awns 15": {
+  "shader": {
+   "bounce": 0.1458,
+   "tint": [
+    0.7796,
+    0.8185,
+    0.8731
+   ]
+  }
+ },
+ "Gilded awns 16": {
+  "shader": {
+   "bounce": 0.1494,
+   "tint": [
+    0.7784,
+    0.8174,
+    0.8723
+   ]
+  }
+ },
+ "Gilded awns 17": {
+  "shader": {
+   "bounce": 0.1485,
+   "tint": [
+    0.78,
+    0.8188,
+    0.8733
+   ]
+  }
+ },
+ "Gilded awns 18": {
+  "shader": {
+   "bounce": 0.2355,
+   "tint": [
+    0.7826,
+    0.821,
+    0.8748
+   ]
+  }
+ },
+ "Gilded awns 19": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Gilded awns 20": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Gilded awns 21": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Gilded awns 22": {
+  "shader": {
+   "bounce": 0.3758,
+   "tint": [
+    0.7911,
+    0.8283,
+    0.88
+   ]
+  }
+ },
+ "Gilded awns 23": {
+  "shader": {
+   "bounce": 0.3608,
+   "tint": [
+    0.7906,
+    0.8279,
+    0.8797
+   ]
+  }
+ },
+ "Gilded awns 24": {
+  "shader": {
+   "bounce": 0.3822,
+   "tint": [
+    0.7912,
+    0.8284,
+    0.8801
+   ]
+  }
+ },
+ "Gilded awns 25": {
+  "shader": {
+   "bounce": 0.1894,
+   "tint": [
+    0.782,
+    0.8205,
+    0.8745
+   ]
+  }
+ },
+ "Gilded awns 26": {
+  "shader": {
+   "bounce": 0.1596,
+   "tint": [
+    0.7881,
+    0.8257,
+    0.8782
+   ]
+  }
+ },
+ "Gilded awns 27": {
+  "shader": {
+   "bounce": 0.162,
+   "tint": [
+    0.7929,
+    0.8298,
+    0.8811
+   ]
+  }
+ },
+ "Ashlar 18": {
+  "part": "lithos017",
+  "source": "paving"
+ },
+ "Under the arcade": {
+  "shader": {
+   "bounce": 0.1689,
+   "tint": [
+    0.783,
+    0.8214,
+    0.8751
+   ]
+  }
+ },
+ "Flyover": {
+  "shader": {
+   "bounce": 0.161,
+   "tint": [
+    0.7914,
+    0.8285,
+    0.8802
+   ]
+  }
+ },
+ "Ashlar 19": {
+  "part": "lithos018",
+  "source": "paving"
+ },
+ "Under the arcade 02": {
+  "shader": {
+   "bounce": 0.1599,
+   "tint": [
+    0.7818,
+    0.8203,
+    0.8744
+   ]
+  }
+ },
+ "Flyover 02": {
+  "shader": {
+   "bounce": 0.1605,
+   "tint": [
+    0.7852,
+    0.8233,
+    0.8765
+   ]
+  }
+ },
+ "Ashlar 20": {
+  "shader": {
+   "bounce": 0.1883,
+   "tint": [
+    0.888,
+    0.911,
+    0.9385
+   ]
+  }
+ },
+ "Under the arcade 03": {
+  "shader": {
+   "bounce": 0.1793,
+   "tint": [
+    0.7842,
+    0.8224,
+    0.8758
+   ]
+  }
+ },
+ "Flyover 03": {
+  "shader": {
+   "bounce": 0.1721,
+   "tint": [
+    0.7863,
+    0.8242,
+    0.8771
+   ]
+  }
+ },
+ "Under the arcade 04": {
+  "shader": {
+   "bounce": 0.1766,
+   "tint": [
+    0.7827,
+    0.8211,
+    0.875
+   ]
+  }
+ },
+ "Flyover 04": {
+  "shader": {
+   "bounce": 0.1651,
+   "tint": [
+    0.7842,
+    0.8224,
+    0.8759
+   ]
+  }
+ },
+ "Under the arcade 05": {
+  "shader": {
+   "bounce": 0.1706,
+   "tint": [
+    0.7789,
+    0.8179,
+    0.8727
+   ]
+  }
+ },
+ "Flyover 05": {
+  "shader": {
+   "bounce": 0.182,
+   "tint": [
+    0.783,
+    0.8214,
+    0.8751
+   ]
+  }
+ },
+ "Ashlar 21": {
+  "shader": {
+   "bounce": 0.1788,
+   "tint": [
+    0.899,
+    0.9203,
+    0.9451
+   ]
+  }
+ },
+ "Under the arcade 06": {
+  "shader": {
+   "bounce": 0.1747,
+   "tint": [
+    0.7829,
+    0.8213,
+    0.8751
+   ]
+  }
+ },
+ "Flyover 06": {
+  "shader": {
+   "bounce": 0.186,
+   "tint": [
+    0.7947,
+    0.8314,
+    0.8822
+   ]
+  }
+ },
+ "West pier": {
+  "shader": {
+   "bounce": 0.1676,
+   "tint": [
+    0.8,
+    0.8358,
+    0.8854
+   ]
+  }
+ },
+ "Salt column": {
+  "shader": {
+   "bounce": 0.3239,
+   "tint": [
+    0.8202,
+    0.8531,
+    0.8976
+   ]
+  }
+ },
+ "West lintel": {
+  "shader": {
+   "bounce": 0.2865,
+   "tint": [
+    0.8045,
+    0.8397,
+    0.8881
+   ]
+  }
+ },
+ "West pier 02": {
+  "shader": {
+   "bounce": 0.1788,
+   "tint": [
+    0.7973,
+    0.8335,
+    0.8837
+   ]
+  }
+ },
+ "Salt column 02": {
+  "shader": {
+   "bounce": 0.2722,
+   "tint": [
+    0.8366,
+    0.8671,
+    0.9074
+   ]
+  }
+ },
+ "West lintel 02": {
+  "shader": {
+   "bounce": 0.2219,
+   "tint": [
+    0.8014,
+    0.837,
+    0.8862
+   ]
+  }
+ },
+ "West pier 03": {
+  "shader": {
+   "bounce": 0.2182,
+   "tint": [
+    0.8031,
+    0.8385,
+    0.8872
+   ]
+  }
+ },
+ "Salt column 03": {
+  "shader": {
+   "bounce": 0.3348,
+   "tint": [
+    0.8407,
+    0.8706,
+    0.9099
+   ]
+  }
+ },
+ "West lintel 03": {
+  "shader": {
+   "bounce": 0.2311,
+   "tint": [
+    0.805,
+    0.8402,
+    0.8884
+   ]
+  }
+ },
+ "Salt rail": {
+  "shader": {
+   "bounce": 0.2571,
+   "tint": [
+    0.8144,
+    0.8481,
+    0.894
+   ]
+  }
+ },
+ "Salt rail 02": {
+  "shader": {
+   "bounce": 0.2043,
+   "tint": [
+    0.8145,
+    0.8483,
+    0.8941
+   ]
+  }
+ },
+ "Salt rail 03": {
+  "shader": {
+   "bounce": 0.1955,
+   "tint": [
+    0.8174,
+    0.8507,
+    0.8959
+   ]
+  }
+ },
+ "Salt rail 04": {
+  "shader": {
+   "bounce": 0.1935,
+   "tint": [
+    0.8192,
+    0.8522,
+    0.8969
+   ]
+  }
+ },
+ "Salt rail 05": {
+  "shader": {
+   "bounce": 0.1975,
+   "tint": [
+    0.8201,
+    0.853,
+    0.8975
+   ]
+  }
+ },
+ "Salt rail 06": {
+  "shader": {
+   "bounce": 0.1822,
+   "tint": [
+    0.8189,
+    0.852,
+    0.8968
+   ]
+  }
+ },
+ "Salt rail 07": {
+  "shader": {
+   "bounce": 0.1901,
+   "tint": [
+    0.8181,
+    0.8513,
+    0.8963
+   ]
+  }
+ },
+ "Salt rail 08": {
+  "shader": {
+   "bounce": 0.1906,
+   "tint": [
+    0.8178,
+    0.851,
+    0.8961
+   ]
+  }
+ },
+ "Salt rail 09": {
+  "shader": {
+   "bounce": 0.1919,
+   "tint": [
+    0.8206,
+    0.8534,
+    0.8978
+   ]
+  }
+ },
+ "Salt rail 10": {
+  "shader": {
+   "bounce": 0.2732,
+   "tint": [
+    0.836,
+    0.8666,
+    0.9071
+   ]
+  }
+ },
+ "Salt rail 11": {
+  "shader": {
+   "bounce": 0.2708,
+   "tint": [
+    0.8598,
+    0.8869,
+    0.9215
+   ]
+  }
+ },
+ "Salt rail 12": {
+  "shader": {
+   "bounce": 0.228,
+   "tint": [
+    0.857,
+    0.8845,
+    0.9198
+   ]
+  }
+ },
+ "Backing": {
+  "shader": {
+   "bounce": 0.2116,
+   "tint": [
+    0.8125,
+    0.8465,
+    0.8929
+   ]
+  }
+ },
+ "Backing 02": {
+  "shader": {
+   "bounce": 0.2242,
+   "tint": [
+    0.8104,
+    0.8447,
+    0.8916
+   ]
+  }
+ },
+ "Nikos / closing shift desk": {
+  "shader": {
+   "bounce": 0.1911,
+   "tint": [
+    0.8099,
+    0.8443,
+    0.8913
+   ]
+  }
+ },
+ "Nikos / closing shift": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9373,
+    0.949,
+    0.9645
+   ]
+  }
+ },
+ "Nikos / closing shift feet": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9266,
+    0.9399,
+    0.958
+   ]
+  }
+ },
+ "Bakers": {
+  "shader": {
+   "bounce": 0.2241,
+   "tint": [
+    0.8019,
+    0.8375,
+    0.8865
+   ]
+  }
+ },
+ "Eleni": {
+  "shader": {
+   "bounce": 0.2419,
+   "tint": [
+    0.7981,
+    0.8342,
+    0.8842
+   ]
+  }
+ },
+ "Balance cup": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9512,
+    0.9609,
+    0.9729
+   ]
+  }
+ },
+ "Deep shaft": {
+  "shader": {
+   "bounce": 0.1726,
+   "tint": [
+    0.7907,
+    0.828,
+    0.8798
+   ]
+  }
+ },
+ "Deep - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9186,
+    0.933,
+    0.9532
+   ]
+  }
+ },
+ "Deep register": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9623,
+    0.9703,
+    0.9796
+   ]
+  }
+ },
+ "Shallow shaft": {
+  "shader": {
+   "bounce": 0.1953,
+   "tint": [
+    0.792,
+    0.829,
+    0.8805
+   ]
+  }
+ },
+ "Shallow - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9189,
+    0.9333,
+    0.9534
+   ]
+  }
+ },
+ "Shallow register": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9716,
+    0.9782,
+    0.9851
+   ]
+  }
+ },
+ "Rebound table": {
+  "shader": {
+   "bounce": 0.1678,
+   "tint": [
+    0.8,
+    0.8358,
+    0.8853
+   ]
+  }
+ },
+ "Incline selector - escutcheon": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9255,
+    0.9389,
+    0.9574
+   ]
+  }
+ },
+ "Incline selector": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9256,
+    0.939,
+    0.9574
+   ]
+  }
+ },
+ "Two cisterns clay": {
+  "shader": {
+   "bounce": 0.2595,
+   "tint": [
+    0.855,
+    0.8828,
+    0.9185
+   ]
+  }
+ },
+ "Pitch - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9425,
+    0.9534,
+    0.9676
+   ]
+  }
+ },
+ "Catch": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9409,
+    0.952,
+    0.9666
+   ]
+  }
+ },
+ "Brass tower": {
+  "shader": {
+   "bounce": 0.2361,
+   "tint": [
+    0.8278,
+    0.8596,
+    0.9022
+   ]
+  }
+ },
+ "Return course": {
+  "shader": {
+   "bounce": 0.204,
+   "tint": [
+    0.8716,
+    0.8969,
+    0.9285
+   ]
+  }
+ },
+ "Previous strikes": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9359,
+    0.9478,
+    0.9636
+   ]
+  }
+ },
+ "Previous strikes 02": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9364,
+    0.9482,
+    0.9639
+   ]
+  }
+ },
+ "Previous strikes 03": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9353,
+    0.9473,
+    0.9633
+   ]
+  }
+ },
+ "Previous strikes 04": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9358,
+    0.9477,
+    0.9636
+   ]
+  }
+ },
+ "Previous strikes 05": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.936,
+    0.9479,
+    0.9637
+   ]
+  }
+ },
+ "Previous strikes 06": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9348,
+    0.9468,
+    0.9629
+   ]
+  }
+ },
+ "Previous strikes 07": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9345,
+    0.9466,
+    0.9628
+   ]
+  }
+ },
+ "Gilded rill": {
+  "shader": {
+   "bounce": 0.206,
+   "tint": [
+    0.8415,
+    0.8713,
+    0.9104
+   ]
+  }
+ },
+ "Salt reed": {
+  "shader": {
+   "bounce": 0.3677,
+   "tint": [
+    0.8128,
+    0.8468,
+    0.8931
+   ]
+  }
+ },
+ "Salt reed 02": {
+  "shader": {
+   "bounce": 0.2477,
+   "tint": [
+    0.8104,
+    0.8447,
+    0.8916
+   ]
+  }
+ },
+ "Sill": {
+  "shader": {
+   "bounce": 0.198,
+   "tint": [
+    0.8123,
+    0.8463,
+    0.8928
+   ]
+  }
+ },
+ "Sill 02": {
+  "shader": {
+   "bounce": 0.1972,
+   "tint": [
+    0.814,
+    0.8478,
+    0.8938
+   ]
+  }
+ },
+ "Spring watch": {
+  "shader": {
+   "bounce": 0.2435,
+   "tint": [
+    0.8004,
+    0.8362,
+    0.8856
+   ]
+  }
+ },
+ "Ashlar 22": {
+  "part": "lithos019",
+  "source": "mosaic"
+ },
+ "Stair foundation": {
+  "shader": {
+   "bounce": 0.1691,
+   "tint": [
+    0.7933,
+    0.8301,
+    0.8813
+   ]
+  }
+ },
+ "Ashlar 23": {
+  "part": "lithos020",
+  "source": "mosaic"
+ },
+ "Stair foundation 02": {
+  "shader": {
+   "bounce": 0.1762,
+   "tint": [
+    0.791,
+    0.8282,
+    0.88
+   ]
+  }
+ },
+ "Beacon": {
+  "shader": {
+   "bounce": 0.2262,
+   "tint": [
+    0.8147,
+    0.8484,
+    0.8943
+   ]
+  }
+ },
+ "Stair": {
+  "shader": {
+   "bounce": 0.2407,
+   "tint": [
+    0.8151,
+    0.8487,
+    0.8945
+   ]
+  }
+ },
+ "Stringer": {
+  "shader": {
+   "bounce": 0.1799,
+   "tint": [
+    0.7835,
+    0.8218,
+    0.8754
+   ]
+  }
+ },
+ "Stair 02": {
+  "shader": {
+   "bounce": 0.271,
+   "tint": [
+    0.8164,
+    0.8499,
+    0.8953
+   ]
+  }
+ },
+ "Stair 03": {
+  "shader": {
+   "bounce": 0.252,
+   "tint": [
+    0.8131,
+    0.8471,
+    0.8933
+   ]
+  }
+ },
+ "Stair 04": {
+  "shader": {
+   "bounce": 0.1513,
+   "tint": [
+    0.7841,
+    0.8223,
+    0.8758
+   ]
+  }
+ },
+ "Stair 05": {
+  "shader": {
+   "bounce": 0.3016,
+   "tint": [
+    0.8027,
+    0.8382,
+    0.887
+   ]
+  }
+ },
+ "Stringer 02": {
+  "shader": {
+   "bounce": 0.1648,
+   "tint": [
+    0.7833,
+    0.8216,
+    0.8753
+   ]
+  }
+ },
+ "Stair 06": {
+  "shader": {
+   "bounce": 0.298,
+   "tint": [
+    0.8142,
+    0.848,
+    0.8939
+   ]
+  }
+ },
+ "Stair 07": {
+  "shader": {
+   "bounce": 0.2772,
+   "tint": [
+    0.8133,
+    0.8472,
+    0.8934
+   ]
+  }
+ },
+ "Stair 08": {
+  "shader": {
+   "bounce": 0.1742,
+   "tint": [
+    0.7862,
+    0.8241,
+    0.877
+   ]
+  }
+ },
+ "Stair 09": {
+  "shader": {
+   "bounce": 0.2463,
+   "tint": [
+    0.8099,
+    0.8443,
+    0.8913
+   ]
+  }
+ },
+ "Stringer 03": {
+  "shader": {
+   "bounce": 0.1579,
+   "tint": [
+    0.7825,
+    0.8209,
+    0.8748
+   ]
+  }
+ },
+ "Stair 10": {
+  "shader": {
+   "bounce": 0.275,
+   "tint": [
+    0.8143,
+    0.848,
+    0.894
+   ]
+  }
+ },
+ "Stair 11": {
+  "shader": {
+   "bounce": 0.225,
+   "tint": [
+    0.8109,
+    0.8451,
+    0.8919
+   ]
+  }
+ },
+ "Stair 12": {
+  "shader": {
+   "bounce": 0.1531,
+   "tint": [
+    0.7845,
+    0.8226,
+    0.876
+   ]
+  }
+ },
+ "Stair 13": {
+  "shader": {
+   "bounce": 0.318,
+   "tint": [
+    0.8073,
+    0.8421,
+    0.8898
+   ]
+  }
+ },
+ "Stringer 04": {
+  "shader": {
+   "bounce": 0.1485,
+   "tint": [
+    0.781,
+    0.8196,
+    0.8739
+   ]
+  }
+ },
+ "Stair 14": {
+  "shader": {
+   "bounce": 0.2817,
+   "tint": [
+    0.8083,
+    0.8429,
+    0.8904
+   ]
+  }
+ },
+ "Stair 15": {
+  "shader": {
+   "bounce": 0.2357,
+   "tint": [
+    0.8056,
+    0.8406,
+    0.8887
+   ]
+  }
+ },
+ "Stair 16": {
+  "shader": {
+   "bounce": 0.1467,
+   "tint": [
+    0.7832,
+    0.8215,
+    0.8752
+   ]
+  }
+ },
+ "Stair 17": {
+  "shader": {
+   "bounce": 0.1639,
+   "tint": [
+    0.8017,
+    0.8373,
+    0.8864
+   ]
+  }
+ },
+ "Stringer 05": {
+  "shader": {
+   "bounce": 0.1456,
+   "tint": [
+    0.7804,
+    0.8191,
+    0.8735
+   ]
+  }
+ },
+ "Stair 18": {
+  "shader": {
+   "bounce": 0.1724,
+   "tint": [
+    0.8042,
+    0.8395,
+    0.8879
+   ]
+  }
+ },
+ "Stair 19": {
+  "shader": {
+   "bounce": 0.1708,
+   "tint": [
+    0.8036,
+    0.8389,
+    0.8875
+   ]
+  }
+ },
+ "Stair 20": {
+  "shader": {
+   "bounce": 0.1478,
+   "tint": [
+    0.7833,
+    0.8216,
+    0.8753
+   ]
+  }
+ },
+ "Stair 21": {
+  "shader": {
+   "bounce": 0.1568,
+   "tint": [
+    0.797,
+    0.8333,
+    0.8836
+   ]
+  }
+ },
+ "Stringer 06": {
+  "shader": {
+   "bounce": 0.1441,
+   "tint": [
+    0.7793,
+    0.8182,
+    0.8729
+   ]
+  }
+ },
+ "Stair 22": {
+  "shader": {
+   "bounce": 0.1634,
+   "tint": [
+    0.7987,
+    0.8348,
+    0.8846
+   ]
+  }
+ },
+ "Stair 23": {
+  "shader": {
+   "bounce": 0.1625,
+   "tint": [
+    0.796,
+    0.8325,
+    0.883
+   ]
+  }
+ },
+ "Stair 24": {
+  "shader": {
+   "bounce": 0.1449,
+   "tint": [
+    0.7803,
+    0.8191,
+    0.8735
+   ]
+  }
+ },
+ "Stair 25": {
+  "shader": {
+   "bounce": 0.148,
+   "tint": [
+    0.7861,
+    0.824,
+    0.877
+   ]
+  }
+ },
+ "Stringer 07": {
+  "shader": {
+   "bounce": 0.1413,
+   "tint": [
+    0.778,
+    0.8171,
+    0.8721
+   ]
+  }
+ },
+ "Stair 26": {
+  "shader": {
+   "bounce": 0.1539,
+   "tint": [
+    0.7885,
+    0.8261,
+    0.8784
+   ]
+  }
+ },
+ "Stair 27": {
+  "shader": {
+   "bounce": 0.1524,
+   "tint": [
+    0.788,
+    0.8256,
+    0.8781
+   ]
+  }
+ },
+ "Stair 28": {
+  "shader": {
+   "bounce": 0.1424,
+   "tint": [
+    0.7792,
+    0.8182,
+    0.8728
+   ]
+  }
+ },
+ "Night stairs": {
+  "shader": {
+   "bounce": 0.3053,
+   "tint": [
+    0.8062,
+    0.8412,
+    0.8891
+   ]
+  }
+ },
+ "Well post": {
+  "shader": {
+   "bounce": 0.3481,
+   "tint": [
+    0.8133,
+    0.8472,
+    0.8934
+   ]
+  }
+ },
+ "Well post 02": {
+  "shader": {
+   "bounce": 0.2216,
+   "tint": [
+    0.7946,
+    0.8313,
+    0.8821
+   ]
+  }
+ },
+ "Night stairs 02": {
+  "shader": {
+   "bounce": 0.2931,
+   "tint": [
+    0.8035,
+    0.8389,
+    0.8875
+   ]
+  }
+ },
+ "Well post 03": {
+  "shader": {
+   "bounce": 0.2308,
+   "tint": [
+    0.804,
+    0.8393,
+    0.8878
+   ]
+  }
+ },
+ "Well post 04": {
+  "shader": {
+   "bounce": 0.2195,
+   "tint": [
+    0.7948,
+    0.8314,
+    0.8822
+   ]
+  }
+ },
+ "Night stairs 03": {
+  "shader": {
+   "bounce": 0.2145,
+   "tint": [
+    0.7929,
+    0.8298,
+    0.8811
+   ]
+  }
+ },
+ "Well post 05": {
+  "shader": {
+   "bounce": 0.1613,
+   "tint": [
+    0.7895,
+    0.8269,
+    0.879
+   ]
+  }
+ },
+ "Well post 06": {
+  "shader": {
+   "bounce": 0.1722,
+   "tint": [
+    0.7885,
+    0.826,
+    0.8784
+   ]
+  }
+ },
+ "Ashlar 24": {
+  "part": "lithos021",
+  "source": "paving"
+ },
+ "Night vault": {
+  "shader": {
+   "bounce": 0.1735,
+   "tint": [
+    0.8726,
+    0.8978,
+    0.9291
+   ]
+  }
+ },
+ "Roots and plaster": {
+  "shader": {
+   "bounce": 0.2068,
+   "tint": [
+    0.8014,
+    0.8371,
+    0.8862
+   ]
+  }
+ },
+ "Ashlar 25": {
+  "part": "lithos022",
+  "source": "paving"
+ },
+ "Night vault 02": {
+  "shader": {
+   "bounce": 0.213,
+   "tint": [
+    0.8812,
+    0.9052,
+    0.9344
+   ]
+  }
+ },
+ "Ashlar 26": {
+  "part": "lithos023",
+  "source": "paving"
+ },
+ "Night vault 03": {
+  "shader": {
+   "bounce": 0.2131,
+   "tint": [
+    0.8346,
+    0.8654,
+    0.9063
+   ]
+  }
+ },
+ "Roots and plaster 02": {
+  "shader": {
+   "bounce": 0.1942,
+   "tint": [
+    0.794,
+    0.8307,
+    0.8817
+   ]
+  }
+ },
+ "Limewash": {
+  "shader": {
+   "bounce": 0.1424,
+   "tint": [
+    0.7829,
+    0.8212,
+    0.875
+   ]
+  }
+ },
+ "Fa\u00e7ade": {
+  "shader": {
+   "bounce": 0.1553,
+   "tint": [
+    0.7915,
+    0.8286,
+    0.8802
+   ]
+  }
+ },
+ "Ashlar 27": {
+  "part": "lithos024",
+  "source": "mosaic"
+ },
+ "Night vault 04": {
+  "shader": {
+   "bounce": 0.1677,
+   "tint": [
+    0.8727,
+    0.8979,
+    0.9292
+   ]
+  }
+ },
+ "Ashlar 28": {
+  "part": "lithos025",
+  "source": "mosaic"
+ },
+ "Night vault 05": {
+  "shader": {
+   "bounce": 0.211,
+   "tint": [
+    0.8837,
+    0.9073,
+    0.9359
+   ]
+  }
+ },
+ "Ashlar 29": {
+  "part": "lithos026",
+  "source": "mosaic"
+ },
+ "Night vault 06": {
+  "shader": {
+   "bounce": 0.2179,
+   "tint": [
+    0.8383,
+    0.8685,
+    0.9084
+   ]
+  }
+ },
+ "Limewash 02": {
+  "shader": {
+   "bounce": 0.1467,
+   "tint": [
+    0.784,
+    0.8222,
+    0.8757
+   ]
+  }
+ },
+ "Ashlar 30": {
+  "part": "lithos027",
+  "source": "paving"
+ },
+ "Night vault 07": {
+  "shader": {
+   "bounce": 0.1719,
+   "tint": [
+    0.8775,
+    0.902,
+    0.9321
+   ]
+  }
+ },
+ "Roots and plaster 03": {
+  "shader": {
+   "bounce": 0.1529,
+   "tint": [
+    0.8011,
+    0.8368,
+    0.8861
+   ]
+  }
+ },
+ "Ashlar 31": {
+  "part": "lithos028",
+  "source": "paving"
+ },
+ "Night vault 08": {
+  "shader": {
+   "bounce": 0.2167,
+   "tint": [
+    0.8941,
+    0.9162,
+    0.9422
+   ]
+  }
+ },
+ "Roots and plaster 04": {
+  "shader": {
+   "bounce": 0.188,
+   "tint": [
+    0.799,
+    0.835,
+    0.8848
+   ]
+  }
+ },
+ "Ashlar 32": {
+  "part": "lithos029",
+  "source": "paving"
+ },
+ "Night vault 09": {
+  "shader": {
+   "bounce": 0.2182,
+   "tint": [
+    0.8452,
+    0.8745,
+    0.9127
+   ]
+  }
+ },
+ "Roots and plaster 05": {
+  "shader": {
+   "bounce": 0.1823,
+   "tint": [
+    0.7944,
+    0.8311,
+    0.882
+   ]
+  }
+ },
+ "Limewash 03": {
+  "shader": {
+   "bounce": 0.1407,
+   "tint": [
+    0.7827,
+    0.8211,
+    0.8749
+   ]
+  }
+ },
+ "Fa\u00e7ade 02": {
+  "shader": {
+   "bounce": 0.1565,
+   "tint": [
+    0.7912,
+    0.8284,
+    0.8801
+   ]
+  }
+ },
+ "Pumping fig": {
+  "shader": {
+   "bounce": 0.1425,
+   "tint": [
+    0.7785,
+    0.8175,
+    0.8724
+   ]
+  }
+ },
+ "Pumping fig 02": {
+  "shader": {
+   "bounce": 0.1407,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Pumping fig 03": {
+  "shader": {
+   "bounce": 0.1404,
+   "tint": [
+    0.7782,
+    0.8173,
+    0.8722
+   ]
+  }
+ },
+ "Salt column 04": {
+  "shader": {
+   "bounce": 0.1433,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Salt column 05": {
+  "shader": {
+   "bounce": 0.1555,
+   "tint": [
+    0.7785,
+    0.8175,
+    0.8724
+   ]
+  }
+ },
+ "Salt column 06": {
+  "shader": {
+   "bounce": 0.1465,
+   "tint": [
+    0.7792,
+    0.8181,
+    0.8728
+   ]
+  }
+ },
+ "Salt column 07": {
+  "shader": {
+   "bounce": 0.145,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Salt column 08": {
+  "shader": {
+   "bounce": 0.1451,
+   "tint": [
+    0.7776,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Salt column 09": {
+  "shader": {
+   "bounce": 0.1564,
+   "tint": [
+    0.7819,
+    0.8205,
+    0.8745
+   ]
+  }
+ },
+ "Lamp glass - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9157,
+    0.9305,
+    0.9514
+   ]
+  }
+ },
+ "Lantern - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9153,
+    0.9302,
+    0.9512
+   ]
+  }
+ },
+ "Light register": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9154,
+    0.9303,
+    0.9512
+   ]
+  }
+ },
+ "Oil gallery": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9155,
+    0.9303,
+    0.9513
+   ]
+  }
+ },
+ "Night circuit - escutcheon": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9157,
+    0.9305,
+    0.9514
+   ]
+  }
+ },
+ "Night circuit": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9159,
+    0.9307,
+    0.9516
+   ]
+  }
+ },
+ "Wing map clay": {
+  "shader": {
+   "bounce": 0.161,
+   "tint": [
+    0.7792,
+    0.8181,
+    0.8728
+   ]
+  }
+ },
+ "Iris 0": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9156,
+    0.9305,
+    0.9514
+   ]
+  }
+ },
+ "Shutter column": {
+  "shader": {
+   "bounce": 0.1446,
+   "tint": [
+    0.7778,
+    0.8169,
+    0.872
+   ]
+  }
+ },
+ "Iris 1": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9156,
+    0.9304,
+    0.9514
+   ]
+  }
+ },
+ "Shutter column 02": {
+  "shader": {
+   "bounce": 0.1426,
+   "tint": [
+    0.7777,
+    0.8168,
+    0.8719
+   ]
+  }
+ },
+ "Reveal": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9153,
+    0.9302,
+    0.9512
+   ]
+  }
+ },
+ "Suspension": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9156,
+    0.9305,
+    0.9514
+   ]
+  }
+ },
+ "Ione / early shift desk": {
+  "shader": {
+   "bounce": 0.1415,
+   "tint": [
+    0.7771,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Ione / early shift": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9153,
+    0.9302,
+    0.9512
+   ]
+  }
+ },
+ "Ione / early shift feet": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9153,
+    0.9302,
+    0.9512
+   ]
+  }
+ },
+ "Fig arch": {
+  "shader": {
+   "bounce": 0.1638,
+   "tint": [
+    0.792,
+    0.829,
+    0.8805
+   ]
+  }
+ },
+ "Inspection table": {
+  "shader": {
+   "bounce": 0.1416,
+   "tint": [
+    0.7775,
+    0.8166,
+    0.8718
+   ]
+  }
+ },
+ "Inspection easel": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9155,
+    0.9304,
+    0.9513
+   ]
+  }
+ },
+ "Score easel": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9256,
+    0.939,
+    0.9574
+   ]
+  }
+ },
+ "Kitchen easel": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.924,
+    0.9376,
+    0.9564
+   ]
+  }
+ },
+ "Last contour": {
+  "shader": {
+   "bounce": 0.1421,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Ashlar 33": {
+  "part": "lithos030",
+  "source": "paving"
+ },
+ "Ashlar 34": {
+  "part": "lithos031",
+  "source": "paving"
+ },
+ "Ashlar 35": {
+  "part": "lithos032",
+  "source": "paving"
+ },
+ "Ashlar 36": {
+  "part": "lithos033",
+  "source": "mosaic"
+ },
+ "Ashlar 37": {
+  "part": "lithos034",
+  "source": "mosaic"
+ },
+ "Ashlar 38": {
+  "part": "lithos035",
+  "source": "paving"
+ },
+ "Plinth 05": {
+  "shader": {
+   "bounce": 0.1407,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Ashlar 39": {
+  "part": "lithos036",
+  "source": "paving"
+ },
+ "Ashlar 40": {
+  "part": "lithos037",
+  "source": "mosaic"
+ },
+ "Ashlar 41": {
+  "part": "lithos038",
+  "source": "mosaic"
+ },
+ "Ashlar 42": {
+  "part": "lithos039",
+  "source": "paving"
+ },
+ "Plinth 06": {
+  "shader": {
+   "bounce": 0.1419,
+   "tint": [
+    0.7784,
+    0.8174,
+    0.8723
+   ]
+  }
+ },
+ "Ashlar 43": {
+  "part": "lithos040",
+  "source": "paving"
+ },
+ "Plinth 07": {
+  "shader": {
+   "bounce": 0.1424,
+   "tint": [
+    0.7779,
+    0.817,
+    0.872
+   ]
+  }
+ },
+ "Ashlar 44": {
+  "part": "lithos041",
+  "source": "paving"
+ },
+ "Plinth 08": {
+  "shader": {
+   "bounce": 0.1421,
+   "tint": [
+    0.7788,
+    0.8178,
+    0.8726
+   ]
+  }
+ },
+ "Ashlar 45": {
+  "part": "lithos042",
+  "source": "paving"
+ },
+ "Plinth 09": {
+  "shader": {
+   "bounce": 0.1544,
+   "tint": [
+    0.7808,
+    0.8195,
+    0.8738
+   ]
+  }
+ },
+ "Ashlar 46": {
+  "part": "lithos043",
+  "source": "paving"
+ },
+ "Plinth 10": {
+  "shader": {
+   "bounce": 0.1468,
+   "tint": [
+    0.7806,
+    0.8193,
+    0.8737
+   ]
+  }
+ },
+ "Tribune": {
+  "shader": {
+   "bounce": 0.1602,
+   "tint": [
+    0.8324,
+    0.8636,
+    0.9049
+   ]
+  }
+ },
+ "Tribune 02": {
+  "shader": {
+   "bounce": 0.2632,
+   "tint": [
+    0.8255,
+    0.8576,
+    0.9007
+   ]
+  }
+ },
+ "Tribune 03": {
+  "shader": {
+   "bounce": 0.2642,
+   "tint": [
+    0.8193,
+    0.8523,
+    0.897
+   ]
+  }
+ },
+ "Tribune 04": {
+  "shader": {
+   "bounce": 0.3305,
+   "tint": [
+    0.833,
+    0.8641,
+    0.9053
+   ]
+  }
+ },
+ "Tribune 05": {
+  "shader": {
+   "bounce": 0.1727,
+   "tint": [
+    0.836,
+    0.8666,
+    0.9071
+   ]
+  }
+ },
+ "Tribune 06": {
+  "shader": {
+   "bounce": 0.148,
+   "tint": [
+    0.8253,
+    0.8574,
+    0.9006
+   ]
+  }
+ },
+ "Tribune 07": {
+  "shader": {
+   "bounce": 0.1457,
+   "tint": [
+    0.8206,
+    0.8535,
+    0.8978
+   ]
+  }
+ },
+ "Tribune 08": {
+  "shader": {
+   "bounce": 0.1437,
+   "tint": [
+    0.8118,
+    0.8459,
+    0.8925
+   ]
+  }
+ },
+ "Tribune 09": {
+  "shader": {
+   "bounce": 0.146,
+   "tint": [
+    0.8159,
+    0.8494,
+    0.895
+   ]
+  }
+ },
+ "Tribune 10": {
+  "shader": {
+   "bounce": 0.1448,
+   "tint": [
+    0.8089,
+    0.8435,
+    0.8908
+   ]
+  }
+ },
+ "Tribune 11": {
+  "shader": {
+   "bounce": 0.1453,
+   "tint": [
+    0.8231,
+    0.8556,
+    0.8993
+   ]
+  }
+ },
+ "Tribune 12": {
+  "shader": {
+   "bounce": 0.1628,
+   "tint": [
+    0.8274,
+    0.8593,
+    0.9019
+   ]
+  }
+ },
+ "Tribune 13": {
+  "shader": {
+   "bounce": 0.1699,
+   "tint": [
+    0.8235,
+    0.8559,
+    0.8995
+   ]
+  }
+ },
+ "Tribune 14": {
+  "shader": {
+   "bounce": 0.2724,
+   "tint": [
+    0.8179,
+    0.8511,
+    0.8962
+   ]
+  }
+ },
+ "Tribune 15": {
+  "shader": {
+   "bounce": 0.178,
+   "tint": [
+    0.8035,
+    0.8388,
+    0.8875
+   ]
+  }
+ },
+ "Tribune 16": {
+  "shader": {
+   "bounce": 0.282,
+   "tint": [
+    0.8108,
+    0.8451,
+    0.8919
+   ]
+  }
+ },
+ "Tribune 17": {
+  "shader": {
+   "bounce": 0.1749,
+   "tint": [
+    0.8269,
+    0.8588,
+    0.9016
+   ]
+  }
+ },
+ "Tribune 18": {
+  "shader": {
+   "bounce": 0.1519,
+   "tint": [
+    0.8184,
+    0.8516,
+    0.8965
+   ]
+  }
+ },
+ "Tribune 19": {
+  "shader": {
+   "bounce": 0.1466,
+   "tint": [
+    0.8139,
+    0.8477,
+    0.8938
+   ]
+  }
+ },
+ "Tribune 20": {
+  "shader": {
+   "bounce": 0.1442,
+   "tint": [
+    0.7982,
+    0.8343,
+    0.8843
+   ]
+  }
+ },
+ "Tribune 21": {
+  "shader": {
+   "bounce": 0.1469,
+   "tint": [
+    0.8006,
+    0.8364,
+    0.8857
+   ]
+  }
+ },
+ "Tribune 22": {
+  "shader": {
+   "bounce": 0.145,
+   "tint": [
+    0.8062,
+    0.8412,
+    0.8891
+   ]
+  }
+ },
+ "Tribune 23": {
+  "shader": {
+   "bounce": 0.1467,
+   "tint": [
+    0.8022,
+    0.8377,
+    0.8867
+   ]
+  }
+ },
+ "Tribune 24": {
+  "shader": {
+   "bounce": 0.1735,
+   "tint": [
+    0.8167,
+    0.8501,
+    0.8954
+   ]
+  }
+ },
+ "Tribune 25": {
+  "shader": {
+   "bounce": 0.2015,
+   "tint": [
+    0.8384,
+    0.8686,
+    0.9085
+   ]
+  }
+ },
+ "Tribune 26": {
+  "shader": {
+   "bounce": 0.2307,
+   "tint": [
+    0.8299,
+    0.8613,
+    0.9034
+   ]
+  }
+ },
+ "Tribune 27": {
+  "shader": {
+   "bounce": 0.1632,
+   "tint": [
+    0.7903,
+    0.8276,
+    0.8795
+   ]
+  }
+ },
+ "Tribune 28": {
+  "shader": {
+   "bounce": 0.3,
+   "tint": [
+    0.8148,
+    0.8485,
+    0.8943
+   ]
+  }
+ },
+ "Tribune 29": {
+  "shader": {
+   "bounce": 0.1628,
+   "tint": [
+    0.8415,
+    0.8712,
+    0.9104
+   ]
+  }
+ },
+ "Tribune 30": {
+  "shader": {
+   "bounce": 0.1465,
+   "tint": [
+    0.8336,
+    0.8645,
+    0.9056
+   ]
+  }
+ },
+ "Tribune 31": {
+  "shader": {
+   "bounce": 0.1472,
+   "tint": [
+    0.8207,
+    0.8536,
+    0.8979
+   ]
+  }
+ },
+ "Tribune 32": {
+  "shader": {
+   "bounce": 0.1458,
+   "tint": [
+    0.8036,
+    0.839,
+    0.8875
+   ]
+  }
+ },
+ "Tribune 33": {
+  "shader": {
+   "bounce": 0.1481,
+   "tint": [
+    0.8006,
+    0.8364,
+    0.8857
+   ]
+  }
+ },
+ "Tribune 34": {
+  "shader": {
+   "bounce": 0.1469,
+   "tint": [
+    0.8038,
+    0.8391,
+    0.8877
+   ]
+  }
+ },
+ "Tribune 35": {
+  "shader": {
+   "bounce": 0.1453,
+   "tint": [
+    0.8075,
+    0.8423,
+    0.8899
+   ]
+  }
+ },
+ "Tribune 36": {
+  "shader": {
+   "bounce": 0.165,
+   "tint": [
+    0.824,
+    0.8564,
+    0.8998
+   ]
+  }
+ },
+ "Awakening": {
+  "shader": {
+   "bounce": 0.1416,
+   "tint": [
+    0.7776,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Awakening 02": {
+  "shader": {
+   "bounce": 0.1978,
+   "tint": [
+    0.7951,
+    0.8317,
+    0.8824
+   ]
+  }
+ },
+ "Awakening 03": {
+  "shader": {
+   "bounce": 0.1824,
+   "tint": [
+    0.8007,
+    0.8364,
+    0.8858
+   ]
+  }
+ },
+ "Awakening 04": {
+  "shader": {
+   "bounce": 0.1527,
+   "tint": [
+    0.7899,
+    0.8273,
+    0.8793
+   ]
+  }
+ },
+ "Windbreak": {
+  "shader": {
+   "bounce": 0.1941,
+   "tint": [
+    0.8087,
+    0.8433,
+    0.8906
+   ]
+  }
+ },
+ "Windbreak 02": {
+  "shader": {
+   "bounce": 0.1816,
+   "tint": [
+    0.8086,
+    0.8432,
+    0.8906
+   ]
+  }
+ },
+ "Windbreak 03": {
+  "shader": {
+   "bounce": 0.1791,
+   "tint": [
+    0.8076,
+    0.8424,
+    0.89
+   ]
+  }
+ },
+ "Windbreak 04": {
+  "shader": {
+   "bounce": 0.1781,
+   "tint": [
+    0.8029,
+    0.8384,
+    0.8871
+   ]
+  }
+ },
+ "Windbreak 05": {
+  "shader": {
+   "bounce": 0.1699,
+   "tint": [
+    0.8075,
+    0.8422,
+    0.8899
+   ]
+  }
+ },
+ "Windbreak 06": {
+  "shader": {
+   "bounce": 0.17,
+   "tint": [
+    0.8059,
+    0.8409,
+    0.8889
+   ]
+  }
+ },
+ "Resonator": {
+  "shader": {
+   "bounce": 0.2689,
+   "tint": [
+    0.8403,
+    0.8702,
+    0.9097
+   ]
+  }
+ },
+ "Bell stile": {
+  "shader": {
+   "bounce": 0.2338,
+   "tint": [
+    0.7969,
+    0.8332,
+    0.8835
+   ]
+  }
+ },
+ "Bell stile 02": {
+  "shader": {
+   "bounce": 0.2261,
+   "tint": [
+    0.8066,
+    0.8415,
+    0.8893
+   ]
+  }
+ },
+ "Bell yoke": {
+  "shader": {
+   "bounce": 0.3167,
+   "tint": [
+    0.8872,
+    0.9102,
+    0.938
+   ]
+  }
+ },
+ "Resonator 02": {
+  "shader": {
+   "bounce": 0.1695,
+   "tint": [
+    0.8447,
+    0.874,
+    0.9123
+   ]
+  }
+ },
+ "Bell stile 03": {
+  "shader": {
+   "bounce": 0.1752,
+   "tint": [
+    0.7995,
+    0.8354,
+    0.8851
+   ]
+  }
+ },
+ "Bell stile 04": {
+  "shader": {
+   "bounce": 0.1657,
+   "tint": [
+    0.8001,
+    0.8359,
+    0.8854
+   ]
+  }
+ },
+ "Bell yoke 02": {
+  "shader": {
+   "bounce": 0.1994,
+   "tint": [
+    0.8973,
+    0.9189,
+    0.9441
+   ]
+  }
+ },
+ "Equalizer": {
+  "shader": {
+   "bounce": 0.1716,
+   "tint": [
+    0.7937,
+    0.8305,
+    0.8816
+   ]
+  }
+ },
+ "Circulation clay": {
+  "shader": {
+   "bounce": 0.1924,
+   "tint": [
+    0.8375,
+    0.8678,
+    0.908
+   ]
+  }
+ },
+ "Prime": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9327,
+    0.9451,
+    0.9617
+   ]
+  }
+ },
+ "Ballast": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9374,
+    0.949,
+    0.9645
+   ]
+  }
+ },
+ "Eastern branch - escutcheon": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9263,
+    0.9396,
+    0.9578
+   ]
+  }
+ },
+ "Eastern branch": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9214,
+    0.9354,
+    0.9549
+   ]
+  }
+ },
+ "Far outlet - escutcheon": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9264,
+    0.9397,
+    0.9579
+   ]
+  }
+ },
+ "Far outlet": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9223,
+    0.9362,
+    0.9554
+   ]
+  }
+ },
+ "Open course": {
+  "shader": {
+   "bounce": 0.1719,
+   "tint": [
+    0.8382,
+    0.8684,
+    0.9084
+   ]
+  }
+ },
+ "Open course 02": {
+  "shader": {
+   "bounce": 0.1809,
+   "tint": [
+    0.8453,
+    0.8745,
+    0.9127
+   ]
+  }
+ },
+ "Open course 03": {
+  "shader": {
+   "bounce": 0.167,
+   "tint": [
+    0.8291,
+    0.8607,
+    0.9029
+   ]
+  }
+ },
+ "Open course 04": {
+  "shader": {
+   "bounce": 0.1515,
+   "tint": [
+    0.8335,
+    0.8644,
+    0.9056
+   ]
+  }
+ },
+ "Open course 05": {
+  "shader": {
+   "bounce": 0.1566,
+   "tint": [
+    0.8162,
+    0.8497,
+    0.8952
+   ]
+  }
+ },
+ "Open course 06": {
+  "shader": {
+   "bounce": 0.1469,
+   "tint": [
+    0.7913,
+    0.8284,
+    0.8801
+   ]
+  }
+ },
+ "Open course 07": {
+  "shader": {
+   "bounce": 0.1864,
+   "tint": [
+    0.8431,
+    0.8726,
+    0.9114
+   ]
+  }
+ },
+ "Open course 08": {
+  "shader": {
+   "bounce": 0.1484,
+   "tint": [
+    0.8311,
+    0.8624,
+    0.9041
+   ]
+  }
+ },
+ "Open course 09": {
+  "shader": {
+   "bounce": 0.1583,
+   "tint": [
+    0.823,
+    0.8555,
+    0.8992
+   ]
+  }
+ },
+ "Jump - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9358,
+    0.9477,
+    0.9635
+   ]
+  }
+ },
+ "Return - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.937,
+    0.9487,
+    0.9643
+   ]
+  }
+ },
+ "The last cold header": {
+  "shader": {
+   "bounce": 0.2251,
+   "tint": [
+    0.7955,
+    0.832,
+    0.8826
+   ]
+  }
+ },
+ "Scoreboard": {
+  "shader": {
+   "bounce": 0.1977,
+   "tint": [
+    0.8104,
+    0.8447,
+    0.8916
+   ]
+  }
+ },
+ "Double five": {
+  "shader": {
+   "bounce": 0.2965,
+   "tint": [
+    0.8679,
+    0.8938,
+    0.9263
+   ]
+  }
+ },
+ "Double five 02": {
+  "shader": {
+   "bounce": 0.277,
+   "tint": [
+    0.8716,
+    0.897,
+    0.9286
+   ]
+  }
+ },
+ "Double five 03": {
+  "shader": {
+   "bounce": 0.2847,
+   "tint": [
+    0.8801,
+    0.9042,
+    0.9337
+   ]
+  }
+ },
+ "Manos": {
+  "shader": {
+   "bounce": 0.1943,
+   "tint": [
+    0.8023,
+    0.8379,
+    0.8868
+   ]
+  }
+ },
+ "Home - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.922,
+    0.9359,
+    0.9552
+   ]
+  }
+ },
+ "Recovery - joint": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9186,
+    0.933,
+    0.9532
+   ]
+  }
+ },
+ "Released joint - escutcheon": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9197,
+    0.934,
+    0.9539
+   ]
+  }
+ },
+ "Released joint": {
+  "shader": {
+   "bounce": 0.69,
+   "tint": [
+    0.9226,
+    0.9365,
+    0.9556
+   ]
+  }
+ },
+ "Home steps": {
+  "shader": {
+   "bounce": 0.2195,
+   "tint": [
+    0.8192,
+    0.8522,
+    0.8969
+   ]
+  }
+ },
+ "Ashlar 47": {
+  "part": "lithos044",
+  "source": "mosaic"
+ },
+ "Overdoor": {
+  "shader": {
+   "bounce": 0.1796,
+   "tint": [
+    0.9197,
+    0.938,
+    0.9576
+   ]
+  }
+ },
+ "Sanatorium": {
+  "shader": {
+   "bounce": 0.1621,
+   "tint": [
+    0.791,
+    0.8282,
+    0.8799
+   ]
+  }
+ },
+ "Ashlar 48": {
+  "part": "lithos045",
+  "source": "mosaic"
+ },
+ "Ashlar 49": {
+  "part": "lithos046",
+  "source": "mosaic"
+ },
+ "Overdoor 02": {
+  "shader": {
+   "bounce": 0.1655,
+   "tint": [
+    0.9175,
+    0.9362,
+    0.9563
+   ]
+  }
+ },
+ "Ashlar 50": {
+  "part": "lithos047",
+  "source": "mosaic"
+ },
+ "Ashlar 51": {
+  "part": "lithos048",
+  "source": "mosaic"
+ },
+ "Overdoor 03": {
+  "shader": {
+   "bounce": 0.158,
+   "tint": [
+    0.9165,
+    0.9353,
+    0.9557
+   ]
+  }
+ },
+ "Sanatorium 02": {
+  "shader": {
+   "bounce": 0.1559,
+   "tint": [
+    0.7919,
+    0.829,
+    0.8805
+   ]
+  }
+ },
+ "Ashlar 52": {
+  "part": "lithos049",
+  "source": "mosaic"
+ },
+ "Frosted arch": {
+  "shader": {
+   "bounce": 0.186,
+   "tint": [
+    0.7933,
+    0.8301,
+    0.8813
+   ]
+  }
+ },
+ "Salt column 10": {
+  "shader": {
+   "bounce": 0.1858,
+   "tint": [
+    0.8029,
+    0.8383,
+    0.8871
+   ]
+  }
+ },
+ "Salt column 11": {
+  "shader": {
+   "bounce": 0.1754,
+   "tint": [
+    0.7994,
+    0.8354,
+    0.885
+   ]
+  }
+ },
+ "The kiln shelf": {
+  "shader": {
+   "bounce": 0.1516,
+   "tint": [
+    0.7809,
+    0.8196,
+    0.8738
+   ]
+  }
+ },
+ "Chipped lip": {
+  "shader": {
+   "bounce": 0.1828,
+   "tint": [
+    0.8166,
+    0.85,
+    0.8954
+   ]
+  }
+ },
+ "Heat risers": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9234,
+    0.9371,
+    0.9561
+   ]
+  }
+ },
+ "Heating return": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9302,
+    0.9429,
+    0.9602
+   ]
+  }
+ },
+ "Morning olive": {
+  "shader": {
+   "bounce": 0.1745,
+   "tint": [
+    0.8093,
+    0.8438,
+    0.891
+   ]
+  }
+ },
+ "Mill drain": {
+  "shader": {
+   "bounce": 0.1692,
+   "tint": [
+    0.8198,
+    0.8528,
+    0.8973
+   ]
+  }
+ },
+ "Spout toe": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.928,
+    0.9411,
+    0.9589
+   ]
+  }
+ },
+ "Manifold foot": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9161,
+    0.9309,
+    0.9517
+   ]
+  }
+ },
+ "Pendulum anchor": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9208,
+    0.9349,
+    0.9546
+   ]
+  }
+ },
+ "West bell bearing": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9194,
+    0.9337,
+    0.9537
+   ]
+  }
+ },
+ "East bell bearing": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9188,
+    0.9332,
+    0.9533
+   ]
+  }
+ },
+ "Starter bowl": {
+  "shader": {
+   "bounce": 0.3011,
+   "tint": [
+    0.851,
+    0.8794,
+    0.9161
+   ]
+  }
+ },
+ "Eleni\u2019s measure": {
+  "shader": {
+   "bounce": 0.268,
+   "tint": [
+    0.8661,
+    0.8923,
+    0.9252
+   ]
+  }
+ },
+ "One more turn": {
+  "shader": {
+   "bounce": 0.2241,
+   "tint": [
+    0.8802,
+    0.9043,
+    0.9338
+   ]
+  }
+ },
+ "Chalk stub": {
+  "shader": {
+   "bounce": 0.3393,
+   "tint": [
+    0.8918,
+    0.9142,
+    0.9407
+   ]
+  }
+ },
+ "Swallow die": {
+  "shader": {
+   "bounce": 0.1466,
+   "tint": [
+    0.7781,
+    0.8172,
+    0.8722
+   ]
+  }
+ },
+ "Firing test": {
+  "shader": {
+   "bounce": 0.1433,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Trimming wire": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9156,
+    0.9305,
+    0.9514
+   ]
+  }
+ },
+ "Worn saucer": {
+  "shader": {
+   "bounce": 0.1601,
+   "tint": [
+    0.8216,
+    0.8543,
+    0.8984
+   ]
+  }
+ },
+ "Aqueduct span": {
+  "shader": {
+   "bounce": 0.2222,
+   "tint": [
+    0.8074,
+    0.8422,
+    0.8898
+   ]
+  }
+ },
+ "Channel": {
+  "shader": {
+   "bounce": 0.2042,
+   "tint": [
+    0.8919,
+    0.9143,
+    0.9408
+   ]
+  }
+ },
+ "Aqueduct pier": {
+  "shader": {
+   "bounce": 0.2284,
+   "tint": [
+    0.8222,
+    0.8549,
+    0.8988
+   ]
+  }
+ },
+ "Aqueduct span 02": {
+  "shader": {
+   "bounce": 0.1984,
+   "tint": [
+    0.7984,
+    0.8345,
+    0.8844
+   ]
+  }
+ },
+ "Channel 02": {
+  "shader": {
+   "bounce": 0.1874,
+   "tint": [
+    0.8423,
+    0.872,
+    0.9109
+   ]
+  }
+ },
+ "Aqueduct pier 02": {
+  "shader": {
+   "bounce": 0.2318,
+   "tint": [
+    0.8209,
+    0.8537,
+    0.898
+   ]
+  }
+ },
+ "Crossing span": {
+  "shader": {
+   "bounce": 0.2323,
+   "tint": [
+    0.8137,
+    0.8475,
+    0.8936
+   ]
+  }
+ },
+ "Channel 03": {
+  "shader": {
+   "bounce": 0.1862,
+   "tint": [
+    0.8798,
+    0.9039,
+    0.9335
+   ]
+  }
+ },
+ "Aqueduct pier 03": {
+  "shader": {
+   "bounce": 0.2214,
+   "tint": [
+    0.8138,
+    0.8476,
+    0.8937
+   ]
+  }
+ },
+ "Channel 04": {
+  "shader": {
+   "bounce": 0.2426,
+   "tint": [
+    0.8424,
+    0.872,
+    0.9109
+   ]
+  }
+ },
+ "Aqueduct pier 04": {
+  "shader": {
+   "bounce": 0.2353,
+   "tint": [
+    0.8109,
+    0.8452,
+    0.892
+   ]
+  }
+ },
+ "Aqueduct span 03": {
+  "shader": {
+   "bounce": 0.2708,
+   "tint": [
+    0.7938,
+    0.8306,
+    0.8816
+   ]
+  }
+ },
+ "Channel 05": {
+  "shader": {
+   "bounce": 0.2748,
+   "tint": [
+    0.8383,
+    0.8685,
+    0.9085
+   ]
+  }
+ },
+ "Aqueduct pier 05": {
+  "shader": {
+   "bounce": 0.1937,
+   "tint": [
+    0.782,
+    0.8205,
+    0.8745
+   ]
+  }
+ },
+ "Aqueduct span 04": {
+  "shader": {
+   "bounce": 0.3256,
+   "tint": [
+    0.8073,
+    0.8421,
+    0.8898
+   ]
+  }
+ },
+ "Channel 06": {
+  "shader": {
+   "bounce": 0.2845,
+   "tint": [
+    0.8716,
+    0.8969,
+    0.9285
+   ]
+  }
+ },
+ "Aqueduct pier 06": {
+  "shader": {
+   "bounce": 0.2045,
+   "tint": [
+    0.7872,
+    0.8249,
+    0.8776
+   ]
+  }
+ },
+ "Aqueduct span 05": {
+  "shader": {
+   "bounce": 0.2731,
+   "tint": [
+    0.8065,
+    0.8414,
+    0.8893
+   ]
+  }
+ },
+ "Channel 07": {
+  "shader": {
+   "bounce": 0.2439,
+   "tint": [
+    0.8874,
+    0.9105,
+    0.9381
+   ]
+  }
+ },
+ "Aqueduct pier 07": {
+  "shader": {
+   "bounce": 0.1941,
+   "tint": [
+    0.7837,
+    0.822,
+    0.8756
+   ]
+  }
+ },
+ "Aqueduct span 06": {
+  "shader": {
+   "bounce": 0.2143,
+   "tint": [
+    0.8075,
+    0.8422,
+    0.8899
+   ]
+  }
+ },
+ "Channel 08": {
+  "shader": {
+   "bounce": 0.209,
+   "tint": [
+    0.8998,
+    0.921,
+    0.9456
+   ]
+  }
+ },
+ "Aqueduct pier 08": {
+  "shader": {
+   "bounce": 0.3115,
+   "tint": [
+    0.8165,
+    0.85,
+    0.8953
+   ]
+  }
+ },
+ "Aqueduct span 07": {
+  "shader": {
+   "bounce": 0.1833,
+   "tint": [
+    0.8112,
+    0.8454,
+    0.8921
+   ]
+  }
+ },
+ "Channel 09": {
+  "shader": {
+   "bounce": 0.1903,
+   "tint": [
+    0.9048,
+    0.9253,
+    0.9486
+   ]
+  }
+ },
+ "Aqueduct pier 09": {
+  "shader": {
+   "bounce": 0.2216,
+   "tint": [
+    0.8207,
+    0.8535,
+    0.8979
+   ]
+  }
+ },
+ "Eastern abutment": {
+  "shader": {
+   "bounce": 0.1785,
+   "tint": [
+    0.8213,
+    0.854,
+    0.8982
+   ]
+  }
+ },
+ "Fracture": {
+  "shader": {
+   "bounce": 0.1951,
+   "tint": [
+    0.8063,
+    0.8412,
+    0.8892
+   ]
+  }
+ },
+ "Rupture spring": {
+  "shader": {
+   "bounce": 0.2765,
+   "tint": [
+    0.8198,
+    0.8527,
+    0.8973
+   ]
+  }
+ },
+ "Break lip": {
+  "shader": {
+   "bounce": 0.1655,
+   "tint": [
+    0.8354,
+    0.8661,
+    0.9067
+   ]
+  }
+ },
+ "Broken saddle": {
+  "shader": {
+   "bounce": 0.2481,
+   "tint": [
+    0.8342,
+    0.8651,
+    0.906
+   ]
+  }
+ },
+ "Feeder pier": {
+  "shader": {
+   "bounce": 0.258,
+   "tint": [
+    0.8233,
+    0.8558,
+    0.8995
+   ]
+  }
+ },
+ "Tributary": {
+  "shader": {
+   "bounce": 0.221,
+   "tint": [
+    0.7927,
+    0.8297,
+    0.881
+   ]
+  }
+ },
+ "Northern feeder": {
+  "shader": {
+   "bounce": 0.221,
+   "tint": [
+    0.879,
+    0.9032,
+    0.933
+   ]
+  }
+ },
+ "Root bed": {
+  "shader": {
+   "bounce": 0.2311,
+   "tint": [
+    0.8021,
+    0.8376,
+    0.8866
+   ]
+  }
+ },
+ "The survivor": {
+  "shader": {
+   "bounce": 0.1721,
+   "tint": [
+    0.8243,
+    0.8566,
+    0.9
+   ]
+  }
+ },
+ "Beds of calcareous tufa": {
+  "shader": {
+   "bounce": 0.1533,
+   "tint": [
+    0.8036,
+    0.839,
+    0.8876
+   ]
+  }
+ },
+ "Beds of calcareous tufa 02": {
+  "shader": {
+   "bounce": 0.1749,
+   "tint": [
+    0.8067,
+    0.8416,
+    0.8894
+   ]
+  }
+ },
+ "Beds of calcareous tufa 03": {
+  "shader": {
+   "bounce": 0.1749,
+   "tint": [
+    0.8,
+    0.8359,
+    0.8854
+   ]
+  }
+ },
+ "Beds of calcareous tufa 04": {
+  "shader": {
+   "bounce": 0.1692,
+   "tint": [
+    0.8042,
+    0.8394,
+    0.8879
+   ]
+  }
+ },
+ "Beds of calcareous tufa 05": {
+  "shader": {
+   "bounce": 0.1604,
+   "tint": [
+    0.7985,
+    0.8346,
+    0.8845
+   ]
+  }
+ },
+ "Beds of calcareous tufa 06": {
+  "shader": {
+   "bounce": 0.1687,
+   "tint": [
+    0.8223,
+    0.8549,
+    0.8988
+   ]
+  }
+ },
+ "Beds of calcareous tufa 07": {
+  "shader": {
+   "bounce": 0.1657,
+   "tint": [
+    0.8275,
+    0.8594,
+    0.902
+   ]
+  }
+ },
+ "Beds of calcareous tufa 08": {
+  "shader": {
+   "bounce": 0.1586,
+   "tint": [
+    0.8291,
+    0.8607,
+    0.9029
+   ]
+  }
+ },
+ "Beds of calcareous tufa 09": {
+  "shader": {
+   "bounce": 0.1592,
+   "tint": [
+    0.8149,
+    0.8486,
+    0.8943
+   ]
+  }
+ },
+ "Beds of calcareous tufa 10": {
+  "shader": {
+   "bounce": 0.1462,
+   "tint": [
+    0.8256,
+    0.8577,
+    0.9008
+   ]
+  }
+ },
+ "Beds of calcareous tufa 11": {
+  "shader": {
+   "bounce": 0.1466,
+   "tint": [
+    0.8392,
+    0.8693,
+    0.909
+   ]
+  }
+ },
+ "Caper above the vaults": {
+  "shader": {
+   "bounce": 0.1476,
+   "tint": [
+    0.8035,
+    0.8389,
+    0.8875
+   ]
+  }
+ },
+ "Caper above the vaults 02": {
+  "shader": {
+   "bounce": 0.147,
+   "tint": [
+    0.8132,
+    0.8471,
+    0.8933
+   ]
+  }
+ },
+ "Caper above the vaults 03": {
+  "shader": {
+   "bounce": 0.1476,
+   "tint": [
+    0.8078,
+    0.8425,
+    0.8901
+   ]
+  }
+ },
+ "Caper above the vaults 04": {
+  "shader": {
+   "bounce": 0.1451,
+   "tint": [
+    0.8069,
+    0.8418,
+    0.8896
+   ]
+  }
+ },
+ "Spring kerb": {
+  "shader": {
+   "bounce": 0.1411,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Marine band": {
+  "shader": {
+   "bounce": 0.1644,
+   "tint": [
+    0.7778,
+    0.8169,
+    0.872
+   ]
+  }
+ },
+ "Bath drip tiles": {
+  "shader": {
+   "bounce": 0.2005,
+   "tint": [
+    0.8571,
+    0.8846,
+    0.9198
+   ]
+  }
+ },
+ "Spring kerb 02": {
+  "shader": {
+   "bounce": 0.1441,
+   "tint": [
+    0.7778,
+    0.8169,
+    0.8719
+   ]
+  }
+ },
+ "Marine band 02": {
+  "shader": {
+   "bounce": 0.1621,
+   "tint": [
+    0.7777,
+    0.8169,
+    0.8719
+   ]
+  }
+ },
+ "Bath drip tiles 02": {
+  "shader": {
+   "bounce": 0.1945,
+   "tint": [
+    0.8568,
+    0.8843,
+    0.9196
+   ]
+  }
+ },
+ "Spring kerb 03": {
+  "shader": {
+   "bounce": 0.1409,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Marine band 03": {
+  "shader": {
+   "bounce": 0.1492,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Bath drip tiles 03": {
+  "shader": {
+   "bounce": 0.1899,
+   "tint": [
+    0.8502,
+    0.8787,
+    0.9157
+   ]
+  }
+ },
+ "Return kerb": {
+  "shader": {
+   "bounce": 0.1583,
+   "tint": [
+    0.7792,
+    0.8181,
+    0.8728
+   ]
+  }
+ },
+ "Glazed register": {
+  "shader": {
+   "bounce": 0.1669,
+   "tint": [
+    0.778,
+    0.8171,
+    0.8721
+   ]
+  }
+ },
+ "Return kerb 02": {
+  "shader": {
+   "bounce": 0.1508,
+   "tint": [
+    0.7775,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Glazed register 02": {
+  "shader": {
+   "bounce": 0.1566,
+   "tint": [
+    0.7776,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Shell plaster": {
+  "shader": {
+   "bounce": 0.2126,
+   "tint": [
+    0.7795,
+    0.8184,
+    0.873
+   ]
+  }
+ },
+ "Poros fragment": {
+  "shader": {
+   "bounce": 0.1443,
+   "tint": [
+    0.7776,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Return kerb 03": {
+  "shader": {
+   "bounce": 0.1482,
+   "tint": [
+    0.7791,
+    0.818,
+    0.8728
+   ]
+  }
+ },
+ "Glazed register 03": {
+  "shader": {
+   "bounce": 0.1646,
+   "tint": [
+    0.7778,
+    0.817,
+    0.872
+   ]
+  }
+ },
+ "Return kerb 04": {
+  "shader": {
+   "bounce": 0.1415,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Glazed register 04": {
+  "shader": {
+   "bounce": 0.1546,
+   "tint": [
+    0.7775,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Shell plaster 02": {
+  "shader": {
+   "bounce": 0.1887,
+   "tint": [
+    0.7787,
+    0.8177,
+    0.8725
+   ]
+  }
+ },
+ "Poros fragment 02": {
+  "shader": {
+   "bounce": 0.1408,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Pump house coping": {
+  "shader": {
+   "bounce": 0.1941,
+   "tint": [
+    0.7939,
+    0.8306,
+    0.8817
+   ]
+  }
+ },
+ "Spalled attic": {
+  "shader": {
+   "bounce": 0.1956,
+   "tint": [
+    0.8586,
+    0.8859,
+    0.9207
+   ]
+  }
+ },
+ "Whitewash behind the wheel": {
+  "shader": {
+   "bounce": 0.2487,
+   "tint": [
+    0.818,
+    0.8512,
+    0.8962
+   ]
+  }
+ },
+ "Veranda / ridge tiles": {
+  "shader": {
+   "bounce": 0.1648,
+   "tint": [
+    0.8571,
+    0.8846,
+    0.9198
+   ]
+  }
+ },
+ "Veranda / ridge tiles 02": {
+  "shader": {
+   "bounce": 0.1632,
+   "tint": [
+    0.8491,
+    0.8777,
+    0.915
+   ]
+  }
+ },
+ "Veranda / ridge tiles 03": {
+  "shader": {
+   "bounce": 0.1709,
+   "tint": [
+    0.8426,
+    0.8722,
+    0.9111
+   ]
+  }
+ },
+ "Spalled arrises": {
+  "shader": {
+   "bounce": 0.2028,
+   "tint": [
+    0.7906,
+    0.8278,
+    0.8797
+   ]
+  }
+ },
+ "Spalled arrises 02": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Spalled arrises 03": {
+  "shader": {
+   "bounce": 0.1539,
+   "tint": [
+    0.806,
+    0.841,
+    0.889
+   ]
+  }
+ },
+ "Spalled arrises 04": {
+  "shader": {
+   "bounce": 0.1522,
+   "tint": [
+    0.7816,
+    0.8201,
+    0.8742
+   ]
+  }
+ },
+ "Spalled arrises 05": {
+  "shader": {
+   "bounce": 0.1786,
+   "tint": [
+    0.7915,
+    0.8286,
+    0.8802
+   ]
+  }
+ },
+ "Lower drum": {
+  "shader": {
+   "bounce": 0.4742,
+   "tint": [
+    0.8255,
+    0.8576,
+    0.9007
+   ]
+  }
+ },
+ "Wrecked metope": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Cistern spall": {
+  "shader": {
+   "bounce": 0.176,
+   "tint": [
+    0.7933,
+    0.8302,
+    0.8814
+   ]
+  }
+ },
+ "Displaced tesserae": {
+  "shader": {
+   "bounce": 0.1437,
+   "tint": [
+    0.7791,
+    0.818,
+    0.8727
+   ]
+  }
+ },
+ "Displaced tesserae 02": {
+  "shader": {
+   "bounce": 0.3267,
+   "tint": [
+    0.8422,
+    0.8719,
+    0.9109
+   ]
+  }
+ },
+ "Stoa rain screen": {
+  "shader": {
+   "bounce": 0.1745,
+   "tint": [
+    0.8591,
+    0.8863,
+    0.921
+   ]
+  }
+ },
+ "Stoa rain screen 02": {
+  "shader": {
+   "bounce": 0.1624,
+   "tint": [
+    0.8565,
+    0.8841,
+    0.9195
+   ]
+  }
+ },
+ "Stoa rain screen 03": {
+  "shader": {
+   "bounce": 0.1638,
+   "tint": [
+    0.8584,
+    0.8857,
+    0.9206
+   ]
+  }
+ },
+ "Sounding house parapet": {
+  "shader": {
+   "bounce": 0.203,
+   "tint": [
+    0.8424,
+    0.8721,
+    0.911
+   ]
+  }
+ },
+ "Restored stoa": {
+  "shader": {
+   "bounce": 0.1788,
+   "tint": [
+    0.789,
+    0.8265,
+    0.8787
+   ]
+  }
+ },
+ "Sounding house parapet 02": {
+  "shader": {
+   "bounce": 0.2301,
+   "tint": [
+    0.8488,
+    0.8775,
+    0.9148
+   ]
+  }
+ },
+ "Restored stoa 02": {
+  "shader": {
+   "bounce": 0.19,
+   "tint": [
+    0.8096,
+    0.8441,
+    0.8912
+   ]
+  }
+ },
+ "Fired brick and lime": {
+  "shader": {
+   "bounce": 0.2324,
+   "tint": [
+    0.8431,
+    0.8726,
+    0.9113
+   ]
+  }
+ },
+ "Disused support": {
+  "shader": {
+   "bounce": 0.2374,
+   "tint": [
+    0.8394,
+    0.8695,
+    0.9091
+   ]
+  }
+ },
+ "Ashlar offcut": {
+  "shader": {
+   "bounce": 0.2706,
+   "tint": [
+    0.8377,
+    0.868,
+    0.9081
+   ]
+  }
+ },
+ "Pile of offcuts": {
+  "shader": {
+   "bounce": 0.1897,
+   "tint": [
+    0.82,
+    0.8529,
+    0.8974
+   ]
+  }
+ },
+ "Reeds in the meander": {
+  "shader": {
+   "bounce": 0.2518,
+   "tint": [
+    0.8701,
+    0.8957,
+    0.9277
+   ]
+  }
+ },
+ "Dropped tokens": {
+  "shader": {
+   "bounce": 0.1624,
+   "tint": [
+    0.871,
+    0.8964,
+    0.9282
+   ]
+  }
+ },
+ "Northern stair gutter": {
+  "shader": {
+   "bounce": 0.2542,
+   "tint": [
+    0.8492,
+    0.8779,
+    0.9151
+   ]
+  }
+ },
+ "Northern stair gutter 02": {
+  "shader": {
+   "bounce": 0.2793,
+   "tint": [
+    0.843,
+    0.8726,
+    0.9113
+   ]
+  }
+ },
+ "Northern stair gutter 03": {
+  "shader": {
+   "bounce": 0.2555,
+   "tint": [
+    0.8381,
+    0.8684,
+    0.9084
+   ]
+  }
+ },
+ "A lintel slips": {
+  "shader": {
+   "bounce": 0.3302,
+   "tint": [
+    0.8528,
+    0.8809,
+    0.9172
+   ]
+  }
+ },
+ "Foothold of the cypress": {
+  "shader": {
+   "bounce": 0.3423,
+   "tint": [
+    0.8481,
+    0.8769,
+    0.9144
+   ]
+  }
+ },
+ "Root buttress": {
+  "shader": {
+   "bounce": 0.2274,
+   "tint": [
+    0.7923,
+    0.8293,
+    0.8807
+   ]
+  }
+ },
+ "Fig gutter": {
+  "shader": {
+   "bounce": 0.1893,
+   "tint": [
+    0.8233,
+    0.8557,
+    0.8994
+   ]
+  }
+ },
+ "Roof behind the swallows": {
+  "shader": {
+   "bounce": 0.2582,
+   "tint": [
+    0.8409,
+    0.8708,
+    0.91
+   ]
+  }
+ },
+ "Fig gutter 02": {
+  "shader": {
+   "bounce": 0.1853,
+   "tint": [
+    0.8251,
+    0.8573,
+    0.9005
+   ]
+  }
+ },
+ "Roof behind the swallows 02": {
+  "shader": {
+   "bounce": 0.2561,
+   "tint": [
+    0.8418,
+    0.8715,
+    0.9106
+   ]
+  }
+ },
+ "Fig gutter 03": {
+  "shader": {
+   "bounce": 0.1845,
+   "tint": [
+    0.8326,
+    0.8637,
+    0.905
+   ]
+  }
+ },
+ "Roof behind the swallows 03": {
+  "shader": {
+   "bounce": 0.2347,
+   "tint": [
+    0.8424,
+    0.8721,
+    0.911
+   ]
+  }
+ },
+ "Ceramic toothing": {
+  "shader": {
+   "bounce": 0.1407,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Painted wall fragment": {
+  "shader": {
+   "bounce": 0.1429,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Broken plaster return": {
+  "shader": {
+   "bounce": 0.2353,
+   "tint": [
+    0.8425,
+    0.8722,
+    0.911
+   ]
+  }
+ },
+ "Ceramic toothing 02": {
+  "shader": {
+   "bounce": 0.1407,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Painted wall fragment 02": {
+  "shader": {
+   "bounce": 0.1429,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8716
+   ]
+  }
+ },
+ "Broken plaster return 02": {
+  "shader": {
+   "bounce": 0.2721,
+   "tint": [
+    0.8537,
+    0.8817,
+    0.9177
+   ]
+  }
+ },
+ "Vine scar": {
+  "shader": {
+   "bounce": 0.1458,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Roots lift stone": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Roots lift stone 02": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.7771,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Roots lift stone 03": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8716
+   ]
+  }
+ },
+ "Roots lift stone 04": {
+  "shader": {
+   "bounce": 0.1405,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Tesserae in the vent": {
+  "shader": {
+   "bounce": 0.1402,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Backrest / tribune": {
+  "shader": {
+   "bounce": 0.2198,
+   "tint": [
+    0.8195,
+    0.8525,
+    0.8971
+   ]
+  }
+ },
+ "Backrest / tribune 02": {
+  "shader": {
+   "bounce": 0.2442,
+   "tint": [
+    0.8114,
+    0.8456,
+    0.8923
+   ]
+  }
+ },
+ "Backrest / tribune 03": {
+  "shader": {
+   "bounce": 0.1844,
+   "tint": [
+    0.7934,
+    0.8302,
+    0.8814
+   ]
+  }
+ },
+ "Backrest / tribune 04": {
+  "shader": {
+   "bounce": 0.2376,
+   "tint": [
+    0.798,
+    0.8341,
+    0.8841
+   ]
+  }
+ },
+ "Backrest / tribune 05": {
+  "shader": {
+   "bounce": 0.1775,
+   "tint": [
+    0.822,
+    0.8546,
+    0.8986
+   ]
+  }
+ },
+ "Backrest / tribune 06": {
+  "shader": {
+   "bounce": 0.1911,
+   "tint": [
+    0.817,
+    0.8504,
+    0.8956
+   ]
+  }
+ },
+ "Backrest / tribune 07": {
+  "shader": {
+   "bounce": 0.1895,
+   "tint": [
+    0.8044,
+    0.8396,
+    0.888
+   ]
+  }
+ },
+ "Backrest / tribune 08": {
+  "shader": {
+   "bounce": 0.1755,
+   "tint": [
+    0.8028,
+    0.8383,
+    0.8871
+   ]
+  }
+ },
+ "Backrest / tribune 09": {
+  "shader": {
+   "bounce": 0.1912,
+   "tint": [
+    0.8095,
+    0.844,
+    0.8911
+   ]
+  }
+ },
+ "Backrest / tribune 10": {
+  "shader": {
+   "bounce": 0.1681,
+   "tint": [
+    0.8066,
+    0.8415,
+    0.8894
+   ]
+  }
+ },
+ "Backrest / tribune 11": {
+  "shader": {
+   "bounce": 0.1449,
+   "tint": [
+    0.7933,
+    0.8302,
+    0.8813
+   ]
+  }
+ },
+ "Backrest / tribune 12": {
+  "shader": {
+   "bounce": 0.175,
+   "tint": [
+    0.8037,
+    0.839,
+    0.8876
+   ]
+  }
+ },
+ "Vent debris": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Vent debris 02": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Vent debris 03": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Marble facing": {
+  "shader": {
+   "bounce": 0.2083,
+   "tint": [
+    0.8139,
+    0.8478,
+    0.8938
+   ]
+  }
+ },
+ "Marble facing 02": {
+  "shader": {
+   "bounce": 0.2664,
+   "tint": [
+    0.8068,
+    0.8417,
+    0.8895
+   ]
+  }
+ },
+ "Marble facing 03": {
+  "shader": {
+   "bounce": 0.1418,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Marble facing 04": {
+  "shader": {
+   "bounce": 0.1428,
+   "tint": [
+    0.7778,
+    0.8169,
+    0.872
+   ]
+  }
+ },
+ "Marble facing 05": {
+  "shader": {
+   "bounce": 0.224,
+   "tint": [
+    0.8164,
+    0.8499,
+    0.8953
+   ]
+  }
+ },
+ "Marble facing 06": {
+  "shader": {
+   "bounce": 0.169,
+   "tint": [
+    0.7957,
+    0.8322,
+    0.8827
+   ]
+  }
+ },
+ "Corner shaft": {
+  "shader": {
+   "bounce": 0.2457,
+   "tint": [
+    0.8358,
+    0.8664,
+    0.9069
+   ]
+  }
+ },
+ "Corner shaft 02": {
+  "shader": {
+   "bounce": 0.3112,
+   "tint": [
+    0.8416,
+    0.8714,
+    0.9105
+   ]
+  }
+ },
+ "Corner shaft 03": {
+  "shader": {
+   "bounce": 0.1963,
+   "tint": [
+    0.8275,
+    0.8593,
+    0.902
+   ]
+  }
+ },
+ "Corner shaft 04": {
+  "shader": {
+   "bounce": 0.226,
+   "tint": [
+    0.8195,
+    0.8525,
+    0.8972
+   ]
+  }
+ },
+ "Rain post": {
+  "shader": {
+   "bounce": 0.2905,
+   "tint": [
+    0.8298,
+    0.8613,
+    0.9034
+   ]
+  }
+ },
+ "Rain post 02": {
+  "shader": {
+   "bounce": 0.2692,
+   "tint": [
+    0.8286,
+    0.8603,
+    0.9026
+   ]
+  }
+ },
+ "Kiln reveal": {
+  "shader": {
+   "bounce": 0.2097,
+   "tint": [
+    0.7953,
+    0.8318,
+    0.8825
+   ]
+  }
+ },
+ "Kiln reveal 02": {
+  "shader": {
+   "bounce": 0.1754,
+   "tint": [
+    0.7912,
+    0.8283,
+    0.88
+   ]
+  }
+ },
+ "Ceramic dawn": {
+  "shader": {
+   "bounce": 0.1938,
+   "tint": [
+    0.8411,
+    0.8709,
+    0.9102
+   ]
+  }
+ },
+ "Stillwater cornice": {
+  "shader": {
+   "bounce": 0.2092,
+   "tint": [
+    0.8831,
+    0.9068,
+    0.9355
+   ]
+  }
+ },
+ "Stillwater cornice 02": {
+  "shader": {
+   "bounce": 0.189,
+   "tint": [
+    0.8736,
+    0.8986,
+    0.9297
+   ]
+  }
+ },
+ "Olive shadow": {
+  "shader": {
+   "bounce": 0.3092,
+   "tint": [
+    0.8478,
+    0.8766,
+    0.9142
+   ]
+  }
+ },
+ "Eroded edge": {
+  "shader": {
+   "bounce": 0.2331,
+   "tint": [
+    0.8267,
+    0.8587,
+    0.9015
+   ]
+  }
+ },
+ "Crown of the south ward": {
+  "shader": {
+   "bounce": 0.2478,
+   "tint": [
+    0.8583,
+    0.8857,
+    0.9206
+   ]
+  }
+ },
+ "Crown of the south ward 02": {
+  "shader": {
+   "bounce": 0.1955,
+   "tint": [
+    0.8563,
+    0.8839,
+    0.9193
+   ]
+  }
+ },
+ "Crown of the south ward 03": {
+  "shader": {
+   "bounce": 0.2315,
+   "tint": [
+    0.8497,
+    0.8782,
+    0.9153
+   ]
+  }
+ },
+ "Crown of the south ward 04": {
+  "shader": {
+   "bounce": 0.2058,
+   "tint": [
+    0.8468,
+    0.8758,
+    0.9136
+   ]
+  }
+ },
+ "Above the long ward": {
+  "shader": {
+   "bounce": 0.1576,
+   "tint": [
+    0.8189,
+    0.852,
+    0.8968
+   ]
+  }
+ },
+ "Above the long ward 02": {
+  "shader": {
+   "bounce": 0.1759,
+   "tint": [
+    0.8285,
+    0.8602,
+    0.9026
+   ]
+  }
+ },
+ "Above the long ward 03": {
+  "shader": {
+   "bounce": 0.19,
+   "tint": [
+    0.8404,
+    0.8704,
+    0.9098
+   ]
+  }
+ },
+ "Above the long ward 04": {
+  "shader": {
+   "bounce": 0.1785,
+   "tint": [
+    0.845,
+    0.8743,
+    0.9125
+   ]
+  }
+ },
+ "Above the long ward 05": {
+  "shader": {
+   "bounce": 0.1543,
+   "tint": [
+    0.8268,
+    0.8588,
+    0.9016
+   ]
+  }
+ },
+ "Above the long ward 06": {
+  "shader": {
+   "bounce": 0.1988,
+   "tint": [
+    0.8492,
+    0.8779,
+    0.9151
+   ]
+  }
+ },
+ "The headland wind 03": {
+  "shader": {
+   "bounce": 0.2044,
+   "tint": [
+    0.8702,
+    0.8958,
+    0.9277
+   ]
+  }
+ },
+ "The headland wind 06": {
+  "shader": {
+   "bounce": 0.2073,
+   "tint": [
+    0.869,
+    0.8948,
+    0.927
+   ]
+  }
+ },
+ "Ward abutment": {
+  "shader": {
+   "bounce": 0.1923,
+   "tint": [
+    0.8062,
+    0.8412,
+    0.8891
+   ]
+  }
+ },
+ "Ward abutment 02": {
+  "shader": {
+   "bounce": 0.1811,
+   "tint": [
+    0.8061,
+    0.8411,
+    0.8891
+   ]
+  }
+ },
+ "Ward abutment 03": {
+  "shader": {
+   "bounce": 0.1798,
+   "tint": [
+    0.8167,
+    0.8501,
+    0.8954
+   ]
+  }
+ },
+ "Ward abutment 04": {
+  "shader": {
+   "bounce": 0.1705,
+   "tint": [
+    0.7951,
+    0.8317,
+    0.8824
+   ]
+  }
+ },
+ "Ward abutment 05": {
+  "shader": {
+   "bounce": 0.1667,
+   "tint": [
+    0.8064,
+    0.8414,
+    0.8893
+   ]
+  }
+ },
+ "Ward abutment 06": {
+  "shader": {
+   "bounce": 0.17,
+   "tint": [
+    0.8054,
+    0.8405,
+    0.8886
+   ]
+  }
+ },
+ "Ward abutment 07": {
+  "shader": {
+   "bounce": 0.1977,
+   "tint": [
+    0.8019,
+    0.8375,
+    0.8865
+   ]
+  }
+ },
+ "Ward abutment 08": {
+  "shader": {
+   "bounce": 0.1588,
+   "tint": [
+    0.7972,
+    0.8335,
+    0.8837
+   ]
+  }
+ },
+ "Caper on the parapet": {
+  "shader": {
+   "bounce": 0.2616,
+   "tint": [
+    0.7914,
+    0.8286,
+    0.8802
+   ]
+  }
+ },
+ "Caper on the parapet 02": {
+  "shader": {
+   "bounce": 0.4111,
+   "tint": [
+    0.8139,
+    0.8478,
+    0.8938
+   ]
+  }
+ },
+ "Caper on the parapet 03": {
+  "shader": {
+   "bounce": 0.3056,
+   "tint": [
+    0.7972,
+    0.8335,
+    0.8837
+   ]
+  }
+ },
+ "Caper on the parapet 04": {
+  "shader": {
+   "bounce": 0.2326,
+   "tint": [
+    0.7841,
+    0.8223,
+    0.8758
+   ]
+  }
+ },
+ "South arch": {
+  "shader": {
+   "bounce": 0.1898,
+   "tint": [
+    0.8312,
+    0.8624,
+    0.9042
+   ]
+  }
+ },
+ "Leeward juniper": {
+  "shader": {
+   "bounce": 0.184,
+   "tint": [
+    0.8704,
+    0.896,
+    0.9279
+   ]
+  }
+ },
+ "Leeward juniper 02": {
+  "shader": {
+   "bounce": 0.179,
+   "tint": [
+    0.8342,
+    0.8651,
+    0.906
+   ]
+  }
+ },
+ "The old salt road": {
+  "shader": {
+   "bounce": 0.1972,
+   "tint": [
+    0.825,
+    0.8572,
+    0.9005
+   ]
+  }
+ },
+ "Leeward juniper 03": {
+  "shader": {
+   "bounce": 0.1933,
+   "tint": [
+    0.871,
+    0.8965,
+    0.9282
+   ]
+  }
+ },
+ "Leeward juniper 04": {
+  "shader": {
+   "bounce": 0.1764,
+   "tint": [
+    0.8725,
+    0.8977,
+    0.9291
+   ]
+  }
+ },
+ "Pillars of the sound": {
+  "shader": {
+   "bounce": 0.2008,
+   "tint": [
+    0.8209,
+    0.8537,
+    0.8979
+   ]
+  }
+ },
+ "Pillars of the sound 02": {
+  "shader": {
+   "bounce": 0.1811,
+   "tint": [
+    0.8257,
+    0.8578,
+    0.9009
+   ]
+  }
+ },
+ "Pillars of the sound 03": {
+  "shader": {
+   "bounce": 0.2358,
+   "tint": [
+    0.8183,
+    0.8515,
+    0.8964
+   ]
+  }
+ },
+ "Pillars of the sound 04": {
+  "shader": {
+   "bounce": 0.1894,
+   "tint": [
+    0.8135,
+    0.8474,
+    0.8935
+   ]
+  }
+ },
+ "Pillars of the sound 05": {
+  "shader": {
+   "bounce": 0.1694,
+   "tint": [
+    0.807,
+    0.8418,
+    0.8896
+   ]
+  }
+ },
+ "Pillars of the sound 06": {
+  "shader": {
+   "bounce": 0.1792,
+   "tint": [
+    0.8257,
+    0.8578,
+    0.9009
+   ]
+  }
+ },
+ "Pillars of the sound 07": {
+  "shader": {
+   "bounce": 0.1655,
+   "tint": [
+    0.8108,
+    0.845,
+    0.8919
+   ]
+  }
+ },
+ "Foam at the foot": {
+  "shader": {
+   "bounce": 0.1985,
+   "tint": [
+    0.8525,
+    0.8807,
+    0.9171
+   ]
+  }
+ },
+ "Limpet rock": {
+  "shader": {
+   "bounce": 0.2103,
+   "tint": [
+    0.8561,
+    0.8837,
+    0.9192
+   ]
+  }
+ },
+ "Foam at the foot 02": {
+  "shader": {
+   "bounce": 0.1641,
+   "tint": [
+    0.7999,
+    0.8357,
+    0.8853
+   ]
+  }
+ },
+ "Limpet rock 02": {
+  "shader": {
+   "bounce": 0.1941,
+   "tint": [
+    0.8507,
+    0.8792,
+    0.916
+   ]
+  }
+ },
+ "Foam at the foot 03": {
+  "shader": {
+   "bounce": 0.1756,
+   "tint": [
+    0.8338,
+    0.8647,
+    0.9058
+   ]
+  }
+ },
+ "Limpet rock 03": {
+  "shader": {
+   "bounce": 0.2549,
+   "tint": [
+    0.8493,
+    0.8779,
+    0.9151
+   ]
+  }
+ },
+ "Foam at the foot 04": {
+  "shader": {
+   "bounce": 0.1942,
+   "tint": [
+    0.8185,
+    0.8517,
+    0.8965
+   ]
+  }
+ },
+ "Limpet rock 04": {
+  "shader": {
+   "bounce": 0.2388,
+   "tint": [
+    0.8506,
+    0.879,
+    0.9159
+   ]
+  }
+ },
+ "Foam at the foot 05": {
+  "shader": {
+   "bounce": 0.1585,
+   "tint": [
+    0.814,
+    0.8478,
+    0.8938
+   ]
+  }
+ },
+ "Limpet rock 05": {
+  "shader": {
+   "bounce": 0.2024,
+   "tint": [
+    0.836,
+    0.8666,
+    0.9071
+   ]
+  }
+ },
+ "Foam at the foot 06": {
+  "shader": {
+   "bounce": 0.2415,
+   "tint": [
+    0.8231,
+    0.8556,
+    0.8993
+   ]
+  }
+ },
+ "Limpet rock 06": {
+  "shader": {
+   "bounce": 0.1763,
+   "tint": [
+    0.8355,
+    0.8661,
+    0.9068
+   ]
+  }
+ },
+ "Foam at the foot 07": {
+  "shader": {
+   "bounce": 0.1786,
+   "tint": [
+    0.8385,
+    0.8687,
+    0.9086
+   ]
+  }
+ },
+ "Limpet rock 07": {
+  "shader": {
+   "bounce": 0.2066,
+   "tint": [
+    0.8219,
+    0.8545,
+    0.8986
+   ]
+  }
+ },
+ "Foam at the foot 08": {
+  "shader": {
+   "bounce": 0.2072,
+   "tint": [
+    0.8154,
+    0.849,
+    0.8946
+   ]
+  }
+ },
+ "Limpet rock 08": {
+  "shader": {
+   "bounce": 0.1639,
+   "tint": [
+    0.8299,
+    0.8614,
+    0.9034
+   ]
+  }
+ },
+ "The sea terrace": {
+  "shader": {
+   "bounce": 0.1709,
+   "tint": [
+    0.7949,
+    0.8315,
+    0.8823
+   ]
+  }
+ },
+ "Shoulder facing the baths": {
+  "shader": {
+   "bounce": 0.1647,
+   "tint": [
+    0.8089,
+    0.8435,
+    0.8907
+   ]
+  }
+ },
+ "The low western spur": {
+  "shader": {
+   "bounce": 0.2013,
+   "tint": [
+    0.8218,
+    0.8544,
+    0.8985
+   ]
+  }
+ },
+ "Stone behind the glass": {
+  "shader": {
+   "bounce": 0.2068,
+   "tint": [
+    0.822,
+    0.8546,
+    0.8986
+   ]
+  }
+ },
+ "Cistern sill": {
+  "shader": {
+   "bounce": 0.1943,
+   "tint": [
+    0.8179,
+    0.8511,
+    0.8962
+   ]
+  }
+ },
+ "Court sill": {
+  "shader": {
+   "bounce": 0.1454,
+   "tint": [
+    0.7813,
+    0.8199,
+    0.8741
+   ]
+  }
+ },
+ "Theatre footing": {
+  "shader": {
+   "bounce": 0.175,
+   "tint": [
+    0.8099,
+    0.8443,
+    0.8913
+   ]
+  }
+ },
+ "Night footing": {
+  "shader": {
+   "bounce": 0.1532,
+   "tint": [
+    0.7993,
+    0.8352,
+    0.8849
+   ]
+  }
+ },
+ "Channel floor": {
+  "shader": {
+   "bounce": 0.1594,
+   "tint": [
+    0.7909,
+    0.8281,
+    0.8799
+   ]
+  }
+ },
+ "Sea rush": {
+  "shader": {
+   "bounce": 0.1698,
+   "tint": [
+    0.7793,
+    0.8182,
+    0.8729
+   ]
+  }
+ },
+ "Yellow flag": {
+  "shader": {
+   "bounce": 0.1828,
+   "tint": [
+    0.78,
+    0.8188,
+    0.8733
+   ]
+  }
+ },
+ "Maidenhair": {
+  "shader": {
+   "bounce": 0.1972,
+   "tint": [
+    0.7815,
+    0.8201,
+    0.8742
+   ]
+  }
+ },
+ "Sea rush 02": {
+  "shader": {
+   "bounce": 0.1566,
+   "tint": [
+    0.7807,
+    0.8194,
+    0.8737
+   ]
+  }
+ },
+ "Yellow flag 02": {
+  "shader": {
+   "bounce": 0.1592,
+   "tint": [
+    0.7835,
+    0.8218,
+    0.8754
+   ]
+  }
+ },
+ "Sea rush 03": {
+  "shader": {
+   "bounce": 0.149,
+   "tint": [
+    0.7808,
+    0.8195,
+    0.8738
+   ]
+  }
+ },
+ "Sea rush 04": {
+  "shader": {
+   "bounce": 0.1944,
+   "tint": [
+    0.7857,
+    0.8237,
+    0.8767
+   ]
+  }
+ },
+ "Yellow flag 03": {
+  "shader": {
+   "bounce": 0.1824,
+   "tint": [
+    0.7835,
+    0.8218,
+    0.8754
+   ]
+  }
+ },
+ "Maidenhair 02": {
+  "shader": {
+   "bounce": 0.2132,
+   "tint": [
+    0.7873,
+    0.825,
+    0.8777
+   ]
+  }
+ },
+ "Sea rush 05": {
+  "shader": {
+   "bounce": 0.1675,
+   "tint": [
+    0.7804,
+    0.8191,
+    0.8735
+   ]
+  }
+ },
+ "Sea rush 06": {
+  "shader": {
+   "bounce": 0.2311,
+   "tint": [
+    0.7804,
+    0.8191,
+    0.8735
+   ]
+  }
+ },
+ "Yellow flag 04": {
+  "shader": {
+   "bounce": 0.288,
+   "tint": [
+    0.7833,
+    0.8216,
+    0.8753
+   ]
+  }
+ },
+ "Maidenhair 03": {
+  "shader": {
+   "bounce": 0.1488,
+   "tint": [
+    0.7775,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Maidenhair 04": {
+  "shader": {
+   "bounce": 0.1422,
+   "tint": [
+    0.7772,
+    0.8165,
+    0.8716
+   ]
+  }
+ },
+ "Sea rush 07": {
+  "shader": {
+   "bounce": 0.1418,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8717
+   ]
+  }
+ },
+ "Sea rush 08": {
+  "shader": {
+   "bounce": 0.1472,
+   "tint": [
+    0.7776,
+    0.8168,
+    0.8719
+   ]
+  }
+ },
+ "Yellow flag 05": {
+  "shader": {
+   "bounce": 0.1472,
+   "tint": [
+    0.7776,
+    0.8168,
+    0.8719
+   ]
+  }
+ },
+ "Sea rush 09": {
+  "shader": {
+   "bounce": 0.2225,
+   "tint": [
+    0.78,
+    0.8188,
+    0.8733
+   ]
+  }
+ },
+ "Chamomile": {
+  "shader": {
+   "bounce": 0.1511,
+   "tint": [
+    0.7778,
+    0.817,
+    0.872
+   ]
+  }
+ },
+ "Chamomile 02": {
+  "shader": {
+   "bounce": 0.1514,
+   "tint": [
+    0.7779,
+    0.817,
+    0.8721
+   ]
+  }
+ },
+ "Sea rush 10": {
+  "shader": {
+   "bounce": 0.143,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8717
+   ]
+  }
+ },
+ "Chamomile 03": {
+  "shader": {
+   "bounce": 0.1421,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8717
+   ]
+  }
+ },
+ "Yellow flag 06": {
+  "shader": {
+   "bounce": 0.1441,
+   "tint": [
+    0.7776,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Chamomile 04": {
+  "shader": {
+   "bounce": 0.1417,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8718
+   ]
+  }
+ },
+ "Climbing ivy": {
+  "shader": {
+   "bounce": 0.1677,
+   "tint": [
+    0.7783,
+    0.8173,
+    0.8723
+   ]
+  }
+ },
+ "Climbing ivy 02": {
+  "shader": {
+   "bounce": 0.1631,
+   "tint": [
+    0.7784,
+    0.8175,
+    0.8724
+   ]
+  }
+ },
+ "Pendant roots": {
+  "shader": {
+   "bounce": 0.1595,
+   "tint": [
+    0.7777,
+    0.8168,
+    0.8719
+   ]
+  }
+ },
+ "Atlantic ivy": {
+  "shader": {
+   "bounce": 0.1536,
+   "tint": [
+    0.7817,
+    0.8202,
+    0.8743
+   ]
+  }
+ },
+ "Atlantic ivy 02": {
+  "shader": {
+   "bounce": 0.1605,
+   "tint": [
+    0.7777,
+    0.8168,
+    0.8719
+   ]
+  }
+ },
+ "Pendant roots 02": {
+  "shader": {
+   "bounce": 0.1455,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Atlantic ivy 03": {
+  "shader": {
+   "bounce": 0.1443,
+   "tint": [
+    0.7774,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Bound shaft": {
+  "shader": {
+   "bounce": 0.2127,
+   "tint": [
+    0.7968,
+    0.8332,
+    0.8835
+   ]
+  }
+ },
+ "Atlantic ivy 04": {
+  "shader": {
+   "bounce": 0.2074,
+   "tint": [
+    0.8318,
+    0.863,
+    0.9045
+   ]
+  }
+ },
+ "Pendant roots 03": {
+  "shader": {
+   "bounce": 0.287,
+   "tint": [
+    0.8314,
+    0.8626,
+    0.9043
+   ]
+  }
+ },
+ "Wall barley": {
+  "shader": {
+   "bounce": 0.1495,
+   "tint": [
+    0.7813,
+    0.8199,
+    0.8741
+   ]
+  }
+ },
+ "Silver thyme": {
+  "shader": {
+   "bounce": 0.1761,
+   "tint": [
+    0.8127,
+    0.8467,
+    0.893
+   ]
+  }
+ },
+ "Wild lavender": {
+  "shader": {
+   "bounce": 0.1555,
+   "tint": [
+    0.7796,
+    0.8185,
+    0.8731
+   ]
+  }
+ },
+ "Wild oat": {
+  "shader": {
+   "bounce": 0.2126,
+   "tint": [
+    0.7848,
+    0.8229,
+    0.8762
+   ]
+  }
+ },
+ "Wall barley 02": {
+  "shader": {
+   "bounce": 0.1768,
+   "tint": [
+    0.7866,
+    0.8244,
+    0.8773
+   ]
+  }
+ },
+ "Windflower": {
+  "shader": {
+   "bounce": 0.1829,
+   "tint": [
+    0.7861,
+    0.824,
+    0.877
+   ]
+  }
+ },
+ "Wild lavender 02": {
+  "shader": {
+   "bounce": 0.1869,
+   "tint": [
+    0.7842,
+    0.8224,
+    0.8759
+   ]
+  }
+ },
+ "Wild lavender 03": {
+  "shader": {
+   "bounce": 0.1775,
+   "tint": [
+    0.7845,
+    0.8226,
+    0.876
+   ]
+  }
+ },
+ "Silver thyme 02": {
+  "shader": {
+   "bounce": 0.1732,
+   "tint": [
+    0.8009,
+    0.8366,
+    0.8859
+   ]
+  }
+ },
+ "Silver thyme 03": {
+  "shader": {
+   "bounce": 0.1697,
+   "tint": [
+    0.7927,
+    0.8296,
+    0.8809
+   ]
+  }
+ },
+ "Bound shaft 02": {
+  "shader": {
+   "bounce": 0.1708,
+   "tint": [
+    0.7989,
+    0.8349,
+    0.8847
+   ]
+  }
+ },
+ "Atlantic ivy 05": {
+  "shader": {
+   "bounce": 0.243,
+   "tint": [
+    0.8577,
+    0.8851,
+    0.9202
+   ]
+  }
+ },
+ "Pendant roots 04": {
+  "shader": {
+   "bounce": 0.2841,
+   "tint": [
+    0.8698,
+    0.8954,
+    0.9275
+   ]
+  }
+ },
+ "Atlantic ivy 06": {
+  "shader": {
+   "bounce": 0.2098,
+   "tint": [
+    0.8369,
+    0.8674,
+    0.9076
+   ]
+  }
+ },
+ "Pendant roots 05": {
+  "shader": {
+   "bounce": 0.2218,
+   "tint": [
+    0.8103,
+    0.8446,
+    0.8916
+   ]
+  }
+ },
+ "Bound shaft 03": {
+  "shader": {
+   "bounce": 0.2671,
+   "tint": [
+    0.8503,
+    0.8788,
+    0.9157
+   ]
+  }
+ },
+ "Wall barley 03": {
+  "shader": {
+   "bounce": 0.1943,
+   "tint": [
+    0.7956,
+    0.8321,
+    0.8827
+   ]
+  }
+ },
+ "Wild oat 02": {
+  "shader": {
+   "bounce": 0.2573,
+   "tint": [
+    0.8042,
+    0.8395,
+    0.8879
+   ]
+  }
+ },
+ "Wild lavender 04": {
+  "shader": {
+   "bounce": 0.1986,
+   "tint": [
+    0.8006,
+    0.8364,
+    0.8858
+   ]
+  }
+ },
+ "Wild lavender 05": {
+  "shader": {
+   "bounce": 0.2129,
+   "tint": [
+    0.8005,
+    0.8363,
+    0.8857
+   ]
+  }
+ },
+ "Silver thyme 04": {
+  "shader": {
+   "bounce": 0.2004,
+   "tint": [
+    0.8375,
+    0.8678,
+    0.908
+   ]
+  }
+ },
+ "Wall barley 04": {
+  "shader": {
+   "bounce": 0.1856,
+   "tint": [
+    0.7917,
+    0.8287,
+    0.8803
+   ]
+  }
+ },
+ "Silver thyme 05": {
+  "shader": {
+   "bounce": 0.1539,
+   "tint": [
+    0.8022,
+    0.8377,
+    0.8867
+   ]
+  }
+ },
+ "Silver thyme 06": {
+  "shader": {
+   "bounce": 0.1587,
+   "tint": [
+    0.8081,
+    0.8427,
+    0.8902
+   ]
+  }
+ },
+ "Wild oat 03": {
+  "shader": {
+   "bounce": 0.149,
+   "tint": [
+    0.7904,
+    0.8276,
+    0.8795
+   ]
+  }
+ },
+ "Chamomile 05": {
+  "shader": {
+   "bounce": 0.2208,
+   "tint": [
+    0.7871,
+    0.8248,
+    0.8776
+   ]
+  }
+ },
+ "Silver thyme 07": {
+  "shader": {
+   "bounce": 0.2038,
+   "tint": [
+    0.7898,
+    0.8272,
+    0.8792
+   ]
+  }
+ },
+ "Chamomile 06": {
+  "shader": {
+   "bounce": 0.235,
+   "tint": [
+    0.8273,
+    0.8591,
+    0.9018
+   ]
+  }
+ },
+ "Sea rush 11": {
+  "shader": {
+   "bounce": 0.1868,
+   "tint": [
+    0.7873,
+    0.825,
+    0.8777
+   ]
+  }
+ },
+ "Maidenhair 05": {
+  "shader": {
+   "bounce": 0.1589,
+   "tint": [
+    0.7956,
+    0.8321,
+    0.8827
+   ]
+  }
+ },
+ "Atlantic ivy 07": {
+  "shader": {
+   "bounce": 0.1849,
+   "tint": [
+    0.8052,
+    0.8403,
+    0.8885
+   ]
+  }
+ },
+ "Pendant roots 06": {
+  "shader": {
+   "bounce": 0.2032,
+   "tint": [
+    0.7963,
+    0.8327,
+    0.8831
+   ]
+  }
+ },
+ "Climbing ivy 03": {
+  "shader": {
+   "bounce": 0.1906,
+   "tint": [
+    0.8161,
+    0.8496,
+    0.8951
+   ]
+  }
+ },
+ "Wild oat 04": {
+  "shader": {
+   "bounce": 0.158,
+   "tint": [
+    0.7984,
+    0.8345,
+    0.8844
+   ]
+  }
+ },
+ "Silver thyme 08": {
+  "shader": {
+   "bounce": 0.158,
+   "tint": [
+    0.8414,
+    0.8712,
+    0.9104
+   ]
+  }
+ },
+ "Wall barley 05": {
+  "shader": {
+   "bounce": 0.1631,
+   "tint": [
+    0.8016,
+    0.8372,
+    0.8863
+   ]
+  }
+ },
+ "Wild lavender 06": {
+  "shader": {
+   "bounce": 0.1661,
+   "tint": [
+    0.8052,
+    0.8403,
+    0.8885
+   ]
+  }
+ },
+ "Silver thyme 09": {
+  "shader": {
+   "bounce": 0.1516,
+   "tint": [
+    0.7919,
+    0.829,
+    0.8805
+   ]
+  }
+ },
+ "Wild oat 05": {
+  "shader": {
+   "bounce": 0.2159,
+   "tint": [
+    0.8058,
+    0.8408,
+    0.8889
+   ]
+  }
+ },
+ "Wild lavender 07": {
+  "shader": {
+   "bounce": 0.1673,
+   "tint": [
+    0.8049,
+    0.84,
+    0.8883
+   ]
+  }
+ },
+ "Wall barley 06": {
+  "shader": {
+   "bounce": 0.2855,
+   "tint": [
+    0.8016,
+    0.8372,
+    0.8863
+   ]
+  }
+ },
+ "Silver thyme 10": {
+  "shader": {
+   "bounce": 0.1516,
+   "tint": [
+    0.8069,
+    0.8417,
+    0.8895
+   ]
+  }
+ },
+ "Wild oat 06": {
+  "shader": {
+   "bounce": 0.1446,
+   "tint": [
+    0.7794,
+    0.8183,
+    0.8729
+   ]
+  }
+ },
+ "Wild lavender 08": {
+  "shader": {
+   "bounce": 0.1572,
+   "tint": [
+    0.7877,
+    0.8253,
+    0.8779
+   ]
+  }
+ },
+ "Atlantic ivy 08": {
+  "shader": {
+   "bounce": 0.191,
+   "tint": [
+    0.8085,
+    0.8431,
+    0.8905
+   ]
+  }
+ },
+ "Wild oat 07": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Pendant roots 07": {
+  "shader": {
+   "bounce": 0.3473,
+   "tint": [
+    0.8522,
+    0.8804,
+    0.9169
+   ]
+  }
+ },
+ "Atlantic ivy 09": {
+  "shader": {
+   "bounce": 0.2102,
+   "tint": [
+    0.829,
+    0.8607,
+    0.9029
+   ]
+  }
+ },
+ "Bound shaft 04": {
+  "shader": {
+   "bounce": 0.3497,
+   "tint": [
+    0.8568,
+    0.8843,
+    0.9196
+   ]
+  }
+ },
+ "Atlantic ivy 10": {
+  "shader": {
+   "bounce": 0.2521,
+   "tint": [
+    0.8383,
+    0.8685,
+    0.9085
+   ]
+  }
+ },
+ "Wild oat 08": {
+  "shader": {
+   "bounce": 0.2472,
+   "tint": [
+    0.8015,
+    0.8371,
+    0.8863
+   ]
+  }
+ },
+ "Chamomile 07": {
+  "shader": {
+   "bounce": 0.3368,
+   "tint": [
+    0.8173,
+    0.8506,
+    0.8958
+   ]
+  }
+ },
+ "Silver thyme 11": {
+  "shader": {
+   "bounce": 0.3614,
+   "tint": [
+    0.8215,
+    0.8542,
+    0.8983
+   ]
+  }
+ },
+ "Windflower 02": {
+  "shader": {
+   "bounce": 0.2063,
+   "tint": [
+    0.7988,
+    0.8349,
+    0.8847
+   ]
+  }
+ },
+ "Silver thyme 12": {
+  "shader": {
+   "bounce": 0.1752,
+   "tint": [
+    0.7931,
+    0.83,
+    0.8812
+   ]
+  }
+ },
+ "Chamomile 08": {
+  "shader": {
+   "bounce": 0.1721,
+   "tint": [
+    0.7921,
+    0.8291,
+    0.8806
+   ]
+  }
+ },
+ "Silver thyme 13": {
+  "shader": {
+   "bounce": 0.1721,
+   "tint": [
+    0.8073,
+    0.8421,
+    0.8898
+   ]
+  }
+ },
+ "Chamomile 09": {
+  "shader": {
+   "bounce": 0.159,
+   "tint": [
+    0.8088,
+    0.8434,
+    0.8907
+   ]
+  }
+ },
+ "Climbing ivy 04": {
+  "shader": {
+   "bounce": 0.2271,
+   "tint": [
+    0.8027,
+    0.8381,
+    0.887
+   ]
+  }
+ },
+ "Wall barley 07": {
+  "shader": {
+   "bounce": 0.1457,
+   "tint": [
+    0.7975,
+    0.8337,
+    0.8838
+   ]
+  }
+ },
+ "Silver thyme 14": {
+  "shader": {
+   "bounce": 0.1738,
+   "tint": [
+    0.7962,
+    0.8326,
+    0.8831
+   ]
+  }
+ },
+ "Wall barley 08": {
+  "shader": {
+   "bounce": 0.1562,
+   "tint": [
+    0.8057,
+    0.8407,
+    0.8888
+   ]
+  }
+ },
+ "Windflower 03": {
+  "shader": {
+   "bounce": 0.1504,
+   "tint": [
+    0.8032,
+    0.8386,
+    0.8873
+   ]
+  }
+ },
+ "Wild lavender 09": {
+  "shader": {
+   "bounce": 0.1521,
+   "tint": [
+    0.8003,
+    0.8361,
+    0.8855
+   ]
+  }
+ },
+ "Wild oat 09": {
+  "shader": {
+   "bounce": 0.1871,
+   "tint": [
+    0.8257,
+    0.8578,
+    0.9009
+   ]
+  }
+ },
+ "Silver thyme 15": {
+  "shader": {
+   "bounce": 0.1528,
+   "tint": [
+    0.7976,
+    0.8338,
+    0.8839
+   ]
+  }
+ },
+ "Wild oat 10": {
+  "shader": {
+   "bounce": 0.1557,
+   "tint": [
+    0.7983,
+    0.8344,
+    0.8843
+   ]
+  }
+ },
+ "Wild lavender 10": {
+  "shader": {
+   "bounce": 0.1575,
+   "tint": [
+    0.802,
+    0.8376,
+    0.8866
+   ]
+  }
+ },
+ "Silver thyme 16": {
+  "shader": {
+   "bounce": 0.1495,
+   "tint": [
+    0.8014,
+    0.8371,
+    0.8862
+   ]
+  }
+ },
+ "Silver thyme 17": {
+  "shader": {
+   "bounce": 0.1828,
+   "tint": [
+    0.8237,
+    0.8561,
+    0.8997
+   ]
+  }
+ },
+ "Wall barley 09": {
+  "shader": {
+   "bounce": 0.1581,
+   "tint": [
+    0.8217,
+    0.8544,
+    0.8984
+   ]
+  }
+ },
+ "Wild oat 11": {
+  "shader": {
+   "bounce": 0.2605,
+   "tint": [
+    0.8202,
+    0.8531,
+    0.8976
+   ]
+  }
+ },
+ "Atlantic ivy 11": {
+  "shader": {
+   "bounce": 0.2261,
+   "tint": [
+    0.8245,
+    0.8567,
+    0.9001
+   ]
+  }
+ },
+ "Pendant roots 08": {
+  "shader": {
+   "bounce": 0.2018,
+   "tint": [
+    0.8074,
+    0.8422,
+    0.8898
+   ]
+  }
+ },
+ "Atlantic ivy 12": {
+  "shader": {
+   "bounce": 0.2057,
+   "tint": [
+    0.8013,
+    0.837,
+    0.8862
+   ]
+  }
+ },
+ "Pendant roots 09": {
+  "shader": {
+   "bounce": 0.1998,
+   "tint": [
+    0.8884,
+    0.9113,
+    0.9387
+   ]
+  }
+ },
+ "Atlantic ivy 13": {
+  "shader": {
+   "bounce": 0.2162,
+   "tint": [
+    0.8504,
+    0.8789,
+    0.9158
+   ]
+  }
+ },
+ "Climbing ivy 05": {
+  "shader": {
+   "bounce": 0.2031,
+   "tint": [
+    0.8278,
+    0.8596,
+    0.9021
+   ]
+  }
+ },
+ "Wall barley 10": {
+  "shader": {
+   "bounce": 0.2848,
+   "tint": [
+    0.8209,
+    0.8537,
+    0.8979
+   ]
+  }
+ },
+ "Pendant roots 10": {
+  "shader": {
+   "bounce": 0.22,
+   "tint": [
+    0.8542,
+    0.8821,
+    0.918
+   ]
+  }
+ },
+ "Silver thyme 18": {
+  "shader": {
+   "bounce": 0.1634,
+   "tint": [
+    0.844,
+    0.8734,
+    0.9119
+   ]
+  }
+ },
+ "Wall barley 11": {
+  "shader": {
+   "bounce": 0.2928,
+   "tint": [
+    0.816,
+    0.8495,
+    0.895
+   ]
+  }
+ },
+ "Atlantic ivy 14": {
+  "shader": {
+   "bounce": 0.2197,
+   "tint": [
+    0.849,
+    0.8777,
+    0.915
+   ]
+  }
+ },
+ "Pendant roots 11": {
+  "shader": {
+   "bounce": 0.2312,
+   "tint": [
+    0.8604,
+    0.8874,
+    0.9218
+   ]
+  }
+ },
+ "Atlantic ivy 15": {
+  "shader": {
+   "bounce": 0.2081,
+   "tint": [
+    0.8477,
+    0.8766,
+    0.9142
+   ]
+  }
+ },
+ "Pendant roots 12": {
+  "shader": {
+   "bounce": 0.2234,
+   "tint": [
+    0.8556,
+    0.8833,
+    0.9189
+   ]
+  }
+ },
+ "Atlantic ivy 16": {
+  "shader": {
+   "bounce": 0.2005,
+   "tint": [
+    0.8461,
+    0.8752,
+    0.9132
+   ]
+  }
+ },
+ "Pendant roots 13": {
+  "shader": {
+   "bounce": 0.2634,
+   "tint": [
+    0.8484,
+    0.8771,
+    0.9145
+   ]
+  }
+ },
+ "Atlantic ivy 17": {
+  "shader": {
+   "bounce": 0.1857,
+   "tint": [
+    0.8296,
+    0.8611,
+    0.9032
+   ]
+  }
+ },
+ "Silver thyme 19": {
+  "shader": {
+   "bounce": 0.1886,
+   "tint": [
+    0.8356,
+    0.8663,
+    0.9069
+   ]
+  }
+ },
+ "Wild oat 12": {
+  "shader": {
+   "bounce": 0.2733,
+   "tint": [
+    0.7883,
+    0.8259,
+    0.8783
+   ]
+  }
+ },
+ "Atlantic ivy 18": {
+  "shader": {
+   "bounce": 0.1722,
+   "tint": [
+    0.8041,
+    0.8394,
+    0.8879
+   ]
+  }
+ },
+ "Pendant roots 14": {
+  "shader": {
+   "bounce": 0.2355,
+   "tint": [
+    0.8139,
+    0.8478,
+    0.8938
+   ]
+  }
+ },
+ "Atlantic ivy 19": {
+  "shader": {
+   "bounce": 0.1904,
+   "tint": [
+    0.861,
+    0.8879,
+    0.9222
+   ]
+  }
+ },
+ "Wild oat 13": {
+  "shader": {
+   "bounce": 0.1926,
+   "tint": [
+    0.8142,
+    0.848,
+    0.8939
+   ]
+  }
+ },
+ "Wild lavender 11": {
+  "shader": {
+   "bounce": 0.1699,
+   "tint": [
+    0.8112,
+    0.8454,
+    0.8921
+   ]
+  }
+ },
+ "Wall barley 12": {
+  "shader": {
+   "bounce": 0.2691,
+   "tint": [
+    0.821,
+    0.8538,
+    0.898
+   ]
+  }
+ },
+ "Windflower 04": {
+  "shader": {
+   "bounce": 0.1794,
+   "tint": [
+    0.8118,
+    0.8459,
+    0.8925
+   ]
+  }
+ },
+ "Atlantic ivy 20": {
+  "shader": {
+   "bounce": 0.2367,
+   "tint": [
+    0.8581,
+    0.8855,
+    0.9204
+   ]
+  }
+ },
+ "Wall barley 13": {
+  "shader": {
+   "bounce": 0.3263,
+   "tint": [
+    0.8148,
+    0.8485,
+    0.8943
+   ]
+  }
+ },
+ "Wild lavender 12": {
+  "shader": {
+   "bounce": 0.2624,
+   "tint": [
+    0.809,
+    0.8436,
+    0.8908
+   ]
+  }
+ },
+ "Wild oat 14": {
+  "shader": {
+   "bounce": 0.2572,
+   "tint": [
+    0.8299,
+    0.8614,
+    0.9034
+   ]
+  }
+ },
+ "Pendant roots 15": {
+  "shader": {
+   "bounce": 0.2663,
+   "tint": [
+    0.8559,
+    0.8836,
+    0.9191
+   ]
+  }
+ },
+ "Atlantic ivy 21": {
+  "shader": {
+   "bounce": 0.4213,
+   "tint": [
+    0.8306,
+    0.862,
+    0.9038
+   ]
+  }
+ },
+ "Pendant roots 16": {
+  "shader": {
+   "bounce": 0.3707,
+   "tint": [
+    0.8433,
+    0.8728,
+    0.9115
+   ]
+  }
+ },
+ "Silver thyme 20": {
+  "shader": {
+   "bounce": 0.3076,
+   "tint": [
+    0.8131,
+    0.8471,
+    0.8933
+   ]
+  }
+ },
+ "Maidenhair 06": {
+  "shader": {
+   "bounce": 0.2636,
+   "tint": [
+    0.8135,
+    0.8474,
+    0.8935
+   ]
+  }
+ },
+ "Climbing ivy 06": {
+  "shader": {
+   "bounce": 0.1447,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8718
+   ]
+  }
+ },
+ "Pendant roots 17": {
+  "shader": {
+   "bounce": 0.1425,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Maidenhair 07": {
+  "shader": {
+   "bounce": 0.1421,
+   "tint": [
+    0.7774,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Maidenhair 08": {
+  "shader": {
+   "bounce": 0.1423,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8717
+   ]
+  }
+ },
+ "Atlantic ivy 22": {
+  "shader": {
+   "bounce": 0.141,
+   "tint": [
+    0.7771,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Maidenhair 09": {
+  "shader": {
+   "bounce": 0.1409,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Maidenhair 10": {
+  "shader": {
+   "bounce": 0.1408,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Sea rush 12": {
+  "shader": {
+   "bounce": 0.1408,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Climbing ivy 07": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Atlantic ivy 23": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Maidenhair 11": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Bound shaft 05": {
+  "shader": {
+   "bounce": 0.1482,
+   "tint": [
+    0.785,
+    0.8231,
+    0.8763
+   ]
+  }
+ },
+ "Maidenhair 12": {
+  "shader": {
+   "bounce": 0.1421,
+   "tint": [
+    0.7777,
+    0.8168,
+    0.8719
+   ]
+  }
+ },
+ "Atlantic ivy 24": {
+  "shader": {
+   "bounce": 0.1924,
+   "tint": [
+    0.8412,
+    0.871,
+    0.9102
+   ]
+  }
+ },
+ "Pendant roots 18": {
+  "shader": {
+   "bounce": 0.2081,
+   "tint": [
+    0.8541,
+    0.882,
+    0.918
+   ]
+  }
+ },
+ "Silver thyme 21": {
+  "shader": {
+   "bounce": 0.1444,
+   "tint": [
+    0.8111,
+    0.8454,
+    0.8921
+   ]
+  }
+ },
+ "Chamomile 10": {
+  "shader": {
+   "bounce": 0.1509,
+   "tint": [
+    0.8061,
+    0.841,
+    0.889
+   ]
+  }
+ },
+ "Wall barley 14": {
+  "shader": {
+   "bounce": 0.1523,
+   "tint": [
+    0.7935,
+    0.8303,
+    0.8814
+   ]
+  }
+ },
+ "Silver thyme 22": {
+  "shader": {
+   "bounce": 0.1448,
+   "tint": [
+    0.7929,
+    0.8298,
+    0.8811
+   ]
+  }
+ },
+ "Wild oat 15": {
+  "shader": {
+   "bounce": 0.1505,
+   "tint": [
+    0.7932,
+    0.83,
+    0.8813
+   ]
+  }
+ },
+ "Windflower 05": {
+  "shader": {
+   "bounce": 0.1453,
+   "tint": [
+    0.7925,
+    0.8294,
+    0.8808
+   ]
+  }
+ },
+ "Silver thyme 23": {
+  "shader": {
+   "bounce": 0.145,
+   "tint": [
+    0.8052,
+    0.8403,
+    0.8885
+   ]
+  }
+ },
+ "Chamomile 11": {
+  "shader": {
+   "bounce": 0.1509,
+   "tint": [
+    0.8011,
+    0.8368,
+    0.886
+   ]
+  }
+ },
+ "Wild lavender 13": {
+  "shader": {
+   "bounce": 0.1461,
+   "tint": [
+    0.7945,
+    0.8311,
+    0.882
+   ]
+  }
+ },
+ "Pendant roots 19": {
+  "shader": {
+   "bounce": 0.3115,
+   "tint": [
+    0.8806,
+    0.9046,
+    0.934
+   ]
+  }
+ },
+ "Atlantic ivy 25": {
+  "shader": {
+   "bounce": 0.1881,
+   "tint": [
+    0.8644,
+    0.8908,
+    0.9242
+   ]
+  }
+ },
+ "Wall barley 15": {
+  "shader": {
+   "bounce": 0.1513,
+   "tint": [
+    0.7988,
+    0.8348,
+    0.8846
+   ]
+  }
+ },
+ "Wild lavender 14": {
+  "shader": {
+   "bounce": 0.1453,
+   "tint": [
+    0.7956,
+    0.8321,
+    0.8827
+   ]
+  }
+ },
+ "Silver thyme 24": {
+  "shader": {
+   "bounce": 0.1451,
+   "tint": [
+    0.8281,
+    0.8598,
+    0.9023
+   ]
+  }
+ },
+ "Wild oat 16": {
+  "shader": {
+   "bounce": 0.2057,
+   "tint": [
+    0.8035,
+    0.8388,
+    0.8875
+   ]
+  }
+ },
+ "Wall barley 16": {
+  "shader": {
+   "bounce": 0.1466,
+   "tint": [
+    0.7882,
+    0.8258,
+    0.8782
+   ]
+  }
+ },
+ "Wild oat 17": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Wild lavender 15": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Wall barley 17": {
+  "shader": {
+   "bounce": 0.1404,
+   "tint": [
+    0.7778,
+    0.817,
+    0.872
+   ]
+  }
+ },
+ "Windflower 06": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Wild oat 18": {
+  "shader": {
+   "bounce": 0.184,
+   "tint": [
+    0.7824,
+    0.8209,
+    0.8748
+   ]
+  }
+ },
+ "Wall barley 18": {
+  "shader": {
+   "bounce": 0.171,
+   "tint": [
+    0.8073,
+    0.8421,
+    0.8897
+   ]
+  }
+ },
+ "Wild lavender 16": {
+  "shader": {
+   "bounce": 0.1406,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Wild oat 19": {
+  "shader": {
+   "bounce": 0.1843,
+   "tint": [
+    0.7874,
+    0.8251,
+    0.8778
+   ]
+  }
+ },
+ "Atlantic ivy 26": {
+  "shader": {
+   "bounce": 0.2872,
+   "tint": [
+    0.8368,
+    0.8673,
+    0.9076
+   ]
+  }
+ },
+ "Atlantic ivy 27": {
+  "shader": {
+   "bounce": 0.2085,
+   "tint": [
+    0.8615,
+    0.8884,
+    0.9225
+   ]
+  }
+ },
+ "Silver thyme 25": {
+  "shader": {
+   "bounce": 0.1571,
+   "tint": [
+    0.8248,
+    0.857,
+    0.9003
+   ]
+  }
+ },
+ "Silver thyme 26": {
+  "shader": {
+   "bounce": 0.1432,
+   "tint": [
+    0.811,
+    0.8453,
+    0.892
+   ]
+  }
+ },
+ "Wall barley 19": {
+  "shader": {
+   "bounce": 0.157,
+   "tint": [
+    0.7826,
+    0.8211,
+    0.8749
+   ]
+  }
+ },
+ "Wild lavender 17": {
+  "shader": {
+   "bounce": 0.1617,
+   "tint": [
+    0.7817,
+    0.8202,
+    0.8743
+   ]
+  }
+ },
+ "Silver thyme 27": {
+  "shader": {
+   "bounce": 0.1511,
+   "tint": [
+    0.7915,
+    0.8286,
+    0.8803
+   ]
+  }
+ },
+ "Climbing ivy 08": {
+  "shader": {
+   "bounce": 0.2034,
+   "tint": [
+    0.8103,
+    0.8447,
+    0.8916
+   ]
+  }
+ },
+ "Pendant roots 20": {
+  "shader": {
+   "bounce": 0.179,
+   "tint": [
+    0.8129,
+    0.8469,
+    0.8932
+   ]
+  }
+ },
+ "Atlantic ivy 28": {
+  "shader": {
+   "bounce": 0.2013,
+   "tint": [
+    0.8494,
+    0.878,
+    0.9152
+   ]
+  }
+ },
+ "Wall barley 20": {
+  "shader": {
+   "bounce": 0.2353,
+   "tint": [
+    0.787,
+    0.8248,
+    0.8775
+   ]
+  }
+ },
+ "Wild oat 20": {
+  "shader": {
+   "bounce": 0.1565,
+   "tint": [
+    0.7926,
+    0.8296,
+    0.8809
+   ]
+  }
+ },
+ "Silver thyme 28": {
+  "shader": {
+   "bounce": 0.1491,
+   "tint": [
+    0.8033,
+    0.8387,
+    0.8874
+   ]
+  }
+ },
+ "West crown": {
+  "shader": {
+   "bounce": 0.1406,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "East crown": {
+  "shader": {
+   "bounce": 0.1407,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Stair crown": {
+  "shader": {
+   "bounce": 0.1402,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Well timber": {
+  "shader": {
+   "bounce": 0.1446,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Aerial timber": {
+  "shader": {
+   "bounce": 0.1424,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Binding the capital": {
+  "shader": {
+   "bounce": 0.1486,
+   "tint": [
+    0.7777,
+    0.8168,
+    0.8719
+   ]
+  }
+ },
+ "Bracing the pier": {
+  "shader": {
+   "bounce": 0.1407,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "East springing": {
+  "shader": {
+   "bounce": 0.1421,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8716
+   ]
+  }
+ },
+ "Above the lantern": {
+  "shader": {
+   "bounce": 0.1448,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Exit abacus": {
+  "shader": {
+   "bounce": 0.1489,
+   "tint": [
+    0.7775,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Water threads": {
+  "shader": {
+   "bounce": 0.1436,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8716
+   ]
+  }
+ },
+ "Hanging roots": {
+  "shader": {
+   "bounce": 0.1415,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Summer curtain": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Stair fringe": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Eastern mantle": {
+  "shader": {
+   "bounce": 0.1417,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8716
+   ]
+  }
+ },
+ "Western mantle": {
+  "shader": {
+   "bounce": 0.1405,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Beside the stairs": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Dark fissure": {
+  "shader": {
+   "bounce": 0.1431,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Winter silt": {
+  "shader": {
+   "bounce": 0.1406,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Split plaster": {
+  "shader": {
+   "bounce": 0.1424,
+   "tint": [
+    0.7771,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Damp course": {
+  "shader": {
+   "bounce": 0.1411,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Wet return": {
+  "shader": {
+   "bounce": 0.1418,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Sea air": {
+  "shader": {
+   "bounce": 0.1418,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Salts in the plaster": {
+  "shader": {
+   "bounce": 0.1418,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8716
+   ]
+  }
+ },
+ "Lime fern": {
+  "shader": {
+   "bounce": 0.1444,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Spray fern": {
+  "shader": {
+   "bounce": 0.1421,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Stair fern": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Fluted fern": {
+  "shader": {
+   "bounce": 0.1564,
+   "tint": [
+    0.7789,
+    0.8178,
+    0.8726
+   ]
+  }
+ },
+ "At the capital": {
+  "shader": {
+   "bounce": 0.1411,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "The first honey figs": {
+  "shader": {
+   "bounce": 0.1493,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Young leaves": {
+  "shader": {
+   "bounce": 0.1408,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Clinging to daylight": {
+  "shader": {
+   "bounce": 0.1525,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8718
+   ]
+  }
+ },
+ "Lit from below": {
+  "shader": {
+   "bounce": 0.1425,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Out of season": {
+  "shader": {
+   "bounce": 0.1432,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8716
+   ]
+  }
+ },
+ "Through the tiles": {
+  "shader": {
+   "bounce": 0.1404,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Over the first shift": {
+  "shader": {
+   "bounce": 0.1412,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Across the brick": {
+  "shader": {
+   "bounce": 0.1421,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "In the chink": {
+  "shader": {
+   "bounce": 0.141,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Under the honey figs": {
+  "shader": {
+   "bounce": 0.1431,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8716
+   ]
+  }
+ },
+ "Young heartwood": {
+  "shader": {
+   "bounce": 0.1411,
+   "tint": [
+    0.7776,
+    0.8167,
+    0.8718
+   ]
+  }
+ },
+ "Spring leaves": {
+  "shader": {
+   "bounce": 0.1441,
+   "tint": [
+    0.7771,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Serpentine": {
+  "shader": {
+   "bounce": 0.1456,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Last of the fruit": {
+  "shader": {
+   "bounce": 0.1401,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Bronze meeting rail": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9187,
+    0.9331,
+    0.9533
+   ]
+  }
+ },
+ "Bronze meeting rail 02": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9185,
+    0.9329,
+    0.9531
+   ]
+  }
+ },
+ "Crown of the morning": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9266,
+    0.9398,
+    0.958
+   ]
+  }
+ },
+ "Room stamp": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9352,
+    0.9471,
+    0.9632
+   ]
+  }
+ },
+ "Kiln ledge": {
+  "shader": {
+   "bounce": 0.1576,
+   "tint": [
+    0.8108,
+    0.8451,
+    0.8919
+   ]
+  }
+ },
+ "Before brass bed": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9186,
+    0.933,
+    0.9532
+   ]
+  }
+ },
+ "Balances brass bed": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9845,
+    0.9892,
+    0.9929
+   ]
+  }
+ },
+ "Echoes brass bed": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9657,
+    0.9732,
+    0.9816
+   ]
+  }
+ },
+ "After brass bed": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9435,
+    0.9543,
+    0.9682
+   ]
+  }
+ },
+ "Olive leaves": {
+  "shader": {
+   "bounce": 0.2234,
+   "tint": [
+    0.8494,
+    0.878,
+    0.9152
+   ]
+  }
+ },
+ "Olive leaves 02": {
+  "shader": {
+   "bounce": 0.2627,
+   "tint": [
+    0.9079,
+    0.928,
+    0.9505
+   ]
+  }
+ },
+ "Olive leaves 03": {
+  "shader": {
+   "bounce": 0.182,
+   "tint": [
+    0.7888,
+    0.8263,
+    0.8786
+   ]
+  }
+ },
+ "Olive leaves 04": {
+  "shader": {
+   "bounce": 0.1848,
+   "tint": [
+    0.8623,
+    0.8891,
+    0.923
+   ]
+  }
+ },
+ "Olive leaves 05": {
+  "shader": {
+   "bounce": 0.1595,
+   "tint": [
+    0.8204,
+    0.8532,
+    0.8977
+   ]
+  }
+ },
+ "Olive leaves 06": {
+  "shader": {
+   "bounce": 0.1982,
+   "tint": [
+    0.9049,
+    0.9254,
+    0.9487
+   ]
+  }
+ },
+ "Olive leaves 07": {
+  "shader": {
+   "bounce": 0.163,
+   "tint": [
+    0.8885,
+    0.9114,
+    0.9388
+   ]
+  }
+ },
+ "Olive leaves 08": {
+  "shader": {
+   "bounce": 0.2445,
+   "tint": [
+    0.952,
+    0.9656,
+    0.9771
+   ]
+  }
+ },
+ "Olive leaves 09": {
+  "shader": {
+   "bounce": 0.2049,
+   "tint": [
+    0.8228,
+    0.8553,
+    0.8991
+   ]
+  }
+ },
+ "Olive leaves 10": {
+  "shader": {
+   "bounce": 0.2937,
+   "tint": [
+    0.99,
+    0.998,
+    1.0
+   ]
+  }
+ },
+ "Olive leaves 11": {
+  "shader": {
+   "bounce": 0.1461,
+   "tint": [
+    0.7941,
+    0.8308,
+    0.8818
+   ]
+  }
+ },
+ "Olive leaves 12": {
+  "shader": {
+   "bounce": 0.2198,
+   "tint": [
+    0.9765,
+    0.9865,
+    0.9919
+   ]
+  }
+ },
+ "Olive leaves 13": {
+  "shader": {
+   "bounce": 0.1732,
+   "tint": [
+    0.8796,
+    0.9038,
+    0.9334
+   ]
+  }
+ },
+ "Olive leaves 14": {
+  "shader": {
+   "bounce": 0.3186,
+   "tint": [
+    0.9764,
+    0.9864,
+    0.9918
+   ]
+  }
+ },
+ "Olive leaves 15": {
+  "shader": {
+   "bounce": 0.1545,
+   "tint": [
+    0.9325,
+    0.9489,
+    0.9653
+   ]
+  }
+ },
+ "Olive leaves 16": {
+  "shader": {
+   "bounce": 0.2474,
+   "tint": [
+    0.9053,
+    0.9257,
+    0.9489
+   ]
+  }
+ },
+ "Olive leaves 17": {
+  "shader": {
+   "bounce": 0.1407,
+   "tint": [
+    0.7928,
+    0.8298,
+    0.881
+   ]
+  }
+ },
+ "Olive leaves 18": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Olive leaves 19": {
+  "shader": {
+   "bounce": 0.2046,
+   "tint": [
+    0.8343,
+    0.8652,
+    0.9061
+   ]
+  }
+ },
+ "Olive leaves 20": {
+  "shader": {
+   "bounce": 0.1719,
+   "tint": [
+    0.8542,
+    0.8821,
+    0.918
+   ]
+  }
+ },
+ "Olive leaves 21": {
+  "shader": {
+   "bounce": 0.2018,
+   "tint": [
+    0.8496,
+    0.8782,
+    0.9153
+   ]
+  }
+ },
+ "Olive leaves 22": {
+  "shader": {
+   "bounce": 0.1805,
+   "tint": [
+    0.8725,
+    0.8977,
+    0.9291
+   ]
+  }
+ },
+ "Spent fig leaves": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Spent fig leaves 02": {
+  "shader": {
+   "bounce": 0.1511,
+   "tint": [
+    0.779,
+    0.818,
+    0.8727
+   ]
+  }
+ },
+ "Spent fig leaves 03": {
+  "shader": {
+   "bounce": 0.1897,
+   "tint": [
+    0.7876,
+    0.8253,
+    0.8779
+   ]
+  }
+ },
+ "Spent fig leaves 04": {
+  "shader": {
+   "bounce": 0.1463,
+   "tint": [
+    0.7852,
+    0.8232,
+    0.8764
+   ]
+  }
+ },
+ "Spent fig leaves 05": {
+  "shader": {
+   "bounce": 0.1478,
+   "tint": [
+    0.781,
+    0.8196,
+    0.8739
+   ]
+  }
+ },
+ "Spent fig leaves 06": {
+  "shader": {
+   "bounce": 0.1601,
+   "tint": [
+    0.7819,
+    0.8204,
+    0.8744
+   ]
+  }
+ },
+ "Spent fig leaves 07": {
+  "shader": {
+   "bounce": 0.1426,
+   "tint": [
+    0.7777,
+    0.8168,
+    0.8719
+   ]
+  }
+ },
+ "Spent fig leaves 08": {
+  "shader": {
+   "bounce": 0.1414,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Spent fig leaves 09": {
+  "shader": {
+   "bounce": 0.1413,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Spent fig leaves 10": {
+  "shader": {
+   "bounce": 0.1422,
+   "tint": [
+    0.7775,
+    0.8166,
+    0.8718
+   ]
+  }
+ },
+ "Spent fig leaves 11": {
+  "shader": {
+   "bounce": 0.1426,
+   "tint": [
+    0.7827,
+    0.8211,
+    0.8749
+   ]
+  }
+ },
+ "Wind-polished chips": {
+  "shader": {
+   "bounce": 0.1938,
+   "tint": [
+    0.7891,
+    0.8265,
+    0.8788
+   ]
+  }
+ },
+ "Calcite cushion": {
+  "shader": {
+   "bounce": 0.1988,
+   "tint": [
+    0.7971,
+    0.8334,
+    0.8836
+   ]
+  }
+ },
+ "Wall toadflax": {
+  "shader": {
+   "bounce": 0.2655,
+   "tint": [
+    0.8151,
+    0.8488,
+    0.8945
+   ]
+  }
+ },
+ "Wind-polished chips 02": {
+  "shader": {
+   "bounce": 0.1485,
+   "tint": [
+    0.7847,
+    0.8228,
+    0.8761
+   ]
+  }
+ },
+ "Wind-polished chips 03": {
+  "shader": {
+   "bounce": 0.1725,
+   "tint": [
+    0.8024,
+    0.8379,
+    0.8868
+   ]
+  }
+ },
+ "Calcite cushion 02": {
+  "shader": {
+   "bounce": 0.1836,
+   "tint": [
+    0.8142,
+    0.848,
+    0.8939
+   ]
+  }
+ },
+ "Wind-polished chips 04": {
+  "shader": {
+   "bounce": 0.162,
+   "tint": [
+    0.7868,
+    0.8246,
+    0.8774
+   ]
+  }
+ },
+ "Calcite cushion 03": {
+  "shader": {
+   "bounce": 0.1638,
+   "tint": [
+    0.7853,
+    0.8233,
+    0.8765
+   ]
+  }
+ },
+ "Wall toadflax 02": {
+  "shader": {
+   "bounce": 0.219,
+   "tint": [
+    0.793,
+    0.8299,
+    0.8811
+   ]
+  }
+ },
+ "Wind-polished chips 05": {
+  "shader": {
+   "bounce": 0.1815,
+   "tint": [
+    0.8,
+    0.8359,
+    0.8854
+   ]
+  }
+ },
+ "Wall toadflax 03": {
+  "shader": {
+   "bounce": 0.1819,
+   "tint": [
+    0.8432,
+    0.8727,
+    0.9114
+   ]
+  }
+ },
+ "Wind-polished chips 06": {
+  "shader": {
+   "bounce": 0.1708,
+   "tint": [
+    0.8057,
+    0.8407,
+    0.8888
+   ]
+  }
+ },
+ "Calcite cushion 04": {
+  "shader": {
+   "bounce": 0.169,
+   "tint": [
+    0.8231,
+    0.8556,
+    0.8993
+   ]
+  }
+ },
+ "Wind-polished chips 07": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Calcite cushion 05": {
+  "shader": {
+   "bounce": 0.1467,
+   "tint": [
+    0.7806,
+    0.8193,
+    0.8736
+   ]
+  }
+ },
+ "Wall toadflax 04": {
+  "shader": {
+   "bounce": 0.172,
+   "tint": [
+    0.7995,
+    0.8355,
+    0.8851
+   ]
+  }
+ },
+ "Wind-polished chips 08": {
+  "shader": {
+   "bounce": 0.1748,
+   "tint": [
+    0.7946,
+    0.8312,
+    0.8821
+   ]
+  }
+ },
+ "Wall toadflax 05": {
+  "shader": {
+   "bounce": 0.2418,
+   "tint": [
+    0.8257,
+    0.8578,
+    0.9009
+   ]
+  }
+ },
+ "Wind-polished chips 09": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Calcite cushion 06": {
+  "shader": {
+   "bounce": 0.1692,
+   "tint": [
+    0.7873,
+    0.825,
+    0.8777
+   ]
+  }
+ },
+ "Wind-polished chips 10": {
+  "shader": {
+   "bounce": 0.168,
+   "tint": [
+    0.7884,
+    0.826,
+    0.8784
+   ]
+  }
+ },
+ "Calcite cushion 07": {
+  "shader": {
+   "bounce": 0.1563,
+   "tint": [
+    0.7904,
+    0.8277,
+    0.8796
+   ]
+  }
+ },
+ "Wall toadflax 06": {
+  "shader": {
+   "bounce": 0.1536,
+   "tint": [
+    0.7933,
+    0.8302,
+    0.8813
+   ]
+  }
+ },
+ "Wind-polished chips 11": {
+  "shader": {
+   "bounce": 0.1829,
+   "tint": [
+    0.8772,
+    0.9018,
+    0.932
+   ]
+  }
+ },
+ "Wind-polished chips 12": {
+  "shader": {
+   "bounce": 0.1854,
+   "tint": [
+    0.794,
+    0.8307,
+    0.8817
+   ]
+  }
+ },
+ "Calcite cushion 08": {
+  "shader": {
+   "bounce": 0.1532,
+   "tint": [
+    0.8127,
+    0.8467,
+    0.893
+   ]
+  }
+ },
+ "Wind-polished chips 13": {
+  "shader": {
+   "bounce": 0.1503,
+   "tint": [
+    0.807,
+    0.8418,
+    0.8896
+   ]
+  }
+ },
+ "Calcite cushion 09": {
+  "shader": {
+   "bounce": 0.1501,
+   "tint": [
+    0.8085,
+    0.8431,
+    0.8905
+   ]
+  }
+ },
+ "Wall toadflax 07": {
+  "shader": {
+   "bounce": 0.1693,
+   "tint": [
+    0.8547,
+    0.8826,
+    0.9184
+   ]
+  }
+ },
+ "Wind-polished chips 14": {
+  "shader": {
+   "bounce": 0.1972,
+   "tint": [
+    0.8864,
+    0.9096,
+    0.9375
+   ]
+  }
+ },
+ "Wind-polished chips 15": {
+  "shader": {
+   "bounce": 0.1752,
+   "tint": [
+    0.8429,
+    0.8725,
+    0.9112
+   ]
+  }
+ },
+ "Calcite cushion 10": {
+  "shader": {
+   "bounce": 0.1558,
+   "tint": [
+    0.8672,
+    0.8932,
+    0.9259
+   ]
+  }
+ },
+ "Wind-polished chips 16": {
+  "shader": {
+   "bounce": 0.1896,
+   "tint": [
+    0.7994,
+    0.8353,
+    0.885
+   ]
+  }
+ },
+ "Calcite cushion 11": {
+  "shader": {
+   "bounce": 0.1999,
+   "tint": [
+    0.804,
+    0.8393,
+    0.8878
+   ]
+  }
+ },
+ "Wall toadflax 08": {
+  "shader": {
+   "bounce": 0.2329,
+   "tint": [
+    0.8241,
+    0.8564,
+    0.8999
+   ]
+  }
+ },
+ "Wind-polished chips 17": {
+  "shader": {
+   "bounce": 0.175,
+   "tint": [
+    0.7866,
+    0.8244,
+    0.8773
+   ]
+  }
+ },
+ "Wind-polished chips 18": {
+  "shader": {
+   "bounce": 0.1402,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Calcite cushion 12": {
+  "shader": {
+   "bounce": 0.1402,
+   "tint": [
+    0.7771,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Wall toadflax 09": {
+  "shader": {
+   "bounce": 0.1402,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8716
+   ]
+  }
+ },
+ "Wind-polished chips 19": {
+  "shader": {
+   "bounce": 0.1461,
+   "tint": [
+    0.7788,
+    0.8178,
+    0.8726
+   ]
+  }
+ },
+ "Calcite cushion 13": {
+  "shader": {
+   "bounce": 0.1417,
+   "tint": [
+    0.7774,
+    0.8166,
+    0.8718
+   ]
+  }
+ },
+ "Wall toadflax 10": {
+  "shader": {
+   "bounce": 0.1522,
+   "tint": [
+    0.7796,
+    0.8184,
+    0.873
+   ]
+  }
+ },
+ "Wind-polished chips 20": {
+  "shader": {
+   "bounce": 0.1419,
+   "tint": [
+    0.7772,
+    0.8164,
+    0.8716
+   ]
+  }
+ },
+ "Wall toadflax 11": {
+  "shader": {
+   "bounce": 0.1434,
+   "tint": [
+    0.7773,
+    0.8165,
+    0.8717
+   ]
+  }
+ },
+ "Wind-polished chips 21": {
+  "shader": {
+   "bounce": 0.1411,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Calcite cushion 14": {
+  "shader": {
+   "bounce": 0.1415,
+   "tint": [
+    0.7771,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Wind-polished chips 22": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Calcite cushion 15": {
+  "shader": {
+   "bounce": 0.1404,
+   "tint": [
+    0.777,
+    0.8163,
+    0.8715
+   ]
+  }
+ },
+ "Wall toadflax 12": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Wind-polished chips 23": {
+  "shader": {
+   "bounce": 0.2464,
+   "tint": [
+    0.8289,
+    0.8605,
+    0.9028
+   ]
+  }
+ },
+ "Wall toadflax 13": {
+  "shader": {
+   "bounce": 0.3227,
+   "tint": [
+    0.8637,
+    0.8902,
+    0.9238
+   ]
+  }
+ },
+ "Wind-polished chips 24": {
+  "shader": {
+   "bounce": 0.1466,
+   "tint": [
+    0.7928,
+    0.8297,
+    0.881
+   ]
+  }
+ },
+ "Calcite cushion 16": {
+  "shader": {
+   "bounce": 0.1406,
+   "tint": [
+    0.7801,
+    0.8189,
+    0.8734
+   ]
+  }
+ },
+ "Wind-polished chips 25": {
+  "shader": {
+   "bounce": 0.1405,
+   "tint": [
+    0.7979,
+    0.834,
+    0.8841
+   ]
+  }
+ },
+ "Calcite cushion 17": {
+  "shader": {
+   "bounce": 0.1403,
+   "tint": [
+    0.794,
+    0.8308,
+    0.8818
+   ]
+  }
+ },
+ "Wall toadflax 14": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.7824,
+    0.8209,
+    0.8748
+   ]
+  }
+ },
+ "Wind-polished chips 26": {
+  "shader": {
+   "bounce": 0.1656,
+   "tint": [
+    0.8839,
+    0.9075,
+    0.936
+   ]
+  }
+ },
+ "Wind-polished chips 27": {
+  "shader": {
+   "bounce": 0.1502,
+   "tint": [
+    0.8352,
+    0.8659,
+    0.9066
+   ]
+  }
+ },
+ "Calcite cushion 18": {
+  "shader": {
+   "bounce": 0.1542,
+   "tint": [
+    0.8645,
+    0.8909,
+    0.9243
+   ]
+  }
+ },
+ "Wind-polished chips 28": {
+  "shader": {
+   "bounce": 0.1572,
+   "tint": [
+    0.795,
+    0.8316,
+    0.8824
+   ]
+  }
+ },
+ "Calcite cushion 19": {
+  "shader": {
+   "bounce": 0.1548,
+   "tint": [
+    0.8036,
+    0.8389,
+    0.8875
+   ]
+  }
+ },
+ "Wall toadflax 15": {
+  "shader": {
+   "bounce": 0.1767,
+   "tint": [
+    0.8266,
+    0.8586,
+    0.9014
+   ]
+  }
+ },
+ "Wind-polished chips 29": {
+  "shader": {
+   "bounce": 0.1439,
+   "tint": [
+    0.792,
+    0.8291,
+    0.8806
+   ]
+  }
+ },
+ "Wall toadflax 16": {
+  "shader": {
+   "bounce": 0.1461,
+   "tint": [
+    0.7951,
+    0.8317,
+    0.8824
+   ]
+  }
+ },
+ "Wind-polished chips 30": {
+  "shader": {
+   "bounce": 0.2042,
+   "tint": [
+    0.7924,
+    0.8294,
+    0.8808
+   ]
+  }
+ },
+ "Calcite cushion 20": {
+  "shader": {
+   "bounce": 0.1893,
+   "tint": [
+    0.795,
+    0.8316,
+    0.8824
+   ]
+  }
+ },
+ "Broken rim": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Broken rim 02": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Broken rim 03": {
+  "shader": {
+   "bounce": 0.14,
+   "tint": [
+    0.777,
+    0.8162,
+    0.8715
+   ]
+  }
+ },
+ "Broken rim 04": {
+  "shader": {
+   "bounce": 0.4799,
+   "tint": [
+    0.8607,
+    0.8877,
+    0.922
+   ]
+  }
+ },
+ "Broken rim 05": {
+  "shader": {
+   "bounce": 0.2431,
+   "tint": [
+    0.8117,
+    0.8459,
+    0.8924
+   ]
+  }
+ },
+ "Broken rim 06": {
+  "shader": {
+   "bounce": 0.3229,
+   "tint": [
+    0.8427,
+    0.8723,
+    0.9111
+   ]
+  }
+ },
+ "Broken rim 07": {
+  "shader": {
+   "bounce": 0.2103,
+   "tint": [
+    0.8389,
+    0.8691,
+    0.9088
+   ]
+  }
+ },
+ "Broken rim 08": {
+  "shader": {
+   "bounce": 0.362,
+   "tint": [
+    0.8449,
+    0.8742,
+    0.9125
+   ]
+  }
+ },
+ "Ancient rain leader": {
+  "shader": {
+   "bounce": 0.2723,
+   "tint": [
+    0.804,
+    0.8393,
+    0.8878
+   ]
+  }
+ },
+ "Arch over the headwall": {
+  "shader": {
+   "bounce": 0.2423,
+   "tint": [
+    0.8086,
+    0.8432,
+    0.8905
+   ]
+  }
+ },
+ "Arch over the headwall 02": {
+  "shader": {
+   "bounce": 0.192,
+   "tint": [
+    0.7963,
+    0.8327,
+    0.8831
+   ]
+  }
+ },
+ "Ancient rain leader 02": {
+  "shader": {
+   "bounce": 0.236,
+   "tint": [
+    0.8152,
+    0.8489,
+    0.8946
+   ]
+  }
+ },
+ "Arch over the headwall 03": {
+  "shader": {
+   "bounce": 0.2051,
+   "tint": [
+    0.8063,
+    0.8412,
+    0.8892
+   ]
+  }
+ },
+ "Arch over the headwall 04": {
+  "shader": {
+   "bounce": 0.1924,
+   "tint": [
+    0.8023,
+    0.8378,
+    0.8868
+   ]
+  }
+ },
+ "Ancient rain leader 03": {
+  "shader": {
+   "bounce": 0.2278,
+   "tint": [
+    0.8181,
+    0.8513,
+    0.8963
+   ]
+  }
+ },
+ "Arch over the headwall 05": {
+  "shader": {
+   "bounce": 0.2163,
+   "tint": [
+    0.8088,
+    0.8434,
+    0.8907
+   ]
+  }
+ },
+ "Arch over the headwall 06": {
+  "shader": {
+   "bounce": 0.1791,
+   "tint": [
+    0.7957,
+    0.8322,
+    0.8827
+   ]
+  }
+ },
+ "Ancient rain leader 04": {
+  "shader": {
+   "bounce": 0.1688,
+   "tint": [
+    0.8003,
+    0.8362,
+    0.8856
+   ]
+  }
+ },
+ "Seaside rue": {
+  "shader": {
+   "bounce": 0.1777,
+   "tint": [
+    0.8047,
+    0.8399,
+    0.8882
+   ]
+  }
+ },
+ "Seaside rue 02": {
+  "shader": {
+   "bounce": 0.1692,
+   "tint": [
+    0.8089,
+    0.8435,
+    0.8907
+   ]
+  }
+ },
+ "Seaside rue 03": {
+  "shader": {
+   "bounce": 0.1713,
+   "tint": [
+    0.8042,
+    0.8395,
+    0.8879
+   ]
+  }
+ },
+ "Ancient rain leader 05": {
+  "shader": {
+   "bounce": 0.1626,
+   "tint": [
+    0.8006,
+    0.8364,
+    0.8857
+   ]
+  }
+ },
+ "Arch over the headwall 07": {
+  "shader": {
+   "bounce": 0.1621,
+   "tint": [
+    0.7992,
+    0.8352,
+    0.8849
+   ]
+  }
+ },
+ "Arch over the headwall 08": {
+  "shader": {
+   "bounce": 0.1656,
+   "tint": [
+    0.8085,
+    0.8431,
+    0.8905
+   ]
+  }
+ },
+ "Ancient rain leader 06": {
+  "shader": {
+   "bounce": 0.177,
+   "tint": [
+    0.8128,
+    0.8468,
+    0.8931
+   ]
+  }
+ },
+ "Arch over the headwall 09": {
+  "shader": {
+   "bounce": 0.1662,
+   "tint": [
+    0.801,
+    0.8367,
+    0.886
+   ]
+  }
+ },
+ "Arch over the headwall 10": {
+  "shader": {
+   "bounce": 0.1801,
+   "tint": [
+    0.8146,
+    0.8483,
+    0.8942
+   ]
+  }
+ },
+ "Ancient rain leader 07": {
+  "shader": {
+   "bounce": 0.1864,
+   "tint": [
+    0.8178,
+    0.8511,
+    0.8961
+   ]
+  }
+ },
+ "Arch over the headwall 11": {
+  "shader": {
+   "bounce": 0.1801,
+   "tint": [
+    0.8071,
+    0.8419,
+    0.8897
+   ]
+  }
+ },
+ "Arch over the headwall 12": {
+  "shader": {
+   "bounce": 0.1655,
+   "tint": [
+    0.8103,
+    0.8446,
+    0.8916
+   ]
+  }
+ },
+ "Ancient rain leader 08": {
+  "shader": {
+   "bounce": 0.1675,
+   "tint": [
+    0.8127,
+    0.8467,
+    0.893
+   ]
+  }
+ },
+ "Arch over the headwall 13": {
+  "shader": {
+   "bounce": 0.1565,
+   "tint": [
+    0.8001,
+    0.8359,
+    0.8854
+   ]
+  }
+ },
+ "Arch over the headwall 14": {
+  "shader": {
+   "bounce": 0.1601,
+   "tint": [
+    0.8127,
+    0.8467,
+    0.893
+   ]
+  }
+ },
+ "Ancient rain leader 09": {
+  "shader": {
+   "bounce": 0.1627,
+   "tint": [
+    0.8127,
+    0.8467,
+    0.893
+   ]
+  }
+ },
+ "Arch over the headwall 15": {
+  "shader": {
+   "bounce": 0.1568,
+   "tint": [
+    0.8026,
+    0.8381,
+    0.887
+   ]
+  }
+ },
+ "Arch over the headwall 16": {
+  "shader": {
+   "bounce": 0.1505,
+   "tint": [
+    0.8013,
+    0.8369,
+    0.8861
+   ]
+  }
+ },
+ "Ancient rain leader 10": {
+  "shader": {
+   "bounce": 0.1425,
+   "tint": [
+    0.7874,
+    0.8252,
+    0.8778
+   ]
+  }
+ },
+ "Seaside rue 04": {
+  "shader": {
+   "bounce": 0.1782,
+   "tint": [
+    0.8063,
+    0.8412,
+    0.8892
+   ]
+  }
+ },
+ "Seaside rue 05": {
+  "shader": {
+   "bounce": 0.1844,
+   "tint": [
+    0.8082,
+    0.8428,
+    0.8903
+   ]
+  }
+ },
+ "Seaside rue 06": {
+  "shader": {
+   "bounce": 0.1714,
+   "tint": [
+    0.7991,
+    0.8351,
+    0.8848
+   ]
+  }
+ },
+ "Seaside rue 07": {
+  "shader": {
+   "bounce": 0.1683,
+   "tint": [
+    0.8032,
+    0.8386,
+    0.8873
+   ]
+  }
+ },
+ "Seaside rue 08": {
+  "shader": {
+   "bounce": 0.1537,
+   "tint": [
+    0.7969,
+    0.8332,
+    0.8835
+   ]
+  }
+ },
+ "Bearing and crown": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9153,
+    0.9302,
+    0.9512
+   ]
+  }
+ },
+ "Bearing and crown 02": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9153,
+    0.9302,
+    0.9512
+   ]
+  }
+ },
+ "Sun stand": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9216,
+    0.9356,
+    0.955
+   ]
+  }
+ },
+ "Reflector bezel": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9291,
+    0.942,
+    0.9595
+   ]
+  }
+ },
+ "Double chime": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9194,
+    0.9337,
+    0.9536
+   ]
+  }
+ },
+ "Hammered bell": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9153,
+    0.9302,
+    0.9512
+   ]
+  }
+ },
+ "Fresh water return": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9255,
+    0.9389,
+    0.9573
+   ]
+  }
+ },
+ "Grille runner": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9197,
+    0.9339,
+    0.9538
+   ]
+  }
+ },
+ "Grille runner 02": {
+  "shader": {
+   "bounce": 0.49,
+   "tint": [
+    0.9184,
+    0.9329,
+    0.9531
+   ]
+  }
+ },
+ "Salt caper 10": {
+  "shader": {
+   "bounce": 0.3397,
+   "tint": [
+    0.8284,
+    0.8601,
+    0.9025
+   ]
+  }
+ },
+ "Salt caper 11": {
+  "shader": {
+   "bounce": 0.3473,
+   "tint": [
+    0.8301,
+    0.8616,
+    0.9036
+   ]
+  }
+ },
+ "Salt caper 12": {
+  "shader": {
+   "bounce": 0.1697,
+   "tint": [
+    0.8275,
+    0.8594,
+    0.902
+   ]
+  }
+ },
+ "Salt caper 13": {
+  "shader": {
+   "bounce": 0.1721,
+   "tint": [
+    0.8279,
+    0.8597,
+    0.9022
+   ]
+  }
+ },
+ "Salt caper 14": {
+  "shader": {
+   "bounce": 0.212,
+   "tint": [
+    0.8262,
+    0.8582,
+    0.9011
+   ]
+  }
+ },
+ "Caper blossom": {
+  "shader": {
+   "bounce": 0.1462,
+   "tint": [
+    0.7833,
+    0.8216,
+    0.8753
+   ]
+  }
+ },
+ "Caper blossom 02": {
+  "shader": {
+   "bounce": 0.3966,
+   "tint": [
+    0.7926,
+    0.8295,
+    0.8809
+   ]
+  }
+ },
+ "Caper blossom 03": {
+  "shader": {
+   "bounce": 0.1485,
+   "tint": [
+    0.793,
+    0.8299,
+    0.8812
+   ]
+  }
+ },
+ "Caper blossom 04": {
+  "shader": {
+   "bounce": 0.1644,
+   "tint": [
+    0.792,
+    0.829,
+    0.8805
+   ]
+  }
+ },
+ "Caper blossom 05": {
+  "shader": {
+   "bounce": 0.3491,
+   "tint": [
+    0.7906,
+    0.8278,
+    0.8797
+   ]
+  }
+ },
+ "Caper blossom 06": {
+  "shader": {
+   "bounce": 0.3641,
+   "tint": [
+    0.7893,
+    0.8267,
+    0.8789
+   ]
+  }
+ },
+ "Caper blossom 07": {
+  "shader": {
+   "bounce": 0.1455,
+   "tint": [
+    0.7845,
+    0.8227,
+    0.876
+   ]
+  }
+ },
+ "Caper blossom 08": {
+  "shader": {
+   "bounce": 0.1442,
+   "tint": [
+    0.7802,
+    0.8189,
+    0.8734
+   ]
+  }
+ },
+ "Caper blossom 09": {
+  "shader": {
+   "bounce": 0.1575,
+   "tint": [
+    0.8112,
+    0.8454,
+    0.8921
+   ]
+  }
+ },
+ "Caper blossom 10": {
+  "shader": {
+   "bounce": 0.165,
+   "tint": [
+    0.8072,
+    0.842,
+    0.8897
+   ]
+  }
+ },
+ "Caper blossom 11": {
+  "shader": {
+   "bounce": 0.1406,
+   "tint": [
+    0.783,
+    0.8213,
+    0.8751
+   ]
+  }
+ },
+ "Caper blossom 12": {
+  "shader": {
+   "bounce": 0.1634,
+   "tint": [
+    0.801,
+    0.8367,
+    0.886
+   ]
+  }
+ },
+ "Caper blossom 13": {
+  "shader": {
+   "bounce": 0.5467,
+   "tint": [
+    0.8261,
+    0.8582,
+    0.9011
+   ]
+  }
+ },
+ "Caper blossom 14": {
+  "shader": {
+   "bounce": 0.5583,
+   "tint": [
+    0.8254,
+    0.8575,
+    0.9007
+   ]
+  }
+ },
+ "Caper blossom 15": {
+  "shader": {
+   "bounce": 0.1578,
+   "tint": [
+    0.8022,
+    0.8378,
+    0.8867
+   ]
+  }
+ },
+ "Caper blossom 16": {
+  "shader": {
+   "bounce": 0.1544,
+   "tint": [
+    0.794,
+    0.8308,
+    0.8818
+   ]
+  }
+ },
+ "Caper blossom 17": {
+  "shader": {
+   "bounce": 0.739,
+   "tint": [
+    0.8101,
+    0.8445,
+    0.8915
+   ]
+  }
+ },
+ "Caper blossom 18": {
+  "shader": {
+   "bounce": 0.1484,
+   "tint": [
+    0.7952,
+    0.8317,
+    0.8825
+   ]
+  }
+ },
+ "Caper blossom 19": {
+  "shader": {
+   "bounce": 0.1568,
+   "tint": [
+    0.7866,
+    0.8244,
+    0.8773
+   ]
+  }
+ },
+ "Caper blossom 20": {
+  "shader": {
+   "bounce": 0.1521,
+   "tint": [
+    0.7823,
+    0.8207,
+    0.8747
+   ]
+  }
+ },
+ "Caper blossom 21": {
+  "shader": {
+   "bounce": 0.1436,
+   "tint": [
+    0.7837,
+    0.822,
+    0.8755
+   ]
+  }
+ },
+ "Caper blossom 22": {
+  "shader": {
+   "bounce": 0.1544,
+   "tint": [
+    0.7949,
+    0.8315,
+    0.8823
+   ]
+  }
+ },
+ "Last shift": {
+  "shader": {
+   "bounce": 0.1641,
+   "tint": [
+    0.7922,
+    0.8292,
+    0.8806
+   ]
+  }
+ }
+}

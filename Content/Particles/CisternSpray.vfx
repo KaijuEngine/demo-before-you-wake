@@ -1,0 +1,274 @@
+{
+  "layers": [
+    {
+      "acceleration": [
+        0,
+        -9.81,
+        0
+      ],
+      "appearance": {
+        "aspect": 2.39,
+        "color": [
+          "#C7F4F4",
+          "#E9FFFF",
+          "#92D7E5"
+        ],
+        "emission": 1.76,
+        "opacity": [
+          0,
+          0.86,
+          0.88,
+          0.85,
+          0
+        ],
+        "opacityRange": [
+          0.73,
+          1
+        ],
+        "shape": "spark",
+        "size": [
+          0.023,
+          0.041,
+          0.027
+        ],
+        "sizeRange": [
+          0.61,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 85,
+      "lifetime": [
+        0.36,
+        0.59
+      ],
+      "name": "Splash",
+      "radius": 0.27,
+      "rate": 138,
+      "space": "local",
+      "spread": [
+        1.95,
+        0.91,
+        1.63
+      ],
+      "velocity": [
+        0,
+        2.51,
+        0
+      ]
+    },
+    {
+      "appearance": {
+        "aspect": 1.22,
+        "color": [
+          "#A2D9E5",
+          "#CCF2EE",
+          "#FFEACA"
+        ],
+        "emission": 1.32,
+        "opacity": [
+          0,
+          0.26,
+          0.17,
+          0.08,
+          0
+        ],
+        "opacityRange": [
+          0.73,
+          1
+        ],
+        "shape": "smoke",
+        "size": [
+          0.26,
+          0.62,
+          0.98
+        ],
+        "sizeRange": [
+          0.61,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 33,
+      "lifetime": [
+        0.58,
+        1.09
+      ],
+      "motion": [
+        {
+          "frequency": 1.45,
+          "seed": 137,
+          "speed": 0.57,
+          "strength": 0.48,
+          "type": "curl"
+        }
+      ],
+      "name": "Veil",
+      "radius": 0.47,
+      "rate": 27,
+      "space": "local",
+      "spread": [
+        0.49,
+        0.38,
+        0.54
+      ],
+      "velocity": [
+        0.31,
+        0.55,
+        0.19
+      ]
+    },
+    {
+      "acceleration": [
+        0,
+        -9.81,
+        0
+      ],
+      "appearance": {
+        "aspect": 1.1,
+        "color": [
+          "#C7F4F4",
+          "#E9FFFF",
+          "#92D7E5"
+        ],
+        "emission": 1.45,
+        "opacity": [
+          0,
+          0.59,
+          0.38,
+          0
+        ],
+        "opacityRange": [
+          0.73,
+          1
+        ],
+        "shape": "smoke",
+        "size": [
+          0.16,
+          0.31,
+          0.35
+        ],
+        "sizeRange": [
+          0.61,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 22,
+      "emission": {
+        "shape": "ring"
+      },
+      "lifetime": [
+        0.12,
+        0.27
+      ],
+      "name": "White churn",
+      "radius": 0.38,
+      "rate": 67,
+      "space": "local",
+      "spread": [
+        1.12,
+        0.64,
+        1.12
+      ],
+      "velocity": [
+        0.12,
+        0.79,
+        0.08
+      ]
+    },
+    {
+      "acceleration": [
+        0,
+        -9.81,
+        0
+      ],
+      "appearance": {
+        "aspect": 1,
+        "blend": "additive",
+        "color": [
+          "#FFE1A9",
+          "#FFFFEA",
+          "#BAE8F0"
+        ],
+        "emission": 2.5,
+        "opacity": [
+          0,
+          0.75,
+          0.57,
+          0
+        ],
+        "opacityRange": [
+          0.73,
+          1
+        ],
+        "shape": "glow",
+        "size": [
+          0.02,
+          0.042,
+          0.02
+        ],
+        "sizeRange": [
+          0.61,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 28,
+      "lifetime": [
+        0.31,
+        0.49
+      ],
+      "name": "Prisms",
+      "radius": 0.31,
+      "rate": 51,
+      "space": "local",
+      "spread": [
+        1.86,
+        0.97,
+        1.85
+      ],
+      "velocity": [
+        0,
+        2.22,
+        0
+      ]
+    }
+  ],
+  "name": "CisternSpray",
+  "parameters": [
+    {
+      "default": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Density",
+      "type": "float"
+    }
+  ],
+  "seed": 4832,
+  "version": 1
+}

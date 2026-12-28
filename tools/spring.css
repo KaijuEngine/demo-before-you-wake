@@ -1,0 +1,44 @@
+/* The launch page lives only until the engine presents its first frame. */
+:root {color-scheme:dark;background:#061a21}
+html,body,canvas {margin:0;display:block;width:100%;height:100%;overflow:hidden;background:#061a21}
+canvas {outline:0}
+#loader {position:fixed;inset:0;overflow:hidden;pointer-events:none;color:#eff5df;
+    background:radial-gradient(ellipse at 50% 33%,#20505a 0%,#0c303a 41%,#061a21 73%);
+    font:500 clamp(14px,1.7vh,19px)/1.35 "Segoe UI",sans-serif}
+#loader[hidden] {display:none}
+#loader::before,#loader::after {content:"";position:absolute;inset:0;
+    background:left bottom / auto 100% no-repeat url(SVG-Seaward);
+    mask-image:linear-gradient(to right,#000 0%,#0009 26%,transparent 46%)}
+#loader::after {transform:scaleX(-1)}
+#folio {position:relative;isolation:isolate;z-index:1;width:min(92vw,59vh);margin:auto;height:100%;display:flex;
+    align-items:center;justify-content:center;flex-direction:column}
+#bird {position:relative;width:55%;aspect-ratio:600/320;background:center/contain no-repeat url(SVG-Porcelain)}
+#bird::before {content:"";position:absolute;z-index:-1;inset:-94% -26% -11%;
+    border-radius:50%;background:repeating-conic-gradient(#f9cd790f 0 .5deg,transparent .5deg 6deg);
+    mask-image:radial-gradient(circle,transparent 31%,#000 42%,transparent 69%)}
+#bird::after {content:"";position:absolute;inset:0;opacity:0;background:center/contain no-repeat url(SVG-Glint)}
+#lettering {width:94%;aspect-ratio:760/244;background:center/contain no-repeat url(SVG-FirstLight);margin:1.1vh 0 3vh}
+#watch {text-transform:uppercase;text-align:center;font-size:clamp(10px,1.63vh,21px);
+    line-height:1.4;letter-spacing:.29em;color:#bce1db;padding-left:.29em}
+#tide {width:46%;margin:2vh 0 4.5vh;aspect-ratio:400/28;background:center/contain no-repeat url(SVG-Tide)}
+#notice {width:min(91%,max(240px,36vh));font-variant-numeric:tabular-nums}
+#percent {float:right;color:#ffcea2}
+#status {color:#c0deda;overflow-wrap:anywhere}
+#notice:not(:has(progress)) {width:min(100%,32rem);text-align:center}
+progress {height:4px;width:100%;margin:12px 0 0;display:block;border:0;border-radius:3px;
+    overflow:hidden;background:#335560;accent-color:#e2b471}
+progress::-webkit-progress-bar {background:#335560}
+progress::-webkit-progress-value {background:linear-gradient(90deg,#ad623e,#f6bb75 74%,#fff3c4)}
+progress::-moz-progress-bar {background:#efb46f}
+@media(prefers-reduced-motion:no-preference) {
+    #bird::after {animation:glint 4.5s ease-in-out infinite}
+    @keyframes glint {10%,43%,58% {opacity:0}34%,50% {opacity:.94}}
+}
+@media(max-height:490px) {#notice{width:min(88vw,270px)}#tide{margin-bottom:2vh}}
+@media(max-aspect-ratio:5/6) {
+    #loader::before {background-size:auto 100%;mask-image:linear-gradient(#000 0%,#0000 25%,#0000 73%,#000)}
+    #loader::after {display:none}
+    #notice {width:75%}
+}
+#loader[hidden][data-priming] {display:block}
+#loader[data-priming] #status:empty::before {content:"Preparing the first view…"}

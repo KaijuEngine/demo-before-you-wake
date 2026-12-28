@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 300 160">
+<defs></defs>
+<path d="M100 107L163 104L224 107L168 109Z M105 114L143 112L183 115L156 116Z M132 120L172 118L192 120L139 122Z M121 125L158 123L146 126Z M146 131L177 129L159 132Z M143 136L171 136L166 138Z M142 144L166 142L152 145Z" fill-rule="evenodd" fill="#fff5cd" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M176 101L178 106L187 107L178 108L176 115L174 108L166 107L174 106Z M114 115L116 123L125 124L116 125L114 128L112 125L103 124L112 123Z M167 129L169 134L178 135L169 136L167 141L165 136L156 135L165 134Z" fill-rule="evenodd" fill="#fffff3" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="150" cy="10" r="2.1" fill="#fff4cd" opacity="1"/>
+
+</svg>

@@ -1,0 +1,183 @@
+{
+  "layers": [
+    {
+      "acceleration": [
+        0.08,
+        -0.53,
+        -0.114
+      ],
+      "appearance": {
+        "aspect": 1.37,
+        "color": [
+          "#FFEEC9",
+          "#FFFEE2",
+          "#C5D8DE"
+        ],
+        "emission": 1.32,
+        "opacity": [
+          0,
+          0.98,
+          0.94,
+          0.86,
+          0
+        ],
+        "shape": "orb",
+        "size": [
+          0.024,
+          0.092,
+          0.07,
+          0.046
+        ],
+        "sizeRange": [
+          0.66,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 32,
+      "emission": {
+        "duration": 0.91,
+        "path": [
+          [
+            -2.62,
+            0,
+            0
+          ],
+          [
+            2.62,
+            0,
+            0
+          ]
+        ],
+        "shape": "path"
+      },
+      "lifetime": [
+        2.4,
+        3.74
+      ],
+      "motion": [
+        {
+          "frequency": 0.38,
+          "seed": 71,
+          "speed": 0.35,
+          "strength": 0.51,
+          "type": "curl"
+        }
+      ],
+      "name": "White sycamore down",
+      "rate": 31,
+      "space": "local",
+      "spread": [
+        0.24,
+        0.32,
+        0.23
+      ],
+      "velocity": [
+        0.21,
+        2.06,
+        -0.54
+      ]
+    },
+    {
+      "acceleration": [
+        0.09,
+        -0.46,
+        -0.118
+      ],
+      "appearance": {
+        "aspect": 1,
+        "blend": "additive",
+        "color": [
+          "#FFEEC9",
+          "#FFFEE2",
+          "#C5D8DE"
+        ],
+        "emission": 1.4,
+        "opacity": [
+          0,
+          0.67,
+          0.4,
+          0
+        ],
+        "shape": "glow",
+        "size": [
+          0.059,
+          0.162,
+          0.081
+        ],
+        "sizeRange": [
+          0.66,
+          1
+        ],
+        "softDistance": 0.035
+      },
+      "bindings": [
+        {
+          "parameter": "Density",
+          "target": "rate"
+        }
+      ],
+      "capacity": 20,
+      "emission": {
+        "duration": 0.84,
+        "path": [
+          [
+            -2.55,
+            0,
+            0
+          ],
+          [
+            2.55,
+            0,
+            0
+          ]
+        ],
+        "shape": "path"
+      },
+      "lifetime": [
+        1.74,
+        2.95
+      ],
+      "motion": [
+        {
+          "frequency": 0.41,
+          "seed": 71,
+          "speed": 0.35,
+          "strength": 0.48,
+          "type": "curl"
+        }
+      ],
+      "name": "Backlight",
+      "rate": 19,
+      "space": "local",
+      "spread": [
+        0.26,
+        0.29,
+        0.17
+      ],
+      "velocity": [
+        0.24,
+        1.94,
+        -0.52
+      ]
+    }
+  ],
+  "name": "MorningDown",
+  "parameters": [
+    {
+      "default": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Density",
+      "type": "float"
+    }
+  ],
+  "seed": 4832,
+  "version": 1
+}
