@@ -1,5 +1,7 @@
 # Before You Wake
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/26efddfc-283a-4af4-aa72-2ed10464942a" />
+
 **[Play in browser](https://kaijuengine.github.io/kaiju-web-games/Before%20You%20Wake/)**
 
 *The spring watch · Municipal water service*
