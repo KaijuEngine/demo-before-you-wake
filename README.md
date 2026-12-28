@@ -1,8 +1,8 @@
 # Before You Wake
 
-*The spring watch · Municipal water service*
+**[Play in browser](https://kaijuengine.github.io/kaiju-web-games/Before%20You%20Wake/)**
 
-![The threshold of the baths in WebGPU](Evidence/Thaw/High/00-title.png)
+*The spring watch · Municipal water service*
 
 You are Nikos. After a winter under the rock, the first sound in the baths is running water. Follow it. The ceramic address tiles can be turned over. There is no countdown.
 
@@ -14,7 +14,7 @@ You are Nikos. After a winter under the rock, the first sound in the baths is ru
 
     python -m http.server 8080 --bind 127.0.0.1 --directory build/web
 
-Open [the local game](http://127.0.0.1:8080/) in a WebGPU-enabled browser with graphics acceleration. Click inside the game for audio and pointer capture. Keep the server window open. Ctrl+C stops it. Keep all nine files together, including the five numbered data parts. Serve the .gz files as ordinary binary files, without an extra Content-Encoding header. The Kaiju launcher decompresses them.
+Open the local game in a WebGPU-enabled browser (or local build) with graphics acceleration. Click inside the game for audio and pointer capture. Keep the server window open. Ctrl+C stops it. Keep all nine files together, including the five numbered data parts. Serve the .gz files as ordinary binary files, without an extra Content-Encoding header. The Kaiju launcher decompresses them.
 
 ## At the controls
 
