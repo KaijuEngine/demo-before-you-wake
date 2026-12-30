@@ -23,16 +23,19 @@ func readWatch() []byte {
 }
 
 type playerPreferences struct {
-	Sensitivity, FOV, Volume matrix.Float
-	Quality                  int
-	ReducedMotion, Captions  bool
+	Sensitivity, FOV, Volume            matrix.Float
+	Quality                             int
+	ReducedMotion, Captions, RealTimeGI bool
 }
 
 func (p *Player) savePreferences() {
 	if build.Ai_driver {
 		return
 	}
-	b, err := json.Marshal(playerPreferences{p.Sensitivity, p.FOV, p.Volume, p.Quality, p.ReducedMotion, p.Captions})
+	b, err := json.Marshal(playerPreferences{
+		Sensitivity: p.Sensitivity, FOV: p.FOV, Volume: p.Volume, Quality: p.Quality,
+		ReducedMotion: p.ReducedMotion, Captions: p.Captions, RealTimeGI: p.RealTimeGI,
+	})
 	if err == nil {
 		err = writePlayerData("preferences", b)
 	}
@@ -53,5 +56,6 @@ func (p *Player) loadPreferences() {
 		return
 	}
 	p.FOV, p.Sensitivity, p.Volume = v.FOV, v.Sensitivity, v.Volume
+	p.RealTimeGI = v.RealTimeGI
 	p.Quality, p.ReducedMotion, p.Captions = v.Quality, v.ReducedMotion, v.Captions
 }

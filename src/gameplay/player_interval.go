@@ -13,7 +13,7 @@ import (
 type intervalReadouts struct {
 	SensitivityValue, FovValue, VolumeValue  *ui.Label
 	QualityValue, MotionValue, CaptionsValue *ui.Label
-	Guide, Confirm                           *ui.Label
+	IlluminationValue, Guide, Confirm        *ui.Label
 }
 
 type intervalUI struct {
@@ -71,6 +71,12 @@ func (p *Player) showSettings() {
 		label = "Auto (low)"
 	}
 	r.QualityValue.SetText(label)
+	r.IlluminationValue.SetText(p.gi.label(p.RealTimeGI))
+	if !p.gi.canSwitch() {
+		if button, ok := p.doc.GetElementById("illumination"); ok {
+			button.UI.Entity().Deactivate()
+		}
+	}
 	r.MotionValue.SetText(on(p.ReducedMotion))
 	r.CaptionsValue.SetText(on(p.Captions))
 	if p.armed {

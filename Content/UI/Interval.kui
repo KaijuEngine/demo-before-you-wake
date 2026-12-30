@@ -4,6 +4,7 @@
   <prop name="volume" type="string" default="90%"/>
   <prop name="quality" type="string" default="High"/>
   <prop name="motion" type="string" default="Off"/>
+  <prop name="illumination" type="string" default="Baked"/>
   <prop name="captions" type="string" default="On"/>
   <prop name="confirm" type="string" default="Replay from the bath"/>
   <prop name="resume" type="string" default="Click to resume"/>
@@ -26,7 +27,7 @@
     .ruleLeft { left:0; }
     .ruleRight { right:0; }
     .guide { position:absolute; display:block; left:20%; width:60%; top:30.75vh; text-align:center; font-size:2.08vh; color:#ecbe82; }
-    .ruleC { top:68vh; }
+    .ruleC { top:69.65vh; }
     .edge { position:absolute; width:100%; height:2px; background-color:#c79458; }
     .top { top:0; }
     .bottom { bottom:0; }
@@ -44,7 +45,7 @@
     .resume:hover { color:#ffd39a; }
     .name { position:absolute; top:0; left:16.5%; width:59%; }
     .value { display:block; position:absolute; top:0; right:0; width:26%; color:#ffd490; text-align:right; }
-    .restart { top:70vh; font-size:2.38vh; color:#ffab8d; }
+    .restart { top:71.1vh; font-size:2.38vh; color:#ffab8d; }
     .restart .name { display:block; width:83%; }
     .tide { position:absolute; top:77vh; width:40%; left:30%; height:1.68vh; }
     .resume { position:absolute; left:0; top:81vh; width:100%; text-align:center; font-size:3.25vh; }
@@ -57,12 +58,13 @@
     .control6 { top:27vh; left:0%; }
     .control7 { top:27vh; left:34%; }
     .control8 { top:27vh; left:68%; }
-    .sensitivity { top:35.00vh; }
-    .fov { top:40.45vh; }
-    .volume { top:45.90vh; }
-    .quality { top:51.35vh; }
-    .motion { top:56.80vh; }
-    .captions { top:62.25vh; }
+    .sensitivity { top:34.80vh; }
+    .fov { top:39.75vh; }
+    .volume { top:44.70vh; }
+    .quality { top:49.65vh; }
+    .motion { top:54.60vh; }
+    .captions { top:59.55vh; }
+    .illumination { top:64.50vh; }
     @media (max-height:640px) {
       .card { left:5vh; width:450px; }
       .rubric { font-size:12px; letter-spacing:2px; }
@@ -201,6 +203,13 @@
                   onmousedown="settingDown" onclick="adjust">7</button>
         <div key="captionsTitle" class="name">Captions</div>
         <label key="captionsValue" bind="captionsValue" class="value">{captions}</label>
+      </div>
+      <div key="illumination" class="row illumination">
+        <button key="illuminationButton" id="illumination" class="number solo" data-action="illumination" data-help="Switch baked and real-time GI"
+                  onmouseenter="explain" onmouseleave="clearHelp" onfocus="explain" onblur="clearHelp"
+                  onmousedown="settingDown" onclick="adjust">G</button>
+        <div key="illuminationTitle" class="name">Global illumination</div>
+        <label key="illuminationValue" bind="illuminationValue" class="value">{illumination}</label>
       </div>
         <div key="restart" class="row restart">
                   <button key="restartButton" id="restart" class="number solo" data-action="restart" data-help="Restart this watch"

@@ -12,9 +12,16 @@ import (
 	"os"
 	"path/filepath"
 	"reflect"
+	"runtime"
 )
 
 type Game struct{}
+
+// Reserve indirect capture before the player can select real-time GI.
+// The Windows profile already requests it for the High preset's reflections.
+func (Game) RayTracingPreview() bool {
+	return runtime.GOOS == "linux" || runtime.GOOS == "darwin"
+}
 
 func (Game) PluginRegistry() []reflect.Type { return []reflect.Type{} }
 

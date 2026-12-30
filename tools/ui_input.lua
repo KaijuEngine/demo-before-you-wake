@@ -8,7 +8,7 @@ local controls = {
   {"quieter","Minus"}, {"louder","Equal"},
   {"sensitivityDown","1"}, {"sensitivityUp","2"},
   {"narrow","3"}, {"wide","4"}, {"quality","5"}, {"motion","6"},
-  {"captions","7"}, {"restart","8"}, {"cancel","Backspace"}
+  {"captions","7"}, {"illumination","G"}, {"restart","8"}, {"cancel","Backspace"}
 }
 local names = {}
 for _,a in ipairs(map.actions) do names[a.name] = true end

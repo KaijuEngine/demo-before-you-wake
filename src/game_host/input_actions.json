@@ -230,5 +230,13 @@
         "gesture": "pan_y"
       }
     ]
+  },
+  {
+    "name": "illumination",
+    "bindings": [
+      {
+        "key": "G"
+      }
+    ]
   }
 ]

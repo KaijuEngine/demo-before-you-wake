@@ -150,6 +150,9 @@ func (p *Portal) open(ctx engine.Context) error {
 		profile.Detail = .125
 		profile.Skylight = lighting.Skylight{}
 		profile.RayTracing = lighting.RayTracing{}
+		// A portal can first open while the player is using real-time GI.
+		// Supplying a nil field keeps it on live lighting until the next switch.
+		profile.BakedGI.Enabled = true
 		// Beyond converts the sampled sRGB image back to linear before
 		// the main camera's exposure and ACES. Do not tone-map it twice.
 		profile.Post = lighting.PostPreset("2d")
@@ -277,6 +280,11 @@ func (p *Portal) LateUpdate(ctx engine.Context, dt matrix.Float) {
 	out := portalBasis(exit)
 	s.fitWindow(p, window)
 	s.project(out, eye, window, matrix.Float(camera.FarPlane()))
+	// Secondary views share the resident field. Ray tracing remains primary-only.
+	if primary, ok := h.RenderViews.Default(); ok {
+		opts := primary.Options()
+		s.view.SetProbeField(opts.ActiveProbeField())
+	}
 	s.view.SetEnabled(true)
 	tex, err := s.target.Texture(rendering.RenderTargetOutputColor)
 	if errors.Is(err, rendering.ErrRenderTargetNotRealized) {

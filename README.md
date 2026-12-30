@@ -10,7 +10,7 @@ You are Nikos. After a winter under the rock, the first sound in the baths is ru
 
 ## Play
 
-**Windows x64** — Open **build/Windows/game.exe** with **game.dat** beside it. High uses Vulkan with hardware ray effects on compatible devices. Choose Balanced for raster lighting or Low for a shorter shadow range and reduced effects.
+**Windows x64** — Open **build/Windows/game.exe** with **game.dat** beside it. High uses Vulkan with hardware ray effects on compatible devices. Balanced and Low use raster lighting when Baked is selected.
 
 **WebGPU** — Run **python Play-Web.py** from this directory to start the local server and open the game in your default browser. To serve manually with Python 3, run the following in PowerShell.
 
@@ -32,7 +32,7 @@ Open the local game in a WebGPU-enabled browser (or local build) with graphics a
 | Pause or release pointer | Escape |
 | Start or resume | Click, or Enter on desktop |
 
-In pause, **1/2** change sensitivity, **3/4** field of view, **−/=** volume, **5** quality, **6** reduced motion and **7** captions. Press **8** twice for a new watch. Backspace cancels a pending restart.
+In pause, **1/2** change sensitivity, **3/4** field of view, **−/=** volume, **5** quality, **6** reduced motion and **7** captions. Use **G** for global illumination. Press **8** twice for a new watch. Backspace cancels a pending restart.
 
 Progress saves at milestones. Reloading resumes from a safe location. Completed repairs survive room resets. Windows uses %APPDATA%\BeforeYouWake. Web saves belong to the browser profile and origin, including its port. After the credits, click to replay.
 
@@ -41,7 +41,7 @@ Progress saves at milestones. Reloading resumes from a safe location. Completed 
 The project root contains **database/project.json**. The entry Stage is **Content/Main.stage**. Use the matching editor from this checkout. From the project directory on the development machine run
 
     $project = (Get-Location).Path
-    $editor = 'C:\Users\brent\Documents\git\kaijuoss\kaiju-morning.exe'
+    $editor = 'C:\Users\brent\Documents\git\kaijuoss\kaijuengine.com.exe'
     Start-Process -FilePath $editor -WorkingDirectory (Split-Path $editor) -ArgumentList ('-openproject="' + $project + '"')
 
 To rebuild with the editor closed, keep the variables above and run from the Kaiju checkout.
@@ -55,7 +55,24 @@ The Python step applies the project’s illustrated launch page to the exported 
 
 The desktop command writes **build/game.exe** and **build/game.dat**. After a successful release export copy both together into **build/Windows/**. The editor can replace the top-level executable during component discovery.
 
-The managed SDK is pinned in **engine.json**. On a different workstation let Kaiju resolve the SDK and regenerate its machine-local **go.work** entry. The editor build and matching SDK details are in [the release record](THAW.md).
+The managed SDK is pinned in **engine.json**. On a different workstation let Kaiju resolve the SDK and regenerate its machine-local **go.work** entry. This GI update uses Kaiju master `6dad80f04`. [The original release record](THAW.md) describes the earlier build.
+
+## Global illumination
+
+Press **Escape** and click the **G** button or press **G**. **Baked** is the default. **Real-time** traces diffuse light on supported desktop GPUs. Your choice is saved separately from quality. High keeps its other ray effects, including reflections, in both modes. Select Low or Balanced with Baked to avoid tracing rays.
+
+The switch appears when both modes are available. On a desktop without real-time GI, the game keeps the baked field. WebGPU uses a separate baked field with vertex sampling. When the scene has no active reflection maps, the browser uses analytic sky reflections so it can skip per-pixel probe lookups. Assigning a global map or an active local map automatically restores the full reflection shader. If the adapter cannot hold it, the browser falls back to live lighting. Real-time GI requires a supported desktop GPU.
+
+### Editing the lighting
+
+- Open **Main** in Stage. Select **Nikos** and edit **RealTimeGI** to change the starting preference for a fresh player. Saved preferences take priority. Instrumented Play ignores saved preferences.
+- In **Lighting → Bake**, the shared field belongs to Main with no platform selected. The Windows, Linux and macOS overrides enable sampling at strength 0.45. The WebGPU override uses a smaller field with the same strength. Windows keeps the real-time controls in **Lighting → GI**. Keep ray-traced diffuse off in the saved profile so the two methods do not overlap.
+- The sun and five fixed lights are Mixed. The inspection beam stays live. Moving devices, water and the painted horizon use dynamic GI contribution. In Material Studio, the static Bake Output pins isolate the bake from changing pigments and emissions. Keep the response tracks on the surface outputs.
+- After changing static geometry, lights or contributing materials, bake production again on Main with no platform selected. Use High, 1.35 m spacing, 32 MiB and seed 7. Baking enables sampling on that profile. Turn it back off on the unqualified profile and keep the desktop overrides enabled. For WebGPU, select the WebGPU override and bake production with High, 2.05 m spacing, 10 MiB, seed 7 and automatic sampling. Save Lighting and run **Check bake** for every target. Keep the referenced `database/gi/*.kgi` file together with `database/lighting.json`.
+
+On a Windows GPU with real-time GI, run this regression from the project directory with the editor closed. It exercises the clickable control, the shortcut and a quality change, then restores the starting mode.
+
+    & $editor test "$project\Playtest\gi.lua" --project $project --launch --checkpoints "$env:TEMP\BeforeYouWakeGI" --update-checkpoints
 
 ## Further reading
 

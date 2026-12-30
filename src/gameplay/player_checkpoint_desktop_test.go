@@ -28,12 +28,19 @@ func TestPlayerCheckpoint(t *testing.T) {
 	if _, err := os.Stat(path); !os.IsNotExist(err) {
 		t.Fatalf("replay left checkpoint %q", path)
 	}
-	p := &Player{FOV: 68, Quality: 2, Sensitivity: 1, Volume: .4, ReducedMotion: true}
+	p := &Player{FOV: 68, Quality: 2, Sensitivity: 1, Volume: .4, ReducedMotion: true, RealTimeGI: true}
 	p.savePreferences()
 	q := &Player{}
 	q.loadPreferences()
-	if q.FOV != p.FOV || q.Quality != p.Quality || q.Volume != p.Volume || !q.ReducedMotion {
+	if q.FOV != p.FOV || q.Quality != p.Quality || q.Volume != p.Volume || !q.ReducedMotion || !q.RealTimeGI {
 		t.Fatal("preferences did not survive reload")
+	}
+	if err := writePlayerData("preferences", []byte(`{"Sensitivity":1,"FOV":68,"Quality":2}`)); err != nil {
+		t.Fatal(err)
+	}
+	q.loadPreferences()
+	if q.RealTimeGI {
+		t.Fatal("pre-GI preferences should start in baked mode")
 	}
 	if err := os.WriteFile(filepath.Join(filepath.Dir(path), "preferences.bin"), []byte("{}"), 0600); err != nil {
 		t.Fatal(err)

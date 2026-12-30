@@ -41,6 +41,7 @@ type Player struct {
 	Captions      bool         `field:"Captions" default:"true"`
 	ReducedMotion bool         `field:"ReducedMotion"`
 	HideHUD       bool         `field:"HideHUD"`
+	RealTimeGI    bool         `field:"RealTimeGI" tip:"Prefer real-time diffuse GI on supported devices."`
 	Quality       int          `field:"Quality" default:"2" clamp:"0,2"`
 	Title         string       `field:"Title"`
 	Letters       string       `field:"Letters"`
@@ -53,6 +54,7 @@ type Player struct {
 	letters                                letterControls
 	interval                               intervalUI
 	authored                               lighting.Profile
+	gi                                     giOptions
 	step, initial                          matrix.Vec3
 	yaw, pitch, bob, phase                 matrix.Float
 	releaseBob, restTime                   matrix.Float
@@ -171,9 +173,7 @@ func (p *Player) configureView() {
 			return
 		}
 		quality := p.renderQuality()
-		if quality < 2 {
-			profile.RayTracing.Enabled = false
-		}
+		p.gi.apply(&profile, p.RealTimeGI, quality)
 		if quality == 0 {
 			profile.MemoryMiB = min(profile.MemoryMiB, 64)
 			profile.Distance = min(profile.Distance, 92)
@@ -183,6 +183,7 @@ func (p *Player) configureView() {
 			profile.MaxAnisotropy = 2
 		}
 		if runtime.GOOS == "js" {
+			applyWebReflections(&profile.Reflections)
 			profile.MemoryMiB = min(64, profile.MemoryMiB)
 			profile.Near = min(profile.Near, 14)
 			profile.Distance = min(profile.Distance, 48)
@@ -286,6 +287,11 @@ func (p *Player) settings() {
 	case pressed("quality"):
 		p.Quality = (p.renderQuality() + 1) % 3
 		p.web.manual = true
+	case pressed("illumination"):
+		if !p.gi.canSwitch() {
+			return
+		}
+		p.RealTimeGI = !p.RealTimeGI
 	case pressed("motion"):
 		p.ReducedMotion = !p.ReducedMotion
 	case pressed("captions"):
@@ -318,7 +324,14 @@ func (p *Player) Tick(h *engine.Host, dt float64) bool {
 	}
 	if !p.started {
 		if v, ok := h.RenderViews.Default(); ok {
-			p.authored = v.Lighting()
+			opts := v.Options()
+			p.authored = opts.Lighting
+			p.gi.baked = opts.ActiveProbeField() != nil
+			if runtime.GOOS != "js" {
+				caps := h.Window.GpuInstance.PrimaryDevice().RayTracingCapabilities()
+				p.gi.software = caps.SoftwareGI
+				p.gi.live = !caps.Forced && (caps.SoftwareGI || (caps.DeviceEnabled && caps.IndirectEnabled))
+			}
 		}
 		p.configureView()
 		p.started = true
