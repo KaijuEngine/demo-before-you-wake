@@ -17,6 +17,10 @@ The hosted edition uses the shared Go runtime in the parent folder. This optiona
 
 ## How it works
 
+Current Kaiju exports include lossless geometry packing. When the launcher contains a geometry recipe, the staging script checks the compressed chunks and Wasm header, preserves the exported binaries, and versions the launcher and download URLs together. Keep the shared Go runtime in the parent directory. WebGPU uses the smaller production probe field described in [Global illumination](../README.md#global-illumination).
+
+### Legacy exports
+
 The web archive includes the GLB models and corresponding Kaiju KVG1 streaming pages. The packer looks up exact 64-byte vertices in each mesh section. It writes vertex references and stores unmatched vertices unchanged. It also encodes 32-bit index buffers using differences and groups the matching byte positions before gzip. The original chunk lengths after inflation are preserved.
 
 The generated launcher restores the data in place before Go opens the archive. The decoder uses a scratch buffer sized to the largest individual stream. The packer runs that same JavaScript decoder in Node and compares all reconstructed archive bytes by SHA-256 before writing the entry page. Keep web_unpack.js next to web_pack.py. The tool targets this project's current single-archive format and checks for incompatible launchers.

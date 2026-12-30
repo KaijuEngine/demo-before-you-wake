@@ -11,6 +11,11 @@ func (w *Watch) publish() {
 	if !measure {
 		return
 	}
-	b, _ := json.Marshal(w.State())
+	state := w.State()
+	if view, ok := w.host.RenderViews.Default(); ok {
+		// Report submitted probes, so a device fallback is visible to WebGPU playtests.
+		state["probes"] = view.ProbeStats()
+	}
+	b, _ := json.Marshal(state)
 	js.Global().Set("krene", js.Global().Get("JSON").Call("parse", string(b)))
 }

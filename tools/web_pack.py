@@ -161,6 +161,25 @@ def main():
             or html.count('src="wasm_exec.js"') != 1 or loader.count(attach) != 1
             or any(not re.fullmatch(r'game\.dat(?:\.\d+)?\.gz', x['Name']) for x in manifest)):
         raise ValueError('Unsupported web launcher or texture variants')
+    # Newer Kaiju exports already contain the lossless geometry decoder and
+    # recipe. Running the legacy filter on that stream would pack it twice.
+    if 'id="geometry"' in html:
+        if 'unpackGeometry(data,' not in loader:
+            raise ValueError('Missing Kaiju geometry decoder')
+        dst.mkdir(exist_ok=True)
+        digest = sha256((html + loader).encode('utf8'))
+        for name in ['game.wasm.gz', *(part['Name'] for part in manifest)]:
+            content = (src/name).read_bytes()
+            inflated = gzip.decompress(content)
+            if name == 'game.wasm.gz':
+                if not inflated.startswith(b'\0asm'):
+                    raise ValueError('Invalid WebAssembly module')
+            elif len(inflated) != next(p['Bytes'] for p in manifest if p['Name'] == name):
+                raise ValueError('Incorrect chunk length')
+            digest.update(content)
+            (dst/name).write_bytes(content)
+        publish(dst, html, loader, digest.hexdigest()[:16])
+        return
     data = bytearray()
     for part in manifest:
         buf = gzip.decompress((src/part['Name']).read_bytes())
@@ -179,11 +198,6 @@ def main():
     # Address all pieces by release. GitHub Pages may cache yesterday's
     # decoder or chunk under a stable name after the manifest changes.
     version = sha256(loader.encode('utf8') + (src/'game.wasm.gz').read_bytes() + digest.encode()).hexdigest()[:16]
-    if loader.count('fetch(name,') != 1 or html.count('src="main.js"') != 1:
-        raise ValueError('Unsupported release URL layout')
-    loader = loader.replace('fetch(name,', 'fetch(name + "?v=' + version + '",')
-    html = html.replace('src="main.js"', 'src="main.js?v=' + version + '"')
-    (dst/'main.js').write_bytes(loader.encode('utf8'))
     (dst/'game.wasm.gz').write_bytes((src/'game.wasm.gz').read_bytes())
     offset = 0
     for part in manifest:
@@ -206,6 +220,15 @@ console.log("Verified reconstructed archive", digest);
 """
     subprocess.run(['node','-',json.dumps(manifest),digest], input=check,
                    cwd=dst, encoding='utf8', check=True)
+    publish(dst, html, loader, version)
+
+
+def publish(dst, html, loader, version):
+    if loader.count('fetch(name,') != 1 or html.count('src="main.js"') != 1:
+        raise ValueError('Unsupported release URL layout')
+    loader = loader.replace('fetch(name,', 'fetch(name + "?v=' + version + '",')
+    html = html.replace('src="main.js"', 'src="main.js?v=' + version + '"')
+    (dst/'main.js').write_bytes(loader.encode('utf8'))
     html = html.replace('src="wasm_exec.js"', 'src="../wasm_exec.js"')
     (dst/'index.html').write_bytes(html.encode('utf8'))
     print('Release bytes',sum(f.stat().st_size for f in dst.iterdir()))
