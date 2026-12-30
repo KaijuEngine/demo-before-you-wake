@@ -142,6 +142,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -240,6 +248,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -337,6 +353,14 @@
                 1,
                 1,
                 1
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -516,6 +540,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -654,6 +686,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -791,6 +831,14 @@
                 1,
                 1,
                 1
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -2745,6 +2793,12 @@
                     "Target": "d813af28-2080-4baf-89a1-64ba1b6b721f",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -2817,6 +2871,12 @@
                     "Slot": 0,
                     "Walkable": false,
                     "Width": 1.4
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -2931,6 +2991,12 @@
                     "Walkable": false,
                     "Width": 1.4
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -2989,6 +3055,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -3049,6 +3121,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -3108,6 +3186,12 @@
                     "Target": "a1b01d3b-8b45-410b-aa8d-bfaaa241c684",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -3166,6 +3250,12 @@
                     "Speed": 1,
                     "Target": "b17e22a9-48c0-4ab8-9e9d-2ec5d1515d11",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -3449,6 +3539,12 @@
                     "Target": "3bac04cb-78f7-446f-bf0f-91c7c2ade860",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -3522,6 +3618,12 @@
                     "Walkable": false,
                     "Width": 1.4
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -3580,6 +3682,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -3721,6 +3829,12 @@
                     "Speed": 46,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -4003,6 +4117,12 @@
                     "Target": "a1b01d3b-8b45-410b-aa8d-bfaaa241c684",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -4118,6 +4238,12 @@
                     "Target": "3bac04cb-78f7-446f-bf0f-91c7c2ade860",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -4211,6 +4337,12 @@
                         "StartTime": 0,
                         "Width": 512
                       }
+                    },
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
                     }
                   ],
                   "ShaderData": {}
@@ -4289,6 +4421,12 @@
                     "Target": "",
                     "Text": "Wake me ten minutes before my wife. I owe her a flower.     /     Nikos"
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "Kids": [
@@ -4313,6 +4451,14 @@
                     1,
                     1,
                     1
+                  ],
+                  "Data": [
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
+                    }
                   ],
                   "ShaderData": {}
                 }
@@ -4444,6 +4590,12 @@
                     "Walkable": true,
                     "Width": 2.4
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -4557,6 +4709,12 @@
                     "Walkable": true,
                     "Width": 2.4
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -4615,6 +4773,12 @@
                     "Speed": 1.3,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -8520,6 +8684,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -8602,6 +8772,14 @@
                 1.5,
                 1.5
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "Kids": [
                 {
                   "Id": "669ab538-3c49-4602-87b8-f675de9f64a4",
@@ -8631,6 +8809,12 @@
                       "Fields": {
                         "Duration": 0.39,
                         "StartRadius": 0.12
+                      }
+                    },
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
                       }
                     }
                   ],
@@ -8792,6 +8976,12 @@
                     "Target": "",
                     "Text": "My yeast is in the blue crock. Feed it first, even if I am still asleep.     /     Eleni"
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "Kids": [
@@ -8816,6 +9006,14 @@
                     1,
                     1,
                     1
+                  ],
+                  "Data": [
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
+                    }
                   ],
                   "ShaderData": {}
                 }
@@ -8932,6 +9130,12 @@
                     "Speed": 1,
                     "Target": "3267606c-555b-45ce-8590-2b4624437f7f",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -9154,6 +9358,12 @@
                     "Slot": 0,
                     "Walkable": false,
                     "Width": 1.4
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -9417,6 +9627,12 @@
                     "Walkable": false,
                     "Width": 1.4
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -9596,6 +9812,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -9688,6 +9910,12 @@
                         "Speed": 1,
                         "StartTime": 0,
                         "Width": 512
+                      }
+                    },
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
                       }
                     }
                   ],
@@ -9841,6 +10069,12 @@
                     "Target": "3267606c-555b-45ce-8590-2b4624437f7f",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -9914,6 +10148,12 @@
                     "Walkable": false,
                     "Width": 1.4
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -9972,6 +10212,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -10471,6 +10717,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "Kids": [
@@ -10858,6 +11110,12 @@
                     "Target": "",
                     "Text": "Spring thaw. Common main severed. Nikos alone on duty. Start every occupied vault on the same pulse.     /     Water service"
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "Kids": [
@@ -10882,6 +11140,14 @@
                     1,
                     1,
                     1
+                  ],
+                  "Data": [
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
+                    }
                   ],
                   "ShaderData": {}
                 }
@@ -14859,6 +15125,7 @@
                       0.1,
                       0.1
                     ],
+                    "BakeMode": "mixed",
                     "CastsShadows": false,
                     "Constant": 1,
                     "Cutoff": 0.955,
@@ -15068,6 +15335,12 @@
                     "Target": "c6d0da16-65ce-48d1-bb5f-0db9d4251f39",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -15140,6 +15413,12 @@
                     "Slot": 0,
                     "Walkable": false,
                     "Width": 1.4
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -15240,6 +15519,12 @@
                     "Target": "5ce20ed1-27d7-4774-b44b-229a4b8d9e39",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -15313,6 +15598,12 @@
                     "Walkable": false,
                     "Width": 1.4
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -15371,6 +15662,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -15557,6 +15854,12 @@
                     "Target": "c6d0da16-65ce-48d1-bb5f-0db9d4251f39",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -15650,6 +15953,12 @@
                         "StartTime": 0,
                         "Width": 512
                       }
+                    },
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
                     }
                   ],
                   "ShaderData": {}
@@ -15727,6 +16036,12 @@
                     "Speed": 45,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -15820,6 +16135,12 @@
                     "Speed": 1,
                     "Target": "774af603-0b1c-44c3-b3a0-e6d2786e7e61",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -15936,6 +16257,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -16028,6 +16355,12 @@
                     "Speed": 1,
                     "Target": "52603736-1c3e-4311-ae7b-c97aed81c192",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -16202,6 +16535,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -16392,6 +16731,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -16474,6 +16819,14 @@
                 1.5,
                 1.5
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "Kids": [
                 {
                   "Id": "49f74af3-ec04-4339-87b5-1ba0eb6aaa23",
@@ -16503,6 +16856,12 @@
                       "Fields": {
                         "Duration": 0.39,
                         "StartRadius": 0.12
+                      }
+                    },
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
                       }
                     }
                   ],
@@ -16565,6 +16924,12 @@
                     "Speed": 1.1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -16682,6 +17047,7 @@
                       0.1,
                       0.1
                     ],
+                    "BakeMode": "mixed",
                     "CastsShadows": true,
                     "Constant": 0.75,
                     "Cutoff": 0.955,
@@ -16989,6 +17355,12 @@
                     "Target": "",
                     "Text": "Please give my husband ten minutes in the sun before you tell him what needs fixing.     /     Ione"
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "Kids": [
@@ -17013,6 +17385,14 @@
                     1,
                     1,
                     1
+                  ],
+                  "Data": [
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
+                    }
                   ],
                   "ShaderData": {}
                 }
@@ -20054,6 +20434,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -20306,6 +20692,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -20612,6 +21004,12 @@
                         "StartTime": 0,
                         "Width": 512
                       }
+                    },
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
                     }
                   ],
                   "ShaderData": {}
@@ -20690,6 +21088,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -20764,6 +21168,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -20880,6 +21290,12 @@
                     "Target": "24b49d0e-a2cf-4b92-a526-9fdcbfe5f79a",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -20995,6 +21411,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -21069,6 +21491,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -21169,6 +21597,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -21267,6 +21701,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -21367,6 +21807,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -21465,6 +21911,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -21565,6 +22017,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -21663,6 +22121,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -21763,6 +22227,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -21861,6 +22331,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -21961,6 +22437,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -22060,6 +22542,12 @@
                     "Target": "24b49d0e-a2cf-4b92-a526-9fdcbfe5f79a",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -22132,6 +22620,12 @@
                     "Slot": 0,
                     "Walkable": false,
                     "Width": 1.4
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -22232,6 +22726,12 @@
                     "Target": "b07791b0-64ce-4a36-b522-964f9588a854",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -22305,6 +22805,12 @@
                     "Walkable": false,
                     "Width": 1.4
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -22364,6 +22870,12 @@
                     "Target": "",
                     "Text": "The last cold tank is warming. A single bell drains. Two together hold the main open.     /     East and West"
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "Kids": [
@@ -22388,6 +22900,14 @@
                     1,
                     1,
                     1
+                  ],
+                  "Data": [
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
+                    }
                   ],
                   "ShaderData": {}
                 }
@@ -22659,6 +23179,12 @@
                     "Target": "",
                     "Text": "Twenty-six to twenty-four. Leave the double five where it fell. Anna still has her turn.     /     Manos"
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "Kids": [
@@ -22683,6 +23209,14 @@
                     1,
                     1,
                     1
+                  ],
+                  "Data": [
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
+                    }
                   ],
                   "ShaderData": {}
                 }
@@ -22784,6 +23318,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -22882,6 +23422,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -22982,6 +23528,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -23080,6 +23632,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -23180,6 +23738,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -23278,6 +23842,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -23378,6 +23948,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -23476,6 +24052,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -23576,6 +24158,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -23674,6 +24262,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -23774,6 +24368,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -23872,6 +24472,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -23972,6 +24578,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -24070,6 +24682,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -24170,6 +24788,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -24268,6 +24892,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -24368,6 +24998,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -24467,6 +25103,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -24565,6 +25207,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -24689,6 +25337,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -24811,6 +25465,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -24935,6 +25595,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -25058,6 +25724,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -25180,6 +25852,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -25328,6 +26006,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -25402,6 +26086,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -25478,6 +26168,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -25552,6 +26248,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -25628,6 +26330,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -25702,6 +26410,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -25778,6 +26492,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -25852,6 +26572,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -25928,6 +26654,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -26002,6 +26734,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -26078,6 +26816,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -26152,6 +26896,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -26228,6 +26978,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -26302,6 +27058,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -26378,6 +27140,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -26452,6 +27220,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -26528,6 +27302,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -26602,6 +27382,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -26678,6 +27464,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -26752,6 +27544,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -26828,6 +27626,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -26902,6 +27706,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -26978,6 +27788,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -27052,6 +27868,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -27128,6 +27950,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -27202,6 +28030,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -27278,6 +28112,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -27352,6 +28192,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -27428,6 +28274,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -27502,6 +28354,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -27578,6 +28436,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -27652,6 +28516,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -27728,6 +28598,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -27802,6 +28678,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -27878,6 +28760,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -27952,6 +28840,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -28028,6 +28922,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -28102,6 +29002,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -28178,6 +29084,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {
@@ -28252,6 +29164,12 @@
                     "Speed": 1,
                     "Target": "",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -28788,6 +29706,12 @@
                     "Target": "2013647c-1925-429d-801b-5b3458f7ae83",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -28860,6 +29784,12 @@
                     "Slot": 0,
                     "Walkable": true,
                     "Width": 2.4
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -28960,6 +29890,12 @@
                     "Target": "838d6dd9-7522-4d2c-b467-9d5fca4dd118",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -29032,6 +29968,12 @@
                     "Slot": 0,
                     "Walkable": true,
                     "Width": 2.4
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -29131,6 +30073,12 @@
                     "Speed": 1,
                     "Target": "2013647c-1925-429d-801b-5b3458f7ae83",
                     "Text": ""
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -29815,6 +30763,7 @@
                       0.1,
                       0.1
                     ],
+                    "BakeMode": "mixed",
                     "CastsShadows": false,
                     "Constant": 1,
                     "Cutoff": 0.8433914,
@@ -30215,6 +31164,14 @@
                 1.28,
                 1.28
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -30245,6 +31202,12 @@
                   "Fields": {
                     "Duration": 0.4,
                     "StartRadius": 0.12
+                  }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
                   }
                 }
               ],
@@ -32587,6 +33550,12 @@
                     "Target": "",
                     "Text": ""
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "ShaderData": {}
@@ -32693,6 +33662,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -32716,6 +33693,14 @@
                 1,
                 1,
                 1
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -32741,6 +33726,14 @@
                 1.13,
                 0.57
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -32764,6 +33757,14 @@
                 1.17,
                 0.63,
                 0.57
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -32789,6 +33790,14 @@
                 1.09,
                 0.57
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -32812,6 +33821,14 @@
                 1.06,
                 1.14,
                 0.57
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -32837,6 +33854,14 @@
                 0.85,
                 0.57
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -32860,6 +33885,14 @@
                 0.96,
                 1.32,
                 0.57
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -32885,6 +33918,14 @@
                 1.19,
                 0.57
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -32908,6 +33949,14 @@
                 0.91,
                 0.53,
                 0.57
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -32933,6 +33982,14 @@
                 0.97,
                 0.69
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -32956,6 +34013,14 @@
                 0.77,
                 0.68,
                 0.69
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -32981,6 +34046,14 @@
                 1.26,
                 0.69
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -33004,6 +34077,14 @@
                 0.71,
                 0.59,
                 0.69
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -33029,6 +34110,14 @@
                 0.89,
                 0.69
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -33053,6 +34142,14 @@
                 1.07,
                 0.69
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -33076,6 +34173,14 @@
                 0.68,
                 0.83,
                 0.69
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -34581,6 +35686,14 @@
                 1,
                 1.03
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -34812,6 +35925,14 @@
                 0.88,
                 1,
                 0.93
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -35117,6 +36238,14 @@
                 1,
                 0.98
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -35421,6 +36550,14 @@
                 1,
                 0.99
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -35652,6 +36789,14 @@
                 0.86,
                 1,
                 0.83
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -35957,6 +37102,14 @@
                 1,
                 0.97
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -36188,6 +37341,14 @@
                 0.99,
                 1,
                 0.91
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -36493,6 +37654,14 @@
                 1,
                 0.91
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -36724,6 +37893,14 @@
                 0.86,
                 1,
                 1.04
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -36957,6 +38134,14 @@
                 1,
                 1.03
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -37140,6 +38325,14 @@
                 1.08,
                 1,
                 1.36
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -37735,6 +38928,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -37758,6 +38959,14 @@
                 1,
                 1,
                 1
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -37783,6 +38992,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -37806,6 +39023,14 @@
                 1,
                 1,
                 1
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -37831,6 +39056,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -37855,6 +39088,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -37878,6 +39119,14 @@
                 1,
                 1,
                 1
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             }
@@ -44048,6 +45297,14 @@
                 1,
                 1.24
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -44159,6 +45416,14 @@
                 0.7426,
                 1,
                 0.8829
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -44296,6 +45561,14 @@
                 1,
                 1.22
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -44359,6 +45632,14 @@
                 0.7347,
                 1,
                 0.9477
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -44424,6 +45705,14 @@
                 1,
                 0.91
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -44487,6 +45776,14 @@
                 0.7031,
                 1,
                 0.8181
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -44552,6 +45849,14 @@
                 1,
                 1.16
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -44615,6 +45920,14 @@
                 0.6557,
                 1,
                 0.891
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -45178,6 +46491,14 @@
                 1,
                 0.5994
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -45330,6 +46651,14 @@
                 1,
                 0.76
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -45393,6 +46722,14 @@
                 0.6241,
                 1,
                 0.9234
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -45538,6 +46875,14 @@
                 1,
                 0.7452
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             }
           ],
@@ -45628,6 +46973,14 @@
                 1,
                 0.83
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -45691,6 +47044,14 @@
                 0.63,
                 1,
                 0.79
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -45756,6 +47117,14 @@
                 1,
                 1.24
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -45819,6 +47188,14 @@
                 1.04,
                 1,
                 1.08
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -45884,6 +47261,14 @@
                 1,
                 1.09
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -45947,6 +47332,14 @@
                 0.71,
                 1,
                 0.69
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -46012,6 +47405,14 @@
                 1,
                 0.53
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -46075,6 +47476,14 @@
                 0.59,
                 1,
                 0.64
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -46140,6 +47549,14 @@
                 1,
                 0.79
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -46203,6 +47620,14 @@
                 1.38,
                 1,
                 1.26
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -46268,6 +47693,14 @@
                 1,
                 0.87
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -46331,6 +47764,14 @@
                 0.89,
                 1,
                 0.76
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -46396,6 +47837,14 @@
                 1,
                 0.63
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -46459,6 +47908,14 @@
                 0.77,
                 1,
                 0.64
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             },
@@ -46524,6 +47981,14 @@
                 1,
                 0.82
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {}
             },
             {
@@ -46587,6 +48052,14 @@
                 0.85,
                 1,
                 1.18
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {}
             }
@@ -67063,6 +68536,14 @@
                 1,
                 1
               ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
+              ],
               "ShaderData": {
                 "exposure": {
                   "Name": "exposure",
@@ -67234,6 +68715,14 @@
                 1,
                 1,
                 1
+              ],
+              "Data": [
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
+                }
               ],
               "ShaderData": {
                 "exposure": {
@@ -68825,6 +70314,7 @@
                       0.121,
                       0.193
                     ],
+                    "BakeMode": "mixed",
                     "CastsShadows": true,
                     "Constant": 1,
                     "Cutoff": 0.8433914,
@@ -68881,6 +70371,7 @@
                       0.1,
                       0.1
                     ],
+                    "BakeMode": "mixed",
                     "CastsShadows": false,
                     "Constant": 1,
                     "Cutoff": 0.8433914,
@@ -68937,6 +70428,7 @@
                       0.1,
                       0.1
                     ],
+                    "BakeMode": "mixed",
                     "CastsShadows": false,
                     "Constant": 1,
                     "Cutoff": 0.8433914,
@@ -69043,6 +70535,12 @@
                     "Target": "",
                     "Text": "Winter sleep. All addresses occupied. My wife made these maps so we could work in the dark.     /     Nikos"
                   }
+                },
+                {
+                  "RegistraionKey": "engine_entity_data_light.GIContribution",
+                  "Fields": {
+                    "Mode": "dynamic"
+                  }
                 }
               ],
               "Kids": [
@@ -69067,6 +70565,14 @@
                     1,
                     1,
                     1
+                  ],
+                  "Data": [
+                    {
+                      "RegistraionKey": "engine_entity_data_light.GIContribution",
+                      "Fields": {
+                        "Mode": "dynamic"
+                      }
+                    }
                   ],
                   "ShaderData": {}
                 }
@@ -69258,6 +70764,7 @@
                     "Interval": "",
                     "Letters": "",
                     "Quality": 2,
+                    "RealTimeGI": false,
                     "ReducedMotion": false,
                     "Sensitivity": 1,
                     "Title": "",
